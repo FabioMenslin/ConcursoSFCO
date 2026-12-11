@@ -1,0 +1,1256 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\IfFileExists{brazilian.ldf}{\usepackage[brazilian]{babel}}{}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{longtable}
+\usepackage{array}
+
+\definecolor{navy}{HTML}{1F3A5F}
+\definecolor{teal}{HTML}{2A7F8E}
+\definecolor{gold}{HTML}{B7791F}
+\definecolor{lightblue}{HTML}{EEF3F8}
+\definecolor{lightgold}{HTML}{FFF6E5}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\small\color{gray} Guia de estudo - Matemática e Raciocínio Lógico (Nível Médio e Superior)}
+\fancyfoot[R]{\small\color{gray} P\'agina \thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+\newcommand{\faixa}[1]{%
+  \par\bigskip\noindent\colorbox{navy}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{white}\Large\bfseries #1}}\par\medskip}
+
+\newcommand{\caixa}[1]{%
+  \noindent\colorbox{lightblue}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\smallskip}
+
+\newcommand{\topico}[3]{%
+  \par\bigskip\noindent{\large\bfseries\color{navy} #1.\ #2}\\[-2pt]
+  {\small\bfseries\color{#3}\csname lbl#3\endcsname}\par\smallskip}
+
+\begin{document}
+
+\newcommand{\lblteal}{M\'edio e Superior}
+\newcommand{\lblgold}{S\'o Superior}
+
+\begin{titlepage}\centering\vspace*{4.5cm}
+{\large\color{gray} Guia de estudo}\\[0.6cm]
+{\fontsize{30}{36}\selectfont\bfseries\color{navy} Matemática e Raciocínio Lógico}\\[0.6cm]
+{\large\color{gray} Conte\'udo program\'atico dos N\'iveis M\'edio e Superior}\\[1.2cm]
+{\large\color{gray} 16 t\'opicos $\bullet$ livro-texto de apoio $\bullet$ 80 quest\~oes comentadas}
+\end{titlepage}
+\section*{\color{navy} Como usar este guia}
+Os tópicos estão divididos conforme a comparação entre os dois editais: o \textbf{n\'ucleo comum} (13 tópicos, cobrados nos Níveis Médio e Superior) e os \textbf{exclusivos do Superior} (3 tópicos). Quem vai fazer a prova de Nível Médio estuda apenas o núcleo comum. Quem vai fazer o Superior estuda tudo.
+
+Cada tópico traz: o nível, onde estudar, uma dica de prova e 5 questões de múltipla escolha. O gabarito comentado fica no final do documento, para você resolver sem olhar a resposta.
+
+\textbf{Importante:} as questões foram elaboradas para este guia, no estilo de concursos (múltipla escolha, uma alternativa correta). Não são questões reproduzidas de provas reais.
+\subsection*{\color{navy} Livros-texto de refer\^encia e apoio}
+\textbf{Paiva, Manoel.} \textit{Matem\'atica: volume \'unico}. S\~ao Paulo: Editora Moderna. Cobre com rigor e clareza todo o programa de ensino m\'edio exigido no edital: aritm\'etica e conjuntos num\'ericos, raz\~oes e propor\c{c}\~oes, divis\~ao proporcional, regra de tr\^es simples e composta, porcentagem comercial, sequ\^encias (PA e PG), princ\'ipios de contagem e an\'alise combinat\'oria b\'asica, probabilidades, no\c{c}\~oes de estat\'istica (m\'edias aritm\'eticas simples e ponderadas, leitura e constru\c{c}\~ao de tabelas e gr\'aficos) e geometria m\'etrica plana e espacial (sistema m\'etrico decimal).
+
+\textbf{Carvalho, S\'ergio; Campos, Weber.} \textit{Racioc\'inio L\'ogico Simplificado} (S\'erie Provas e Concursos, Editora Campus/Elsevier). Obra de refer\^encia absoluta para os t\'opicos de l\'ogica proposicional e formal que n\~ao constam nos manuais tradicionais de ensino m\'edio: conceito de proposi\c{c}\~ao, conectivos l\'ogicos, tabelas-verdade completas, regras de infer\^encia v\'alida, diagramas l\'ogicos de Euler-Venn, proposi\c{c}\~oes categ\'oricas, equival\^encias not\'aveis (contrapositiva, nega\c{c}\~ao de condicionais, leis de De Morgan) e princ\'ipio da casa dos pombos (gavetas de Dirichlet). Como refer\^encia adicional para aprofundamento, mant\'em-se indicada a cole\c{c}\~ao \textit{Fundamentos de Matem\'atica Elementar} (Gelson Iezzi et al., Atual Editora).
+
+{\small\color{gray} Confirme a edição e o sumário que você tem em mãos: títulos de capítulos e numeração variam entre as edições, por isso indico o assunto e não a página.}
+
+\section*{\color{navy} Comparativo: M\'edio $\times$ Superior}
+\subsection*{N\'ucleo comum (M\'edio e Superior)}
+\begin{itemize}[nosep]
+\item Raciocínio lógico: problemas aritméticos e geométricos
+\item Números inteiros e racionais (formas decimal e fracionária): operações e potenciação
+\item Razões e proporções
+\item Divisão em partes proporcionais
+\item Regra de três simples e composta
+\item Porcentagem
+\item Princípios de contagem e probabilidade
+\item Operações com conjuntos
+\item Sistema métrico: medidas de tempo, comprimento, área e volume
+\item Sequências e padrões lógicos
+\item Proposições, relações e inferências
+\item Interpretação de gráficos e tabelas
+\item Resolução de situações-problema
+\end{itemize}
+\subsection*{Exclusivos do N\'ivel M\'edio}
+Nenhum. Todo o conteúdo do Nível Médio também aparece no Nível Superior.
+\subsection*{Exclusivos do N\'ivel Superior}
+\begin{itemize}[nosep]
+\item Média aritmética simples e ponderada
+\item Equivalências e negações lógicas
+\item Análise combinatória básica
+\end{itemize}
+\subsection*{Observa\c{c}\~oes}
+\begin{itemize}[nosep]
+\item O conteúdo do Nível Superior é um superconjunto do Nível Médio: contém tudo o que o Médio tem e mais 3 tópicos.
+\item ``Princípios de contagem e probabilidade'' é comum aos dois níveis; ``Análise combinatória básica'' aparece como acréscimo do Superior (arranjos, combinações e permutações, inclusive com repetição).
+\item ``Média aritmética simples e ponderada'' é cobrada só no Superior; o Médio trabalha com ``Interpretação de gráficos e tabelas'' sem citar média no edital.
+\item Os tópicos ``Números e grandezas proporcionais'' e ``Sistema métrico'' foram desdobrados em subtópicos (razões e proporções; partes proporcionais; regra de três; porcentagem; unidades) apenas para facilitar o estudo.
+\end{itemize}
+\newpage\section*{\color{navy} Quadro geral de t\'opicos}
+\begin{longtable}{@{}>{\raggedleft\arraybackslash}p{0.8cm}p{12cm}p{3cm}@{}}
+\rowcolor{navy}\color{white}\bfseries N.\textsuperscript{o} & \color{white}\bfseries T\'opico & \color{white}\bfseries N\'ivel \\ \endhead
+1 & Raciocínio lógico: problemas aritméticos e geométricos & M\'edio e Superior \\
+2 & Números inteiros e racionais (formas decimal e fracionária): operações e potenciação & M\'edio e Superior \\
+3 & Razões e proporções & M\'edio e Superior \\
+4 & Divisão em partes proporcionais & M\'edio e Superior \\
+5 & Regra de três simples e composta & M\'edio e Superior \\
+6 & Porcentagem & M\'edio e Superior \\
+7 & Princípios de contagem e probabilidade & M\'edio e Superior \\
+8 & Operações com conjuntos & M\'edio e Superior \\
+9 & Sistema métrico: medidas de tempo, comprimento, área e volume & M\'edio e Superior \\
+10 & Sequências e padrões lógicos & M\'edio e Superior \\
+11 & Proposições, relações e inferências & M\'edio e Superior \\
+12 & Interpretação de gráficos e tabelas & M\'edio e Superior \\
+13 & Resolução de situações-problema & M\'edio e Superior \\
+\rowcolor{lightgold}14 & Média aritmética simples e ponderada & \textbf{S\'o Superior} \\
+\rowcolor{lightgold}15 & Equivalências e negações lógicas & \textbf{S\'o Superior} \\
+\rowcolor{lightgold}16 & Análise combinatória básica & \textbf{S\'o Superior} \\
+\end{longtable}
+\newpage
+\faixa{PARTE 1 --- N\'ucleo comum (M\'edio e Superior)}
+\begin{samepage}
+\topico{1}{Raciocínio lógico: problemas aritméticos e geométricos}{teal}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Parte I (Problemas de Contagem e Geometria Plana). Sérgio Carvalho \& Weber Campos, ``Raciocínio Lógico Simplificado'': Cap. 1 (Estruturas Lógicas), Cap. 7 (Associação Lógica) e Cap. 8 (Princípio da Casa dos Pombos).\par\smallskip
+\textbf{Dica de prova:} Desenhe a situação, nomeie as incógnitas e teste casos pequenos. Em problemas de contagem de fila com sobreposição, use $N = \text{posição}_{\text{frente}} + \text{posição}_{\text{trás}} - 1$. No Princípio das Gavetas (azar máximo), imagine retirar todos os itens desfavoráveis antes de obter o primeiro desejado.}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Problemas de Ordenação e Posição em Filas (Sobreposição de Contagem):} Quando a posição de uma pessoa $P$ é dada a partir de ambas as extremidades (início e fim da fila), essa pessoa é contabilizada duas vezes. O número total $N$ de pessoas na fila é dado por:
+  $$N = (\text{posição pela frente}) + (\text{posição por trás}) - 1$$
+  Para determinar o número de pessoas situadas estritamente \textit{entre} duas referências nas posições $p_1$ e $p_2$ (com $p_2 > p_1$): $N_{\text{entre}} = p_2 - p_1 - 1$.
+\item \textbf{Princípio da Casa dos Pombos (Gavetas de Dirichlet):} Se $n$ pombos forem colocados em $k$ casas e $n > k$, pelo menos uma casa conterá dois ou mais pombos. Em provas de concurso, para garantir com certeza absoluta a ocorrência de um evento favorável sem reposição, adota-se a hipótese do \textit{azar máximo} (pior cenário):
+  $$N_{\text{mín}} = (\text{soma de todos os elementos desfavoráveis}) + 1$$
+  \textit{Exemplo:} Em uma urna com 3 bolas vermelhas e 5 azuis, para garantir com certeza 1 bola vermelha, supõe-se que saiam primeiro todas as 5 azuis. A 6ª bola será infalivelmente vermelha ($5 + 1 = 6$).
+\item \textbf{Geometria Plana e Relações Aritméticas Básicas:}
+  \begin{itemize}[nosep]
+  \item Perímetro do retângulo de base $b$ e altura $h$: $2p = 2(b + h)$. Área: $A = b \cdot h$.
+  \item A diagonal divide o retângulo em dois triângulos retângulos congruentes. A área de cada triângulo é metade da área total: $A_{\Delta} = \frac{1}{2} b \cdot h$.
+  \item Se o comprimento é o dobro da largura ($b = 2h$) e o perímetro é $36$: $2(2h + h) = 36 \implies 6h = 36 \implies h = 6$ cm e $b = 12$ cm, resultando em área de $72\ \text{cm}^2$.
+  \end{itemize}
+\item \textbf{Raciocínio Dedutivo e Transitividade:} Relações de ordem estrita são transitivas: se Pedro é mais velho que Lia ($P > L$) e Lia é mais velha que Caio ($L > C$), conclui-se univocamente que Pedro é mais velho que Caio ($P > C$), sendo Caio o mais novo.
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 1.1} --- Em uma fila, Ana está na 7ª posição contando da frente e na 12ª contando de trás. Quantas pessoas há na fila?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 19
+\item 20
+\item 17
+\item 18
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 1.2} --- Um retângulo tem perímetro de $36$ cm e o comprimento é o dobro da largura. Qual é a sua área?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $72\ \text{cm}^2$
+\item $108\ \text{cm}^2$
+\item $81\ \text{cm}^2$
+\item $54\ \text{cm}^2$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 1.3} --- Pedro é mais velho que Lia, e Lia é mais velha que Caio. Quem é o mais novo?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Caio
+\item Lia
+\item Pedro
+\item Não é possível determinar.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 1.4} --- Uma caixa contém 3 bolas vermelhas e 5 azuis. Sem olhar, qual é o número mínimo de bolas que se deve retirar para ter certeza de que ao menos uma é vermelha?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 8
+\item 5
+\item 6
+\item 4
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 1.5} --- Um quadrado tem lado de $6$ cm. Qual é a área do triângulo formado por uma diagonal e dois lados do quadrado?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $12\ \text{cm}^2$
+\item $9\ \text{cm}^2$
+\item $36\ \text{cm}^2$
+\item $18\ \text{cm}^2$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{2}{Números inteiros e racionais (formas decimal e fracionária): operações e potenciação}{teal}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 1 (Conjuntos Numéricos $\mathbb{Z}$ e $\mathbb{Q}$, Frações, Decimais e Potenciação). Complemento: Carvalho \& Campos, ``Raciocínio Lógico Simplificado''.\par\smallskip
+\textbf{Dica de prova:} Respeite rigorosamente a ordem das operações (primeiro potências/raízes, depois multiplicações/divisões, por fim somas/subtrações). Atenção aos sinais: $(-3)^2 = +9$, enquanto $-3^2 = -(3^2) = -9$. Expoente negativo inverte a base: $a^{-n} = 1/a^n$.}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Hierarquia das Operações Aritméticas:}
+  \begin{enumerate}[nosep,label=\arabic*.]
+  \item Sinais de associação: parênteses $(\,)$, colchetes $[\,]$ e chaves $\{\,\}$ (operados do interior para o exterior).
+  \item Potenciação e radiciação.
+  \item Multiplicação e divisão (da esquerda para a direita, na ordem em que aparecem).
+  \item Adição e subtração (da esquerda para a direita).
+  \end{enumerate}
+  \textit{Exemplo:} Em $2 + 3 \times 4 - 6 \div 2$, opera-se primeiro $3 \times 4 = 12$ e $6 \div 2 = 3$, restando $2 + 12 - 3 = 11$.
+\item \textbf{Aritmética Fracionária e MMC:}
+  \begin{itemize}[nosep]
+  \item Adição e subtração com denominadores distintos: $\frac{a}{b} \pm \frac{c}{d} = \frac{\frac{M}{b}\cdot a \pm \frac{M}{d}\cdot c}{M}$, onde $M = \operatorname{mmc}(b, d)$. Ex.: $\frac{3}{4} + \frac{5}{6} = \frac{9 + 10}{12} = \frac{19}{12}$.
+  \item Multiplicação: $\frac{a}{b} \cdot \frac{c}{d} = \frac{ac}{bd}$. Divisão: $\frac{a}{b} \div \frac{c}{d} = \frac{a}{b} \cdot \frac{d}{c}$ ($c, d \neq 0$).
+  \end{itemize}
+\item \textbf{Propriedades Fundamentais da Potenciação ($a, b \neq 0$):}
+  $$a^m \cdot a^n = a^{m+n}, \quad \frac{a^m}{a^n} = a^{m-n}, \quad (a^m)^n = a^{m \cdot n}, \quad a^{-n} = \frac{1}{a^n}, \quad \left(\frac{a}{b}\right)^{-n} = \left(\frac{b}{a}\right)^n$$
+  Todo número não nulo elevado a zero é igual a 1 ($a^0 = 1$). Exemplo com expoente negativo: $2^{-3} = \frac{1}{2^3} = \frac{1}{8}$.
+\item \textbf{Relação entre Formas Decimal e Fracionária:}
+  \begin{itemize}[nosep]
+  \item Decimal exato: $0,25 = \frac{25}{100} = \frac{1}{4}$; $\frac{1}{5} = 0,20$. Logo, $0,25 + \frac{1}{5} = 0,25 + 0,20 = 0,45$.
+  \item Dízima periódica simples: $0,aaa\dots = \frac{a}{9}$. Dízima composta: $0,c\,aaa\dots = \frac{ca - c}{90}$.
+  \end{itemize}
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 2.1} --- Calcule $\dfrac{3}{4} + \dfrac{5}{6}$.
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $\dfrac{5}{8}$
+\item $\dfrac{8}{10}$
+\item $\dfrac{19}{12}$
+\item $\dfrac{15}{12}$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 2.2} --- Calcule $(-3)^2 - 2^3$.
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $-1$
+\item $-17$
+\item $1$
+\item $17$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 2.3} --- Qual é o valor de $0{,}25 + \dfrac{1}{5}$?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $0{,}45$
+\item $0{,}54$
+\item $0{,}30$
+\item $0{,}50$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 2.4} --- Calcule $2^{-3}$.
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $-8$
+\item $\dfrac{1}{8}$
+\item $\dfrac{1}{6}$
+\item $-\dfrac{1}{8}$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 2.5} --- Qual é o valor de $2 + 3 \times 4 - 6 \div 2$?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $13$
+\item $17$
+\item $11$
+\item $7$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{3}{Razões e proporções}{teal}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 2 (Razões, Proporções e Grandezas Proporcionais).\par\smallskip
+\textbf{Dica de prova:} Em uma proporção $\frac{a}{b} = \frac{c}{d}$, o produto dos meios é igual ao produto dos extremos ($a \cdot d = b \cdot c$). Em problemas de escalas cartográficas ($E = d/D$), converta obrigatoriamente todas as medidas para a mesma unidade antes de operar.}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Conceito de Razão:} Razão entre dois números $a$ e $b$ ($b \neq 0$) é o quociente $\frac{a}{b}$ ou $a:b$, sendo $a$ o \textit{antecedente} e $b$ o \textit{consequente}.
+  Para simplificar uma razão à forma irredutível, divide-se o antecedente e o consequente pelo seu máximo divisor comum: $\frac{12}{20} = \frac{12 \div 4}{20 \div 4} = \frac{3}{5}$.
+\item \textbf{Proporção e Propriedade Fundamental:} Proporção é a igualdade entre duas razões.
+  $$\frac{a}{b} = \frac{c}{d} \iff a \cdot d = b \cdot c \quad (b, d \neq 0)$$
+  \textit{Exemplo:} Se $\frac{x}{9} = \frac{8}{12}$, então $12x = 9 \times 8 = 72 \implies x = \frac{72}{12} = 6$.
+\item \textbf{Propriedade da Constante de Proporcionalidade ($k$):}
+  $$\frac{a}{b} = \frac{c}{d} = k \implies \frac{a + c}{b + d} = k \quad \text{e} \quad \frac{a - c}{b - d} = k$$
+  Se $A$ e $B$ estão na razão $3:5$ e sua soma é $64$, escreve-se: $A = 3k$ e $B = 5k$.
+  Logo, $3k + 5k = 64 \implies 8k = 64 \implies k = 8$. Portanto, $A = 3 \times 8 = 24$ e $B = 5 \times 8 = 40$.
+\item \textbf{Escala Numérica Cartográfica:} A escala $E$ relaciona a distância no desenho ($d$) com a distância real correspondente ($D$):
+  $$E = \frac{d}{D}$$
+  \textit{Cuidado com as unidades:} Ambas as grandezas devem estar na mesma unidade de medida ($1\ \text{km} = 1.000\ \text{m} = 100.000\ \text{cm}$).
+  Em um mapa de escala $1:500.000$, cada $1\ \text{cm}$ representa $500.000\ \text{cm} = 5\ \text{km}$. Logo, $4\ \text{cm}$ representam $4 \times 5\ \text{km} = 20\ \text{km}$.
+\item \textbf{Velocidade Média como Razão entre Grandezas:}
+  $$v_m = \frac{\Delta s}{\Delta t}$$
+  Ao calcular velocidade média, converta minutos em fração decimal de hora: $2\text{h}30\text{min} = 2 + \frac{30}{60} = 2{,}5\ \text{h}$. Logo, $\frac{180\ \text{km}}{2{,}5\ \text{h}} = 72\ \text{km/h}$.
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 3.1} --- A razão entre $12$ e $20$, na forma irredutível, é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $\dfrac{2}{5}$
+\item $\dfrac{3}{5}$
+\item $\dfrac{5}{3}$
+\item $\dfrac{4}{5}$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 3.2} --- Se $\dfrac{x}{9}=\dfrac{8}{12}$, então $x$ vale:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $12$
+\item $5$
+\item $6$
+\item $8$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 3.3} --- Em um mapa de escala $1:500\,000$, 4 cm representam, na realidade:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 20 km
+\item 4 km
+\item 2 km
+\item 200 km
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 3.4} --- Um carro percorre 180 km em 2 h 30 min. Sua velocidade média é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 75 km/h
+\item 60 km/h
+\item 90 km/h
+\item 72 km/h
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 3.5} --- $A$ e $B$ estão na razão $3:5$ e $A+B=64$. O valor de $A$ é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $12$
+\item $32$
+\item $40$
+\item $24$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{4}{Divisão em partes proporcionais}{teal}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 2 (Divisão Proporcional Direta, Inversa e Composta).\par\smallskip
+\textbf{Dica de prova:} Divisão direta: determine a constante $k = \text{Total} / (\sum \text{pesos})$. Divisão inversa: dividir de forma inversamente proporcional a $a, b, c$ equivale a dividir diretamente pelos inversos $1/a, 1/b, 1/c$. Reduza os inversos ao mesmo denominador para operar com inteiros.}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Divisão Diretamente Proporcional:}
+  Repartir uma quantidade total $S$ em partes $x, y, z$ diretamente proporcionais aos coeficientes $a, b, c$:
+  $$\frac{x}{a} = \frac{y}{b} = \frac{z}{c} = k = \frac{x + y + z}{a + b + c} = \frac{S}{a + b + c}$$
+  As partes individuais são calculadas multiplicando cada peso pela constante: $x = a \cdot k$, $y = b \cdot k$, $z = c \cdot k$.
+  \textit{Exemplo:} Dividir $360$ proporcionalmente a $2, 3$ e $4$:
+  $$k = \frac{360}{2 + 3 + 4} = \frac{360}{9} = 40 \implies \text{partes: } 2 \times 40 = 80,\ 3 \times 40 = 120,\ 4 \times 40 = 160$$
+\item \textbf{Divisão Inversamente Proporcional:}
+  Dividir um número $S$ em partes inversamente proporcionais a $a$ e $b$ equivale a dividi-lo em partes diretamente proporcionais aos seus inversos $\frac{1}{a}$ e $\frac{1}{b}$.
+  $$\frac{x}{1/a} = \frac{y}{1/b} = k \implies x \cdot a = y \cdot b = k$$
+  \textit{Regra prática de conversão para inteiros:} Reduzem-se as frações inversas ao mesmo denominador comum (MMC) e usam-se apenas os numeradores inteiros obtidos.
+  \textit{Exemplo:} Dividir $120$ inversamente a $2$ e $3$. Os inversos são $\frac{1}{2}$ e $\frac{1}{3}$. Com denominador comum $6$, obtêm-se $\frac{3}{6}$ e $\frac{2}{6}$. Os pesos proporcionais diretos são $3$ e $2$.
+  Constante: $k = \frac{120}{3 + 2} = \frac{120}{5} = 24$. As partes são $3 \times 24 = 72$ e $2 \times 24 = 48$ (a maior parte é 72).
+\item \textbf{Divisão Composta (Múltiplos Critérios):}
+  Se a partilha de lucros ou despesas deve ser proporcional ao capital investido $c_i$ e ao tempo $t_i$, divide-se diretamente pelo produto das grandezas: $p_i = c_i \cdot t_i$.
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 4.1} --- Divide-se $360$ em partes diretamente proporcionais a $2$, $3$ e $4$. A maior parte é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $160$
+\item $120$
+\item $180$
+\item $140$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 4.2} --- Dois sócios investiram R\$ 2.000 e R\$ 4.000 e o lucro foi de R\$ 9.000, dividido proporcionalmente. O sócio que investiu menos recebe:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item R\$ 3.000
+\item R\$ 4.500
+\item R\$ 2.000
+\item R\$ 6.000
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 4.3} --- Divide-se $120$ em partes inversamente proporcionais a $2$ e $3$. A maior parte é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $80$
+\item $48$
+\item $60$
+\item $72$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 4.4} --- Um prêmio de R\$ 1.500 é dividido entre três pessoas de $10$, $12$ e $18$ anos, em partes proporcionais às idades. Quem tem $12$ anos recebe:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item R\$ 375
+\item R\$ 500
+\item R\$ 450
+\item R\$ 400
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 4.5} --- Uma herança de R\$ 5.400 é dividida entre dois filhos na razão $4:5$. A diferença entre as partes é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item R\$ 800
+\item R\$ 600
+\item R\$ 400
+\item R\$ 1.200
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{5}{Regra de três simples e composta}{teal}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 2 (Grandezas Proporcionais e Regra de Três).\par\smallskip
+\textbf{Dica de prova:} Fixe uma seta na coluna da incógnita. Compare cada uma das outras grandezas com ela: se o aumento de uma faz a incógnita aumentar, são \textit{diretas} (mesmo sentido da seta); se faz a incógnita diminuir, são \textit{inversas} (sentido oposto). Inverta as frações das grandezas inversas antes de calcular.}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Comportamento das Grandezas:}
+  \begin{itemize}[nosep]
+  \item \textit{Diretamente Proporcionais (DP):} Quando a variação de uma provoca a variação da outra no mesmo sentido e na mesma razão ($\frac{y}{x} = k$). Ex.: quantidade de arroz e preço total; horas trabalhadas e produção.
+  \item \textit{Inversamente Proporcionais (IP):} Quando o aumento de uma acarreta a redução proporcional da outra ($x \cdot y = k$). Ex.: número de operários e dias de execução; velocidade de um veículo e tempo de trajeto.
+  \end{itemize}
+\item \textbf{Regra de Três Simples:}
+  \begin{itemize}[nosep]
+  \item Direta: $\frac{A_1}{A_2} = \frac{B_1}{B_2} \implies A_1 B_2 = A_2 B_1$. Ex.: 3 kg custam R\$ 18, logo 5 kg custam $\frac{18 \times 5}{3} = 30$.
+  \item Inversa: $\frac{A_1}{A_2} = \frac{B_2}{B_1} \implies A_1 B_1 = A_2 B_2$. Ex.: 5 operários levam 12 dias; 8 operários levarão $x = \frac{5 \times 12}{8} = 7{,}5$ dias.
+  \end{itemize}
+\item \textbf{Regra de Três Composta (Método Prático das Proporções):}
+  \begin{enumerate}[nosep,label=\arabic*.]
+  \item Isola-se a razão contendo a incógnita: $\frac{x_1}{x_2}$.
+  \item Compara-se cada uma das demais grandezas isoladamente com a grandeza da incógnita: se direta, preserva-se a razão $\frac{A_1}{A_2}$; se inversa, inverte-se para $\frac{A_2}{A_1}$.
+  \item Iguala-se a razão da incógnita ao produto das demais razões ajustadas:
+    $$\frac{x_1}{x_2} = \left(\frac{A_1}{A_2}\right)^* \cdot \left(\frac{B_1}{B_2}\right)^* \dots$$
+  \end{enumerate}
+\item \textbf{Método de Homem-Hora e Processo $\times$ Produto:}
+  Em problemas de operários e jornadas: $\text{Trabalho Total (homem-hora)} = \text{operários} \times \text{dias} \times \text{horas/dia}$.
+  Exemplo: 10 operários a 8 h/dia por 15 dias produzem $10 \times 8 \times 15 = 1.200$ h-h.
+  Com 12 operários a 5 h/dia, a capacidade diária é $12 \times 5 = 60$ h-h/dia. Logo, tempo $= \frac{1.200}{60} = 20$ dias.
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 5.1} --- Cinco operários constroem um muro em 12 dias. Em quantos dias 8 operários, no mesmo ritmo, constroem o mesmo muro?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 19,2 dias
+\item 12 dias
+\item 7,5 dias
+\item 6 dias
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 5.2} --- Três quilos de arroz custam R\$ 18. Quanto custam 5 quilos?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item R\$ 30
+\item R\$ 27
+\item R\$ 36
+\item R\$ 24
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 5.3} --- Seis máquinas produzem 900 peças em 5 dias. Quantas peças 10 máquinas, no mesmo ritmo, produzem em 8 dias?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 2.400
+\item 1.440
+\item 3.000
+\item 1.500
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 5.4} --- Um carro a 60 km/h faz um percurso em 4 horas. A 80 km/h, fará o mesmo percurso em:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 3 horas
+\item 3 h 20 min
+\item 2 h 30 min
+\item 5 horas
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 5.5} --- Dez operários, trabalhando 8 horas por dia, constroem uma casa em 15 dias. Com 12 operários trabalhando 5 horas por dia, a casa sai em:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 25 dias
+\item 20 dias
+\item 18 dias
+\item 16 dias
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{6}{Porcentagem}{teal}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 3 (Matemática Comercial: Razão Centesimal, Variação Percentual, Acréscimos e Descontos Sucessivos).\par\smallskip
+\textbf{Dica de prova:} Um acréscimo de $p\%$ equivale a multiplicar por $(1 + p/100)$; um decréscimo de $p\%$ equivale a multiplicar por $(1 - p/100)$. Nunca some taxas sucessivas: aumentos e descontos consecutivos incidem sobre o valor já atualizado.}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Conceito e Fatores de Multiplicação (Atualização):}
+  A taxa percentual $i = \frac{p}{100}$ gera os seguintes multiplicadores sobre o valor inicial $V_0$:
+  \begin{itemize}[nosep]
+  \item \textit{Fator de Aumento ($F_a$):} $V_f = V_0 \cdot (1 + i)$. Ex.: aumento de $15\% \implies F_a = 1 + 0{,}15 = 1{,}15$.
+  \item \textit{Fator de Desconto ($F_d$):} $V_f = V_0 \cdot (1 - i)$. Ex.: desconto de $25\% \implies F_d = 1 - 0{,}25 = 0{,}75$.
+  \end{itemize}
+\item \textbf{Aumentos e Descontos Sucessivos:}\par
+  O valor final ap\'os sucessivas varia\c{c}\~oes percentuais $i_1, i_2, \dots, i_n$ \'e dado por:
+  $$V_f = V_0 \cdot (1 \pm i_1) \cdot (1 \pm i_2) \dots (1 \pm i_n)$$
+  \textit{Pegadinha clássica de concurso:} Um produto de R\$ 200 sofre aumento de 15\% e depois desconto de 15\%:
+  $$V_f = 200 \times 1{,}15 \times 0{,}85 = 200 \times 0{,}9775 = \text{R\$\ } 195{,}50$$
+  Houve prejuízo líquido de $2{,}25\%$, pois $(1 + i)(1 - i) = 1 - i^2$. As variações não se anulam!
+\item \textbf{Variação Percentual Relativa ($\Delta\%$):}
+  $$\Delta\% = \frac{V_{\text{final}} - V_{\text{inicial}}}{V_{\text{inicial}}} \times 100\%$$
+  O denominador é sempre o valor inicial de referência. Ex.: salário que passa de R\$ 2.500 para R\$ 2.750 teve aumento de $\frac{250}{2.500} = 0{,}10 = 10\%$.
+\item \textbf{Percentual de Subgrupos e Proporções em Amostras:}
+  Em uma turma de 40 alunos com 14 meninos, as meninas somam $40 - 14 = 26$. A taxa de meninas é $\frac{26}{40} = \frac{13}{20} = 0{,}65 = 65\%$.
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 6.1} --- Quanto é 20\% de 350?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 35
+\item 70
+\item 60
+\item 75
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 6.2} --- Um produto de R\$ 200 sofre aumento de 15\% e, em seguida, desconto de 15\%. O preço final é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item R\$ 205,50
+\item R\$ 200,00
+\item R\$ 190,00
+\item R\$ 195,50
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 6.3} --- O salário de R\$ 2.500 passou para R\$ 2.750. O aumento percentual foi de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 11\%
+\item 10\%
+\item 9\%
+\item 25\%
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 6.4} --- Um produto de R\$ 480 recebe 25\% de desconto. O novo preço é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item R\$ 360
+\item R\$ 120
+\item R\$ 380
+\item R\$ 455
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 6.5} --- Em uma turma de 40 alunos, 14 são meninos. O percentual de meninas é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 65\%
+\item 35\%
+\item 26\%
+\item 60\%
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{7}{Princípios de contagem e probabilidade}{teal}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 10 (Princípio Fundamental da Contagem) e Cap. 11 (Probabilidade). Complemento: Carvalho \& Campos, ``Raciocínio Lógico Simplificado''.\par\smallskip
+\textbf{Dica de prova:} Princípio multiplicativo: se uma ação ocorre em etapas sucessivas e independentes, multiplicam-se as possibilidades de cada etapa. Probabilidade clássica: divida o número de casos favoráveis pelo total de casos possíveis: $P(A) = n(A)/n(\Omega)$.}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Princípios Básicos de Contagem:}
+  \begin{itemize}[nosep]
+  \item \textit{Princípio Aditivo (Conectivo ``OU''):} Se as opções são mutuamente exclusivas, somam-se as possibilidades: $N = n_1 + n_2$.
+  \item \textit{Princípio Multiplicativo / PFC (Conectivo ``E''):} Se uma escolha é feita em etapas consecutivas independentes com $n_1, n_2, \dots, n_k$ alternativas, o total de modos é $N = n_1 \cdot n_2 \dots n_k$.
+    \textit{Exemplo:} 3 camisas e 4 calças permitem $3 \times 4 = 12$ combinações de vestuário.
+  \end{itemize}
+\item \textbf{Conceito Clássico de Probabilidade (Espaço Amostral Equiprovável):}
+  $$P(A) = \frac{n(A)}{n(\Omega)} = \frac{\text{número de casos favoráveis}}{\text{número total de casos possíveis}}, \quad 0 \le P(A) \le 1$$
+  \textit{Exemplo:} Lançamento de um dado honesto ($\Omega = \{1,2,3,4,5,6\}$). Múltiplos de 3: $A = \{3, 6\}$. Logo, $P(A) = \frac{2}{6} = \frac{1}{3}$.
+\item \textbf{Evento Complementar ($A^c$):}
+  $$P(A^c) = 1 - P(A) \iff P(A) + P(A^c) = 1$$
+  Estratégia para ``obter pelo menos um'': $P(\text{ao menos um sucesso}) = 1 - P(\text{nenhum sucesso})$.
+\item \textbf{Adição de Probabilidades (União de Eventos):}
+  $$P(A \cup B) = P(A) + P(B) - P(A \cap B)$$
+  Se os eventos forem mutuamente exclusivos ($A \cap B = \emptyset$), então $P(A \cap B) = 0$, simplificando para $P(A \cup B) = P(A) + P(B)$.
+\item \textbf{Multiplicação de Probabilidades (Eventos Independentes):}
+  A ocorrência de um evento não altera a probabilidade do outro:
+  $$P(A \cap B) = P(A) \cdot P(B)$$
+  \textit{Exemplo:} Lançar uma moeda honesta 3 vezes consecutivas e obter 3 caras: $P = \frac{1}{2} \times \frac{1}{2} \times \frac{1}{2} = \frac{1}{8}$.
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 7.1} --- Ao lançar um dado honesto, a probabilidade de obter um múltiplo de 3 é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $\dfrac{1}{2}$
+\item $\dfrac{1}{3}$
+\item $\dfrac{1}{6}$
+\item $\dfrac{2}{3}$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 7.2} --- Uma urna tem 4 bolas vermelhas e 6 azuis. A probabilidade de sortear uma vermelha é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $\dfrac{2}{5}$
+\item $\dfrac{1}{4}$
+\item $\dfrac{3}{5}$
+\item $\dfrac{4}{6}$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 7.3} --- Uma pessoa tem 3 camisas e 4 calças. De quantas maneiras pode se vestir?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 9
+\item 24
+\item 7
+\item 12
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 7.4} --- Lançando uma moeda honesta 3 vezes, a probabilidade de saírem 3 caras é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $\dfrac{1}{3}$
+\item $\dfrac{1}{6}$
+\item $\dfrac{1}{8}$
+\item $\dfrac{3}{8}$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 7.5} --- Se $A$ e $B$ são eventos mutuamente exclusivos com $P(A)=0{,}5$ e $P(B)=0{,}3$, então $P(A\cup B)$ vale:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $0{,}2$
+\item $0{,}15$
+\item $0{,}8$
+\item $0{,}65$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{8}{Operações com conjuntos}{teal}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 1 (Teoria dos Conjuntos e Diagramas de Venn). Sérgio Carvalho \& Weber Campos, ``Raciocínio Lógico Simplificado'': Cap. 3 (Diagramas Lógicos).\par\smallskip
+\textbf{Dica de prova:} Ao resolver problemas de conjuntos por diagramas de Venn, desenhe os círculos e comece sempre preenchendo as regiões mais internas (interseções triplas e duplas), subtraindo-as sucessivamente dos totais individuais.}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Relações e Notações Fundamentais:}
+  \begin{itemize}[nosep]
+  \item Relação de pertinência: liga elemento a conjunto ($x \in A$ ou $x \notin A$).
+  \item Relação de inclusão: liga subconjunto a conjunto ($A \subset B$, $A$ está contido em $B$).
+  \end{itemize}
+\item \textbf{Operações Fundamentais entre Conjuntos:}
+  \begin{itemize}[nosep]
+  \item \textit{União ($A \cup B$):} Reúne todos os elementos pertencentes a $A$, a $B$ ou a ambos: $\{x \mid x \in A \text{ ou } x \in B\}$.
+  \item \textit{Interseção ($A \cap B$):} Contém apenas os elementos comuns: $\{x \mid x \in A \text{ e } x \in B\}$.
+  \item \textit{Diferença ($A - B$ ou $A \setminus B$):} Elementos exclusivos de $A$ que não pertencem a $B$: $\{x \mid x \in A \text{ e } x \notin B\}$.
+  \item \textit{Complementar ($\complement_U A$ ou $\bar{A}$):} Diferença $U - A$, onde $U$ é o conjunto universo.
+  \end{itemize}
+\item \textbf{Princípio da Inclusão-Exclusão:}
+  \begin{itemize}[nosep]
+  \item Para 2 conjuntos: $n(A \cup B) = n(A) + n(B) - n(A \cap B)$.
+    Se $n(A) = 20$, $n(B) = 15$ e $n(A \cap B) = 8$, temos $n(A \cup B) = 20 + 15 - 8 = 27$.
+  \item Elementos fora da união: $n(\text{Nenhum}) = n(U) - n(A \cup B)$. Em um grupo de 100 pessoas com 60 no futebol, 45 no vôlei e 20 em ambos: $n(F \cup V) = 60 + 45 - 20 = 85$. Fora de ambos: $100 - 85 = 15$.
+  \end{itemize}
+\item \textbf{Conjunto das Partes e Subconjuntos:}
+  O número de subconjuntos de um conjunto finito com $n$ elementos é dado por:
+  $$n(\mathcal{P}(A)) = 2^n$$
+  Um conjunto com 4 elementos possui $2^4 = 16$ subconjuntos (incluindo o conjunto vazio $\emptyset$ e o próprio conjunto).
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 8.1} --- Sendo $A=\{1,2,3,4\}$ e $B=\{3,4,5\}$, então $A\cap B$ é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $\{1,2\}$
+\item $\{3,4\}$
+\item $\{1,2,3,4,5\}$
+\item $\{5\}$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 8.2} --- Se $n(A)=20$, $n(B)=15$ e $n(A\cap B)=8$, então $n(A\cup B)$ é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $27$
+\item $7$
+\item $23$
+\item $35$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 8.3} --- Em um grupo de 100 pessoas, 60 gostam de futebol, 45 de vôlei e 20 de ambos. Quantas não gostam de nenhum dos dois?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 20
+\item 15
+\item 25
+\item 5
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 8.4} --- Sendo $A=\{1,2,3,5\}$ e $B=\{2,5,7\}$, então $A-B$ é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $\{2,5\}$
+\item $\{7\}$
+\item $\{1,3,7\}$
+\item $\{1,3\}$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 8.5} --- Quantos subconjuntos possui um conjunto com 4 elementos?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 8
+\item 32
+\item 4
+\item 16
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{9}{Sistema métrico: medidas de tempo, comprimento, área e volume}{teal}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 15 (Geometria Espacial: Unidades de Medida, Prismas e Volumes).\par\smallskip
+\textbf{Dica de prova:} Memorize a ponte entre volume e capacidade: $1\ \text{m}^3 = 1.000\ \text{L}$, $1\ \text{dm}^3 = 1\ \text{L}$ e $1\ \text{cm}^3 = 1\ \text{mL}$. Em medidas lineares, cada salto de unidade multiplica/divide por $10$; em área, por $10^2 = 100$; em volume, por $10^3 = 1.000$.}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Medidas de Comprimento (Escala Linear $\times 10^1$ / $\div 10^1$):}
+  $$\text{km} \quad \longleftrightarrow \quad \text{hm} \quad \longleftrightarrow \quad \text{dam} \quad \longleftrightarrow \quad \text{m} \quad \longleftrightarrow \quad \text{dm} \quad \longleftrightarrow \quad \text{cm} \quad \longleftrightarrow \quad \text{mm}$$
+  Cada salto à direita multiplica por 10; à esquerda, divide por 10. Ex.: $3{,}5\ \text{km} = 3{,}5 \times 1.000\ \text{m} = 3.500\ \text{m}$.
+\item \textbf{Medidas de Superfície / Área (Escala Quadrática $\times 100$ / $\div 100$):}
+  $$\text{km}^2 \quad \longleftrightarrow \quad \text{hm}^2 \quad \longleftrightarrow \quad \text{dam}^2 \quad \longleftrightarrow \quad \text{m}^2 \quad \longleftrightarrow \quad \text{dm}^2 \quad \longleftrightarrow \quad \text{cm}^2 \quad \longleftrightarrow \quad \text{mm}^2$$
+  Como $1\ \text{m} = 100\ \text{cm}$, elevando ao quadrado temos $1\ \text{m}^2 = (100\ \text{cm})^2 = 10.000\ \text{cm}^2$.
+  Logo, $2{,}5\ \text{m}^2 = 2{,}5 \times 10.000 = 25.000\ \text{cm}^2$. ($1\ \text{ha} = 1\ \text{hm}^2 = 10.000\ \text{m}^2$).
+\item \textbf{Medidas de Volume (Escala Cúbica $\times 1.000$ / $\div 1.000$):}
+  Cada salto de unidade volumétrica multiplica ou divide por $10^3 = 1.000$:
+  $$(1\ \text{m})^3 = (10\ \text{dm})^3 = 1.000\ \text{dm}^3 \quad \text{e} \quad (1\ \text{dm})^3 = (10\ \text{cm})^3 = 1.000\ \text{cm}^3$$
+\item \textbf{Pontes Fundamentais entre Capacidade e Volume:}
+  $$1\ \text{m}^3 = 1.000\ \text{litros (L)}, \qquad 1\ \text{dm}^3 = 1\ \text{L}, \qquad 1\ \text{cm}^3 = 1\ \text{mL}$$
+  \textit{Volume do Paralelepípedo Retângulo:} $V = \text{comprimento} \times \text{largura} \times \text{altura}$.
+  Um reservatório de dimensões $2\ \text{m} \times 3\ \text{m} \times 1{,}5\ \text{m}$ tem $V = 9\ \text{m}^3 = 9 \times 1.000\ \text{L} = 9.000\ \text{L}$.
+\item \textbf{Medidas de Tempo (Base Sexagesimal):}
+  $$1\ \text{h} = 60\ \text{min} = 3.600\ \text{s}, \quad 1\ \text{min} = 60\ \text{s}$$
+  \textit{Conversão mista:} 2 horas e 45 minutos equivalem a $2 \times 60 + 45 = 120 + 45 = 165\ \text{minutos}$ (ou $2{,}75\ \text{horas}$).
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 9.1} --- 2 horas e 45 minutos correspondem a quantos minutos?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 185
+\item 245
+\item 165
+\item 145
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 9.2} --- 3,5 km correspondem a quantos metros?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 3.500
+\item 350
+\item 35
+\item 35.000
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 9.3} --- $2{,}5\ \text{m}^2$ correspondem a quantos $\text{cm}^2$?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $2.500$
+\item $250.000$
+\item $25.000$
+\item $250$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 9.4} --- $1{,}2\ \text{m}^3$ equivalem a quantos litros?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 120
+\item 1.200
+\item 12.000
+\item 12
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 9.5} --- Um reservatório tem 2 m de comprimento, 3 m de largura e 1,5 m de altura. Sua capacidade, em litros, é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 90.000
+\item 9.000
+\item 6.500
+\item 900
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{10}{Sequências e padrões lógicos}{teal}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 4 (Progressões Aritméticas e Progressões Geométricas). Sérgio Carvalho \& Weber Campos, ``Raciocínio Lógico Simplificado''.\par\smallskip
+\textbf{Dica de prova:} Primeiro calcule a diferença entre termos consecutivos (se constante $\to$ PA). Se não for, calcule a divisão entre termos consecutivos (se constante $\to$ PG). Se não for nenhuma das duas, verifique sequências alternadas, quadrados perfeitos ou sequência de Fibonacci ($a_n = a_{n-1} + a_{n-2}$).}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Progressão Aritmética (PA):}
+  Sequência numérica em que a diferença entre qualquer termo e seu antecessor imediato é uma constante $r$ (razão): $r = a_n - a_{n-1}$.
+  \begin{itemize}[nosep]
+  \item \textit{Termo Geral da PA:} $a_n = a_1 + (n - 1)r$ ou $a_n = a_k + (n - k)r$.
+    Ex.: Na PA $(2, 5, 8, 11, \dots)$, temos $a_1 = 2$ e $r = 3$. O 10º termo é $a_{10} = 2 + (10 - 1) \times 3 = 2 + 27 = 29$.
+  \item \textit{Soma dos $n$ Primeiros Termos da PA:} $S_n = \frac{(a_1 + a_n) \cdot n}{2}$.
+    Ex.: Soma de 1 a 50: $S_{50} = \frac{(1 + 50) \times 50}{2} = 51 \times 25 = 1.275$.
+  \end{itemize}
+\item \textbf{Progressão Geométrica (PG):}
+  Sequência numérica em que o quociente entre qualquer termo e seu antecessor imediato é uma constante $q$ (razão): $q = \frac{a_n}{a_{n-1}}$.
+  \begin{itemize}[nosep]
+  \item \textit{Termo Geral da PG:} $a_n = a_1 \cdot q^{n - 1}$.
+    Ex.: Na PG $(3, 6, 12, 24, \dots)$, com $a_1 = 3$ e $q = 2$, o 8º termo é $a_8 = 3 \cdot 2^{8-1} = 3 \cdot 2^7 = 3 \cdot 128 = 384$.
+  \item \textit{Soma da PG Finita:} $S_n = \frac{a_1 (q^n - 1)}{q - 1}$ ($q \neq 1$).
+  \item \textit{Soma da PG Infinita Decrescente ($-1 < q < 1$):} $S_\infty = \frac{a_1}{1 - q}$.
+  \end{itemize}
+\item \textbf{Sequência de Fibonacci e Relações de Recorrência:}
+  Cada termo subsequente aos dois primeiros é a soma dos dois anteriores imediatos:
+  $$F_1 = 1, \quad F_2 = 1, \quad F_n = F_{n-1} + F_{n-2} \quad (1, 1, 2, 3, 5, 8, 13, 21, 34, \dots)$$
+\item \textbf{Padrões Alfabéticos e Cíclicos:}
+  \begin{itemize}[nosep]
+  \item Sequências alfabéticas: associar cada letra à sua posição no alfabeto oficial ($A=1, B=2, C=3, \dots$). Ex.: A, C, E, G saltam uma letra (posições ímpares 1, 3, 5, 7 $\implies$ próxima é I, posição 9).
+  \item Sequências com repetição periódica de tamanho $T$: para identificar o termo na posição $N$, divide-se $N$ por $T$. O resto $r$ indica o elemento correspondente no bloco padrão.
+  \end{itemize}
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 10.1} --- Na sequência $2, 5, 8, 11, \ldots$, o $10^\circ$ termo é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $30$
+\item $32$
+\item $29$
+\item $28$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 10.2} --- Na sequência $3, 6, 12, 24, \ldots$, o $8^\circ$ termo é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $768$
+\item $96$
+\item $384$
+\item $192$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 10.3} --- Na sequência $1, 1, 2, 3, 5, 8, 13, \ldots$, o próximo termo é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $20$
+\item $21$
+\item $18$
+\item $26$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 10.4} --- Na sequência de letras A, C, E, G, ..., a próxima letra é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item J
+\item I
+\item K
+\item H
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 10.5} --- A soma dos números inteiros de $1$ a $50$ é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $1300$
+\item $2550$
+\item $1250$
+\item $1275$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{11}{Proposições, relações e inferências}{teal}
+\caixa{\textbf{Onde estudar:} Sérgio Carvalho \& Weber Campos, ``Raciocínio Lógico Simplificado'': Cap. 1 (Fundamentos de Lógica: Proposições e Tabela-Verdade), Cap. 3 (Diagramas Lógicos) e Cap. 4 (Lógica de Argumentação).\par\smallskip
+\textbf{Dica de prova:} Proposição é uma oração declarativa que expressa um pensamento completo e admite valor V ou F. Perguntas (?), exclamações (!), ordens (imperativo) e sentenças abertas com incógnitas não são proposições. O condicional $p \to q$ só é falso se o antecedente for V e o consequente for F (Vera Fischer é Falsa).}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Conceito de Proposição e Princípios Fundamentais:}
+  Proposição lógica é uma sentença declarativa, expressa em palavras ou símbolos, que exprime um juízo completo e admite um, e somente um, valor lógico: \textbf{Verdadeiro (V)} ou \textbf{Falso (F)}.
+  \begin{itemize}[nosep]
+  \item \textit{Princípio da Identidade:} Uma proposição verdadeira é verdadeira; uma proposição falsa é falsa ($p \to p$).
+  \item \textit{Princípio da Não-Contradição:} Nenhuma proposição pode ser verdadeira e falsa ao mesmo tempo ($\neg(p \wedge \neg p)$).
+  \item \textit{Princípio do Terceiro Excluído:} Toda proposição ou é verdadeira ou é falsa, inexistindo terceiro valor lógico ($p \vee \neg p$).
+  \end{itemize}
+\item \textbf{Tabela-Verdade dos Conectivos Lógicos Fundamentais:}
+  \begin{center}\small
+  \begin{tabular}{|c|c|c|c|c|c|c|}
+  \hline
+  \rowcolor{navy}\color{white}\bfseries $p$ & \color{white}\bfseries $q$ & \color{white}\bfseries $p \wedge q$ (e) & \color{white}\bfseries $p \vee q$ (ou) & \color{white}\bfseries $p \veebar q$ (ou..ou) & \color{white}\bfseries $p \to q$ (se..então) & \color{white}\bfseries $p \leftrightarrow q$ (sse) \\
+  \hline
+  V & V & \textbf{V} & V & F & \textbf{V} & \textbf{V} \\
+  V & F & F & V & \textbf{V} & \textbf{F} & F \\
+  F & V & F & V & \textbf{V} & \textbf{V} & F \\
+  F & F & F & \textbf{F} & F & \textbf{V} & \textbf{V} \\
+  \hline
+  \end{tabular}
+  \end{center}
+  \textit{Regra de ouro do condicional ($p \to q$):} Só assume valor Falso quando o antecedente $p$ for Verdadeiro e o consequente $q$ for Falso. Se o antecedente for Falso, o condicional é \textbf{sempre Verdadeiro}, qualquer que seja o valor do consequente!
+\item \textbf{Regras Clássicas de Inferência Argumentativa:}
+  \begin{itemize}[nosep]
+  \item \textit{Modus Ponens (Afirmação do Antecedente):} Dadas as premissas $p \to q$ e $p$, infere-se validamente $q$.
+  \item \textit{Modus Tollens (Negação do Consequente):} Dadas as premissas $p \to q$ e $\neg q$, infere-se validamente $\neg p$. Ex.: ``Se chove, o chão molha'' e ``o chão não está molhado'' $\implies$ ``não choveu''.
+  \item \textit{Silogismo Categórico (Transitividade):} ``Todo gato é mamífero'' e ``todo mamífero é animal'' $\implies$ ``todo gato é animal''.
+  \end{itemize}
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 11.1} --- Qual das sentenças abaixo é uma proposição lógica?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Que dia lindo!
+\item Feche a porta.
+\item Que horas são?
+\item 7 é um número primo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 11.2} --- A negação de ``Todos os alunos passaram'' é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Todos os alunos reprovaram.
+\item Nenhum aluno passou.
+\item Algum aluno passou.
+\item Pelo menos um aluno não passou.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 11.3} --- Sabe-se que ``Se chove, então o chão fica molhado'' é verdadeira e que o chão não está molhado. Conclui-se que:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item não choveu.
+\item choveu.
+\item o chão está seco porque choveu.
+\item pode ter chovido.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 11.4} --- A proposição ``Se $2>3$, então $5>4$'' é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item indeterminada.
+\item verdadeira.
+\item falsa.
+\item nem verdadeira nem falsa.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 11.5} --- Todo gato é mamífero e todo mamífero é animal. Logo:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item todo animal é mamífero.
+\item todo gato é animal.
+\item todo animal é gato.
+\item nenhum gato é animal.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{12}{Interpretação de gráficos e tabelas}{teal}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 12 (Estatística: Tabelas de Frequências e Tipos de Gráficos). Complemento: Carvalho \& Campos.\par\smallskip
+\textbf{Dica de prova:} Em gráficos de setores (pizza), o total ($100\%$) corresponde a $360^\circ$: monte uma regra de três simples para calcular o ângulo central ($\text{ângulo} = \frac{\text{fatia}}{\text{total}} \times 360^\circ$). Amplitude total é o valor máximo menos o valor mínimo ($A = x_{\max} - x_{\min}$).}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Tabelas de Distribuição de Frequências:}
+  \begin{itemize}[nosep]
+  \item \textit{Frequência Absoluta ($f_i$):} Número total de ocorrências de determinado valor ou classe na amostra coletada. Total de observações: $N = \sum f_i$.
+  \item \textit{Frequência Relativa ($f_{r_i}$):} Quociente entre a frequência absoluta e o total de observações: $f_{r_i} = \frac{f_i}{N}$ (ou em percentual: $f_{r_i} \times 100\%$). A soma das frequências relativas totaliza sempre $1$ ($100\%$).
+  \end{itemize}
+\item \textbf{Gráfico de Setores Circulares (Gráfico de Pizza):}
+  Adequado para ilustrar a participação de cada categoria na composição de um todo. O ângulo central $\alpha$ de cada fatia é diretamente proporcional à sua frequência relativa:
+  $$\frac{\alpha}{360^\circ} = \frac{f_i}{N} = \frac{p\%}{100\%} \implies \alpha = \left(\frac{f_i}{N}\right) \times 360^\circ$$
+  \textit{Exemplo:} Em uma pesquisa com $N = 240$ pessoas, $90$ preferem a opção A. O ângulo do setor é:
+  $$\alpha = \frac{90}{240} \times 360^\circ = \frac{3}{8} \times 360^\circ = 135^\circ$$
+\item \textbf{Gráficos de Barras, Colunas e Linhas:}
+  \begin{itemize}[nosep]
+  \item Gráficos de barras e colunas: usados para comparar variáveis categóricas ou discretas. O comprimento ou altura é rigorosamente proporcional ao valor representado.
+  \item Gráficos de linhas (poligonais): indicados para representar séries históricas temporais, evidenciando tendências de crescimento, declínio ou sazonalidade.
+  \end{itemize}
+\item \textbf{Medidas de Dispersão e Variação Básicas:}
+  \begin{itemize}[nosep]
+  \item \textit{Amplitude Total ($A$):} Diferença entre o maior e o menor valor de uma série: $A = x_{\max} - x_{\min}$.
+  \item \textit{Crescimento Percentual em Séries:} $\Delta\% = \frac{\text{Valor Final} - \text{Valor Inicial}}{\text{Valor Inicial}} \times 100\%$.
+    Ex.: Produção que passa de 400 para 500 unidades: $\frac{500 - 400}{400} = \frac{100}{400} = 25\%$.
+  \end{itemize}
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 12.1} --- As vendas mensais foram: jan 120, fev 150, mar 90, abr 180. Em qual mês houve o maior aumento em relação ao mês anterior?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Janeiro
+\item Abril
+\item Março
+\item Fevereiro
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 12.2} --- Em um gráfico de setores, 25\% correspondem ao grupo A, 35\% ao B e 40\% ao C. Se o total é de 800 pessoas, o grupo C tem:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 320 pessoas
+\item 280 pessoas
+\item 200 pessoas
+\item 400 pessoas
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 12.3} --- Em uma pesquisa com 240 pessoas, 90 preferem a opção A. Em um gráfico de setores, o ângulo desse setor é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $90^\circ$
+\item $135^\circ$
+\item $150^\circ$
+\item $120^\circ$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 12.4} --- As temperaturas máximas da semana foram: seg 22, ter 25, qua 19, qui 28, sex 26 (em $^\circ$C). A amplitude é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $28\,^\circ$C
+\item $6\,^\circ$C
+\item $3\,^\circ$C
+\item $9\,^\circ$C
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 12.5} --- A produção passou de 400 unidades em 2023 para 500 em 2024. O crescimento percentual foi de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 20\%
+\item 100\%
+\item 125\%
+\item 25\%
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{13}{Resolução de situações-problema}{teal}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 1 (Equações do 1º Grau, Problemas Aritméticos e Sistemas Lineares). Complemento: Carvalho \& Campos, ``Raciocínio Lógico Simplificado''.\par\smallskip
+\textbf{Dica de prova:} Traduza cuidadosamente cada frase para linguagem algébrica. Em problemas de torneiras que enchem juntas, some as frações do tanque preenchidas por unidade de tempo: $\frac{1}{T} = \frac{1}{t_1} + \frac{1}{t_2} \implies T = \frac{t_1 \cdot t_2}{t_1 + t_2}$.}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Modelagem Algébrica e Equações do 1º Grau:}
+  Consiste em transcrever sentenças da linguagem natural para a linguagem matemática:
+  \begin{itemize}[nosep]
+  \item ``O triplo da idade de uma pessoa'': $3x$.
+  \item ``Pai tem o triplo da idade do filho e juntos somam 48'': $x + 3x = 48 \implies 4x = 48 \implies x = 12$ anos.
+  \item ``Bandeirada fixa mais tarifa por km'': Função afim do tipo $C(x) = b + ax$. Ex.: R\$ 5,00 de taxa inicial fixa mais R\$ 2,00 por km em 18 km: $C = 5 + 2 \times 18 = 5 + 36 = \text{R\$\ } 41,00$.
+  \end{itemize}
+\item \textbf{Sistemas Lineares com Duas Incógnitas:}\par
+  Problemas com c\'edulas/moedas, misturas ou animais:
+  $$\begin{cases} x + y = Q \quad \text{(equação do quantitativo total de itens)} \\ v_1 x + v_2 y = V \quad \text{(equação do valor financeiro ou característico total)} \end{cases}$$
+  \textit{Exemplo:} 20 moedas de R\$ 0,50 e R\$ 1,00 totalizando R\$ 14,00:
+  Se $x$ é a quantidade de moedas de R\$ 1,00, as de R\$ 0,50 serão $20 - x$.
+  $$1{,}00 \cdot x + 0{,}50 \cdot (20 - x) = 14 \implies x + 10 - 0{,}5x = 14 \implies 0{,}5x = 4 \implies x = 8$$
+\item \textbf{Problemas Clássicos de Torneiras e Vazões Concomitantes:}
+  Se uma torneira enche um tanque em $t_1$ horas (vazão de $\frac{1}{t_1}$ tanque/h) e outra em $t_2$ horas (vazão de $\frac{1}{t_2}$ tanque/h), a vazão conjunta é a soma das frações:
+  $$\frac{1}{T} = \frac{1}{t_1} + \frac{1}{t_2} \implies T = \frac{t_1 \cdot t_2}{t_1 + t_2}$$
+  \textit{Exemplo:} Torneira de 6 horas e torneira de 3 horas abertas juntas:
+  $$T = \frac{6 \times 3}{6 + 3} = \frac{18}{9} = 2\ \text{horas}$$
+  (Se houvesse um ralo esvaziando o tanque em $t_3$ horas, sua vazão entraria com sinal negativo: $\frac{1}{T} = \frac{1}{t_1} + \frac{1}{t_2} - \frac{1}{t_3}$).
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 13.1} --- Maria comprou 3 cadernos a R\$ 12,50 cada e 2 canetas a R\$ 4,25 cada, e pagou com R\$ 50,00. O troco foi:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item R\$ 3,50
+\item R\$ 6,00
+\item R\$ 5,00
+\item R\$ 4,00
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 13.2} --- O pai tem o triplo da idade do filho e, juntos, somam 48 anos. A idade do filho é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 16 anos
+\item 12 anos
+\item 14 anos
+\item 24 anos
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 13.3} --- Uma torneira enche um tanque em 6 horas e outra, em 3 horas. Abertas juntas, enchem o tanque em:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 3 horas
+\item 2 horas
+\item 4 h 30 min
+\item 1 h 30 min
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 13.4} --- Uma corrida de táxi custa R\$ 5,00 de bandeirada mais R\$ 2,00 por km. Uma corrida de 18 km custa:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item R\$ 23,00
+\item R\$ 41,00
+\item R\$ 46,00
+\item R\$ 36,00
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 13.5} --- Em um cofre há 20 moedas, de R\$ 0,50 e de R\$ 1,00, totalizando R\$ 14,00. Quantas são as moedas de R\$ 1,00?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 12
+\item 10
+\item 8
+\item 6
+\end{enumerate}\end{samepage}\medskip
+\newpage
+\faixa{PARTE 2 --- Exclusivos do N\'ivel Superior}
+\begin{samepage}
+\topico{14}{Média aritmética simples e ponderada}{gold}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 12 (Estatística: Medidas de Tendência Central - Média Simples e Ponderada).\par\smallskip
+\textbf{Dica de prova:} A chave de quase toda questão de prova é a \textbf{soma total}: $\text{Soma} = n \cdot \bar{x}$. Se entra ou sai um elemento, recalcule a nova soma e divida pela nova quantidade. Na ponderada, divida SEMPRE pela soma dos pesos, nunca pela quantidade de elementos.}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Média Aritmética Simples ($\bar{x}$):}
+  Quociente entre a soma de todos os $n$ valores observados e o número total de valores:
+  $$\bar{x} = \frac{\sum_{i=1}^n x_i}{n} = \frac{x_1 + x_2 + \dots + x_n}{n}$$
+  \textbf{Relação Fundamental da Soma:} A soma dos elementos é igual ao produto da média pela quantidade de elementos:
+  $$\sum_{i=1}^n x_i = n \cdot \bar{x}$$
+  \textit{Exemplo de acréscimo:} Se a média de 5 números é 12, a soma total atual é $5 \times 12 = 60$. Para que a média de 6 números passe a ser 13, a nova soma total deve ser $6 \times 13 = 78$. O número a ser acrescentado é a diferença: $78 - 60 = 18$.
+\item \textbf{Retirada de Elementos de uma População Amostral:}
+  Ao remover um elemento de valor $x_{\text{ret}}$ de um conjunto de $n$ elementos:
+  $$\bar{x}_{\text{novo}} = \frac{S_{\text{inicial}} - x_{\text{ret}}}{n - 1} = \frac{n \cdot \bar{x}_{\text{inicial}} - x_{\text{ret}}}{n - 1}$$
+  \textit{Exemplo:} A média de 10 pessoas é 28 anos ($S = 10 \times 28 = 280$). Saindo uma pessoa de 55 anos, a nova soma das 9 pessoas restantes é $280 - 55 = 225$. A nova média é $\frac{225}{9} = 25\ \text{anos}$.
+\item \textbf{Média Aritmética Ponderada ($\bar{x}_p$):}
+  Atribui a cada valor $x_i$ um peso $p_i$ que reflete sua importância relativa:
+  $$\bar{x}_p = \frac{\sum_{i=1}^k x_i \cdot p_i}{\sum_{i=1}^k p_i} = \frac{x_1 p_1 + x_2 p_2 + \dots + x_k p_k}{p_1 + p_2 + \dots + p_k}$$
+  \textit{Exemplo:} Notas 6 (peso 2), 7 (peso 3) e 8 (peso 5):
+  $$\bar{x}_p = \frac{6 \times 2 + 7 \times 3 + 8 \times 5}{2 + 3 + 5} = \frac{12 + 21 + 40}{10} = \frac{73}{10} = 7{,}3$$
+\item \textbf{Propriedades de Invariância Linear da Média:}
+  \begin{itemize}[nosep]
+  \item Adicionando uma constante $c$ a todos os valores: $\bar{x}' = \bar{x} + c$.
+  \item Multiplicando todos os valores por uma constante $c$: $\bar{x}' = c \cdot \bar{x}$.
+  \end{itemize}
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 14.1} --- A média aritmética simples de 6, 8, 10 e 12 é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 9
+\item 10
+\item 8
+\item 40
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 14.2} --- Um aluno tirou 7 em uma prova de peso 2 e 9 em uma prova de peso 3. Sua média ponderada é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 8,5
+\item 8,0
+\item 8,2
+\item 16
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 14.3} --- A média de 5 números é 12. Qual número deve ser acrescentado para que a média dos 6 números seja 13?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 24
+\item 13
+\item 18
+\item 16
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 14.4} --- A média de idade de 10 pessoas é 28 anos. Saindo uma pessoa de 55 anos, a média das 9 restantes passa a ser:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 25 anos
+\item 26 anos
+\item 28 anos
+\item 27 anos
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 14.5} --- As notas 6, 7 e 8 têm pesos 2, 3 e 5, respectivamente. A média ponderada é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 7,3
+\item 7,5
+\item 7,0
+\item 21
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{15}{Equivalências e negações lógicas}{gold}
+\caixa{\textbf{Onde estudar:} Sérgio Carvalho \& Weber Campos, ``Raciocínio Lógico Simplificado'': Cap. 2 (Equivalência Lógica e Negação de Proposições) e Cap. 9 (Quantificadores).\par\smallskip
+\textbf{Dica de prova:} Memorize os três pilares mais cobrados: 1) Contrapositiva: $p \to q \equiv \neg q \to \neg p$; 2) Regra do NE-OU: $p \to q \equiv \neg p \vee q$; 3) Negação do condicional (Regra do MANÉ): $\neg(p \to q) \equiv p \wedge \neg q$ (Mantém a 1ª E Nega a 2ª). A negação de uma condicional NUNCA é outra condicional!}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Equivalências Fundamentais da Condicional ($p \to q$):}
+  Duas proposições são logicamente equivalentes ($\equiv$) quando possuem tabelas-verdade idênticas.
+  \begin{itemize}[nosep]
+  \item \textit{Contrapositiva (Inverte e Nega ambas):}
+    $$p \to q \equiv \neg q \to \neg p$$
+    Ex.: ``Se estudo, então passo'' $\equiv$ ``Se não passo, então não estudo''.
+  \item \textit{Equivalência com Disjunção Inclusiva (Regra do NE-OU):}
+    $$p \to q \equiv \neg p \vee q$$
+    (NEga o antecedente $p$ OU mantém o consequente $q$). Ex.: ``Se estudo, então passo'' $\equiv$ ``Não estudo ou passo''.
+  \end{itemize}
+\item \textbf{Leis de De Morgan (Negação de Conjunção e Disjunção):}
+  $$\neg(p \wedge q) \equiv \neg p \vee \neg q \qquad (\text{nega a primeira, troca ``e'' por ``ou'', nega a segunda})$$
+  $$\neg(p \vee q) \equiv \neg p \wedge \neg q \qquad (\text{nega a primeira, troca ``ou'' por ``e'', nega a segunda})$$
+\item \textbf{Negação da Condicional (Regra Mnemônica do MANÉ):}
+  $$\neg(p \to q) \equiv p \wedge \neg q$$
+  \textbf{MA}ntém a primeira proposição ($p$) \textbf{E} \textbf{NE}ga a segunda proposição ($q$).
+  \textit{Exemplo:} A negação de ``Se chove, então faz frio'' é: ``Chove e não faz frio''. Atenção: a negação de uma condicional nunca tem a forma ``se... então''!
+\item \textbf{Negação de Proposições Quantificadas (Proposições Categóricas):}
+  \begin{itemize}[nosep]
+  \item $\neg(\text{Todo } A \text{ é } B) \equiv \text{Algum } A \text{ não é } B$ (ou ``Pelo menos um $A$ não é $B$'' / ``Existe $A$ que não é $B$'').
+    \textbf{Atenção máxima:} A negação de ``Todo'' NUNCA é ``Nenhum''! Para derrubar uma afirmação universal, basta um único contraexemplo.
+  \item $\neg(\text{Nenhum } A \text{ é } B) \equiv \text{Algum } A \text{ é } B$ (ou ``Pelo menos um $A$ é $B$'').
+  \item $\neg(\text{Algum } A \text{ é } B) \equiv \text{Nenhum } A \text{ é } B$ (ou ``Todo $A$ não é $B$'').
+  \end{itemize}
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 15.1} --- A negação de $p\wedge q$ é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $p\vee q$
+\item $\neg p\wedge\neg q$
+\item $\neg p\vee\neg q$
+\item $\neg p\wedge q$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 15.2} --- A proposição $p\to q$ é logicamente equivalente a:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item $\neg p\to\neg q$
+\item $\neg q\to\neg p$
+\item $q\to p$
+\item $p\wedge\neg q$
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 15.3} --- Uma proposição equivalente a ``Se estudo, então passo'' é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Estudo e não passo.
+\item Se não estudo, então não passo.
+\item Não estudo ou passo.
+\item Se passo, então estudo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 15.4} --- A negação de ``Algum aluno foi aprovado'' é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Algum aluno não foi aprovado.
+\item Algum aluno foi reprovado.
+\item Nenhum aluno foi aprovado.
+\item Todo aluno foi aprovado.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 15.5} --- A negação de ``Se chove, então faz frio'' é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Chove e não faz frio.
+\item Não chove e faz frio.
+\item Se não chove, então não faz frio.
+\item Não chove ou não faz frio.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{16}{Análise combinatória básica}{gold}
+\caixa{\textbf{Onde estudar:} Manoel Paiva, ``Matemática'' (volume único): Cap. 10 (Análise Combinatória: Fatorial, Permutações, Arranjos e Combinações). Complemento: Carvalho \& Campos, ``Raciocínio Lógico Simplificado''.\par\smallskip
+\textbf{Dica de prova:} Faça a pergunta decisiva: \textbf{a ordem dos elementos gera um agrupamento novo?} Se a resposta for SIM, o problema é de \textit{Arranjo} ou \textit{Permutação} (senhas, pódios, cargos distintos). Se for NÃO, é de \textit{Combinação} (comissões, equipes, duplas onde todos têm função idêntica).}
+\end{samepage}
+
+\noindent{\bfseries\color{navy} Fundamentação Teórica e Fórmulas-Chave:}\par\nopagebreak
+\begin{itemize}[nosep,leftmargin=1.8em]
+\item \textbf{Fatorial de um Número Natural ($n!$):}
+  $$n! = n \cdot (n - 1) \cdot (n - 2) \dots 1, \quad \text{com convenções } 0! = 1 \text{ e } 1! = 1$$
+\item \textbf{Permutações Simples e com Repetição:}
+  \begin{itemize}[nosep]
+  \item \textit{Permutação Simples ($n$ elementos distintos ordenados):} $P_n = n!$.
+    \textit{Exemplo:} Anagramas da palavra AMOR ($n=4$ letras distintas): $P_4 = 4! = 4 \times 3 \times 2 \times 1 = 24$.
+  \item \textit{Permutação com Elementos Repetidos:}
+    $$P_n^{k_1, k_2, \dots} = \frac{n!}{k_1! \cdot k_2! \dots}$$
+    \textit{Exemplo:} Anagramas da palavra ARARA ($n=5$ letras, com 3 letras A e 2 letras R):
+    $$P_5^{3, 2} = \frac{5!}{3! \cdot 2!} = \frac{120}{6 \times 2} = \frac{120}{12} = 10$$
+  \end{itemize}
+\item \textbf{Arranjos Simples ($A_{n, p}$ --- A ordem dos elementos IMPORTA):}
+  Subconjuntos ordenados de $p$ elementos tomados de um total de $n$ elementos disponíveis:
+  $$A_{n, p} = \frac{n!}{(n - p)!} = \underbrace{n \cdot (n - 1) \dots (n - p + 1)}_{p \text{ fatores}}$$
+  \textit{Exemplo:} Senhas formadas por 3 dígitos distintos escolhidos entre os algarismos de 0 a 9 ($n=10, p=3$):
+  $$A_{10, 3} = 10 \times 9 \times 8 = 720$$
+\item \textbf{Combinações Simples ($C_{n, p}$ --- A ordem NÃO importa):}
+  Subconjuntos não ordenados (comissões, grupos, duplas, sorteios) de $p$ elementos entre $n$ disponíveis:
+  $$C_{n, p} = \binom{n}{p} = \frac{n!}{p! \cdot (n - p)!} = \frac{A_{n, p}}{p!}$$
+  \textit{Exemplo:} Escolha de uma comissão de 2 pessoas entre 5 disponíveis:
+  $$C_{5, 2} = \frac{5 \times 4}{2 \times 1} = 10$$
+\item \textbf{Técnica do Bloco (Elementos que Devem Ficar Juntos):}
+  Para dispor elementos em fila em que elementos específicos devem permanecer juntos, agrupa-se esse conjunto como se fosse um único elemento individual (``super-elemento''). Calcula-se a permutação do grupo total e multiplica-se pela permutação interna dos elementos do bloco.
+  \textit{Exemplo:} 5 pessoas em fila com 2 específicas sempre juntas: o bloco conta como 1 elemento, que se junta aos outros 3 ($4! = 24$ arranjos); multiplicando pela ordem interna das duas pessoas ($2! = 2$): $24 \times 2 = 48$.
+\end{itemize}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 16.1} --- Quantos anagramas tem a palavra AMOR?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 12
+\item 24
+\item 16
+\item 120
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 16.2} --- De quantas maneiras é possível escolher uma comissão de 2 pessoas entre 5?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 25
+\item 5
+\item 20
+\item 10
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 16.3} --- Quantas senhas de 3 dígitos distintos podem ser formadas com os algarismos de 0 a 9?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 1.000
+\item 720
+\item 120
+\item 504
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 16.4} --- Quantos anagramas tem a palavra ARARA?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 60
+\item 120
+\item 20
+\item 10
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 16.5} --- De quantas maneiras 5 pessoas podem formar uma fila se duas delas específicas devem ficar juntas?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item 48
+\item 96
+\item 120
+\item 24
+\end{enumerate}\end{samepage}\medskip
+\newpage\section*{\color{navy} Gabarito comentado}
+{\small\color{gray} Resolva primeiro as quest\~oes e s\'o depois confira.}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 1.\ Raciocínio lógico: problemas aritméticos e geométricos}\par\smallskip
+\noindent\textbf{1.1 --- (D)} Ana é contada duas vezes: $7 + 12 - 1 = 18$.\par
+\noindent\textbf{1.2 --- (A)} Largura $x$ e comprimento $2x$: $2(3x)=36 \Rightarrow x=6$. Lados $6$ e $12$, área $72$.\par
+\noindent\textbf{1.3 --- (A)} Ordem decrescente de idade: Pedro, Lia, Caio.\par
+\noindent\textbf{1.4 --- (C)} No pior caso saem as 5 azuis primeiro; a 6ª bola é necessariamente vermelha.\par
+\noindent\textbf{1.5 --- (D)} A diagonal divide o quadrado em dois triângulos iguais: $36/2=18$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 2.\ Números inteiros e racionais (formas decimal e fracionária): operações e potenciação}\par\smallskip
+\noindent\textbf{2.1 --- (C)} MMC de 4 e 6 é 12: $\frac{9}{12}+\frac{10}{12}=\frac{19}{12}$.\par
+\noindent\textbf{2.2 --- (C)} $(-3)^2=9$ e $2^3=8$, logo $9-8=1$.\par
+\noindent\textbf{2.3 --- (A)} $\frac{1}{5}=0{,}2$, e $0{,}25+0{,}2=0{,}45$.\par
+\noindent\textbf{2.4 --- (B)} Expoente negativo: $2^{-3}=\frac{1}{2^3}=\frac{1}{8}$.\par
+\noindent\textbf{2.5 --- (C)} Primeiro $3\times4=12$ e $6\div2=3$; depois $2+12-3=11$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 3.\ Razões e proporções}\par\smallskip
+\noindent\textbf{3.1 --- (B)} Divide-se numerador e denominador por 4.\par
+\noindent\textbf{3.2 --- (C)} $12x=72 \Rightarrow x=6$.\par
+\noindent\textbf{3.3 --- (A)} $4\times 500\,000 = 2\,000\,000$ cm $= 20$ km.\par
+\noindent\textbf{3.4 --- (D)} $2\text{h}30=2{,}5$ h, e $180/2{,}5=72$.\par
+\noindent\textbf{3.5 --- (D)} $3k+5k=64 \Rightarrow k=8$, logo $A=24$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 4.\ Divisão em partes proporcionais}\par\smallskip
+\noindent\textbf{4.1 --- (A)} $k=360/9=40$; partes $80$, $120$ e $160$.\par
+\noindent\textbf{4.2 --- (A)} Proporção $1:2$, total $3$ partes de R\$ 3.000: recebe R\$ 3.000.\par
+\noindent\textbf{4.3 --- (D)} Inversos $\frac{1}{2}$ e $\frac{1}{3}$ equivalem a $3:2$; $120/5=24$, logo $72$ e $48$.\par
+\noindent\textbf{4.4 --- (C)} Soma $40$; $1500/40=37{,}5$ por unidade; $12\times37{,}5=450$.\par
+\noindent\textbf{4.5 --- (B)} $5400/9=600$ por parte; as partes são $2400$ e $3000$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 5.\ Regra de três simples e composta}\par\smallskip
+\noindent\textbf{5.1 --- (C)} Grandezas inversas: $5\times12/8=7{,}5$.\par
+\noindent\textbf{5.2 --- (A)} Direta: $18\times5/3=30$.\par
+\noindent\textbf{5.3 --- (A)} Ambas diretas: $900\times\frac{10}{6}\times\frac{8}{5}=2400$.\par
+\noindent\textbf{5.4 --- (A)} Inversa: $4\times60/80=3$.\par
+\noindent\textbf{5.5 --- (B)} Trabalho total: $10\times8\times15=1200$ homem-hora; por dia $12\times5=60$; $1200/60=20$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 6.\ Porcentagem}\par\smallskip
+\noindent\textbf{6.1 --- (B)} $0{,}20\times350=70$.\par
+\noindent\textbf{6.2 --- (D)} $200\times1{,}15=230$ e $230\times0{,}85=195{,}50$.\par
+\noindent\textbf{6.3 --- (B)} $250/2500=0{,}10$.\par
+\noindent\textbf{6.4 --- (A)} $480\times0{,}75=360$.\par
+\noindent\textbf{6.5 --- (A)} $26/40=0{,}65$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 7.\ Princípios de contagem e probabilidade}\par\smallskip
+\noindent\textbf{7.1 --- (B)} Favoráveis: 3 e 6, ou seja, $\frac{2}{6}=\frac{1}{3}$.\par
+\noindent\textbf{7.2 --- (A)} $\frac{4}{10}=\frac{2}{5}$.\par
+\noindent\textbf{7.3 --- (D)} Princípio multiplicativo: $3\times4=12$.\par
+\noindent\textbf{7.4 --- (C)} $\left(\frac{1}{2}\right)^3=\frac{1}{8}$.\par
+\noindent\textbf{7.5 --- (C)} Exclusivos: $P(A\cup B)=P(A)+P(B)=0{,}8$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 8.\ Operações com conjuntos}\par\smallskip
+\noindent\textbf{8.1 --- (B)} Interseção: elementos comuns aos dois conjuntos.\par
+\noindent\textbf{8.2 --- (A)} $20+15-8=27$.\par
+\noindent\textbf{8.3 --- (B)} União: $60+45-20=85$; fora dela: $100-85=15$.\par
+\noindent\textbf{8.4 --- (D)} A diferença contém os elementos de A que não estão em B.\par
+\noindent\textbf{8.5 --- (D)} $2^4=16$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 9.\ Sistema métrico: medidas de tempo, comprimento, área e volume}\par\smallskip
+\noindent\textbf{9.1 --- (C)} $2\times60+45=165$.\par
+\noindent\textbf{9.2 --- (A)} $3{,}5\times1000=3500$.\par
+\noindent\textbf{9.3 --- (C)} $1\,\text{m}^2=10\,000\,\text{cm}^2$, logo $2{,}5\times10\,000=25\,000$.\par
+\noindent\textbf{9.4 --- (B)} $1\,\text{m}^3=1000$ L.\par
+\noindent\textbf{9.5 --- (B)} $2\times3\times1{,}5=9\ \text{m}^3=9000$ L.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 10.\ Sequências e padrões lógicos}\par\smallskip
+\noindent\textbf{10.1 --- (C)} PA de razão 3: $a_{10}=2+9\times3=29$.\par
+\noindent\textbf{10.2 --- (C)} PG de razão 2: $a_8=3\times2^7=384$.\par
+\noindent\textbf{10.3 --- (B)} Cada termo é a soma dos dois anteriores (Fibonacci): $8+13=21$.\par
+\noindent\textbf{10.4 --- (B)} Saltam-se sempre uma letra: A, (B), C, (D), E, (F), G, (H), I.\par
+\noindent\textbf{10.5 --- (D)} Soma da PA: $\frac{(1+50)\times50}{2}=1275$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 11.\ Proposições, relações e inferências}\par\smallskip
+\noindent\textbf{11.1 --- (D)} Só a declarativa admite valor V ou F.\par
+\noindent\textbf{11.2 --- (D)} A negação de ``todo'' é ``existe um que não''.\par
+\noindent\textbf{11.3 --- (A)} Modus tollens (contrapositiva).\par
+\noindent\textbf{11.4 --- (B)} Antecedente F e consequente V: o condicional $F\to V$ é verdadeiro.\par
+\noindent\textbf{11.5 --- (B)} Silogismo categórico: transitividade.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 12.\ Interpretação de gráficos e tabelas}\par\smallskip
+\noindent\textbf{12.1 --- (B)} Aumentos: fev $+30$, mar $-60$, abr $+90$.\par
+\noindent\textbf{12.2 --- (A)} $0{,}40\times800=320$.\par
+\noindent\textbf{12.3 --- (B)} $\frac{90}{240}\times360^\circ=135^\circ$.\par
+\noindent\textbf{12.4 --- (D)} Amplitude = maior $-$ menor $=28-19=9$.\par
+\noindent\textbf{12.5 --- (D)} $\frac{500-400}{400}=0{,}25$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 13.\ Resolução de situações-problema}\par\smallskip
+\noindent\textbf{13.1 --- (D)} $37{,}50+8{,}50=46{,}00$; $50-46=4$.\par
+\noindent\textbf{13.2 --- (B)} $x+3x=48 \Rightarrow x=12$.\par
+\noindent\textbf{13.3 --- (B)} $\frac{1}{6}+\frac{1}{3}=\frac{1}{2}$ do tanque por hora.\par
+\noindent\textbf{13.4 --- (B)} $5+2\times18=41$.\par
+\noindent\textbf{13.5 --- (C)} $0{,}5(20-x)+x=14 \Rightarrow 10+0{,}5x=14 \Rightarrow x=8$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 14.\ Média aritmética simples e ponderada}\par\smallskip
+\noindent\textbf{14.1 --- (A)} $36/4=9$.\par
+\noindent\textbf{14.2 --- (C)} $(14+27)/5=8{,}2$.\par
+\noindent\textbf{14.3 --- (C)} Soma atual $60$; nova soma $6\times13=78$; $78-60=18$.\par
+\noindent\textbf{14.4 --- (A)} $(280-55)/9=225/9=25$.\par
+\noindent\textbf{14.5 --- (A)} $(12+21+40)/10=7{,}3$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 15.\ Equivalências e negações lógicas}\par\smallskip
+\noindent\textbf{15.1 --- (C)} Lei de De Morgan.\par
+\noindent\textbf{15.2 --- (B)} Contrapositiva.\par
+\noindent\textbf{15.3 --- (C)} $p\to q\equiv\neg p\vee q$.\par
+\noindent\textbf{15.4 --- (C)} A negação de ``algum'' é ``nenhum''.\par
+\noindent\textbf{15.5 --- (A)} $\neg(p\to q)\equiv p\wedge\neg q$.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 16.\ Análise combinatória básica}\par\smallskip
+\noindent\textbf{16.1 --- (B)} $4!=24$.\par
+\noindent\textbf{16.2 --- (D)} $C_{5,2}=\frac{5\times4}{2}=10$.\par
+\noindent\textbf{16.3 --- (B)} $10\times9\times8=720$.\par
+\noindent\textbf{16.4 --- (D)} $\frac{5!}{3!\,2!}=10$.\par
+\noindent\textbf{16.5 --- (A)} Tratam-se as duas como um bloco: $4!\times2=48$.\par
+\end{samepage}
+\end{document}

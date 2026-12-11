@@ -1,0 +1,1771 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\IfFileExists{brazilian.ldf}{\usepackage[brazilian]{babel}}{}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[table]{xcolor}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{longtable}
+\usepackage{array}
+
+\definecolor{navy}{HTML}{1F3A5F}
+\definecolor{teal}{HTML}{2A7F8E}
+\definecolor{gold}{HTML}{B7791F}
+\definecolor{lightblue}{HTML}{EEF3F8}
+\definecolor{lightgold}{HTML}{FFF6E5}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\small\color{gray} Guia de estudo - Língua Portuguesa (Nível Médio e Superior)}
+\fancyfoot[R]{\small\color{gray} P\'agina \thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+\newcommand{\faixa}[1]{%
+  \par\bigskip\noindent\colorbox{navy}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{white}\Large\bfseries #1}}\par\medskip}
+
+\newcommand{\caixa}[1]{%
+  \noindent\colorbox{lightblue}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par\smallskip}
+
+\newcommand{\topico}[3]{%
+  \par\bigskip\noindent{\large\bfseries\color{navy} #1.\ #2}\\[-2pt]
+  {\small\bfseries\color{#3}\csname lbl#3\endcsname}\par\smallskip}
+
+\begin{document}
+
+\newcommand{\lblteal}{M\'edio e Superior}
+\newcommand{\lblgold}{S\'o Superior}
+
+\begin{titlepage}\centering\vspace*{4.5cm}
+{\large\color{gray} Guia de estudo}\\[0.6cm]
+{\fontsize{30}{36}\selectfont\bfseries\color{navy} Língua Portuguesa}\\[0.6cm]
+{\large\color{gray} Conte\'udo program\'atico dos N\'iveis M\'edio e Superior}\\[1.2cm]
+{\large\color{gray} 33 t\'opicos $\bullet$ livro-texto de apoio $\bullet$ 165 quest\~oes comentadas}
+\end{titlepage}
+\section*{\color{navy} Como usar este guia}
+Os tópicos estão divididos conforme a comparação entre os dois editais: o \textbf{n\'ucleo comum} (22 tópicos, cobrados nos Níveis Médio e Superior) e os \textbf{exclusivos do Superior} (11 tópicos). Quem vai fazer a prova de Nível Médio estuda apenas o núcleo comum. Quem vai fazer o Superior estuda tudo.
+
+Cada tópico traz: o nível, onde estudar, uma dica de prova e 5 questões de múltipla escolha. O gabarito comentado fica no final do documento, para você resolver sem olhar a resposta.
+
+\textbf{Importante:} as questões foram elaboradas para este guia, no estilo de concursos (múltipla escolha, uma alternativa correta). Não são questões reproduzidas de provas reais.
+\subsection*{\color{navy} Livro-texto recomendado}
+\textbf{Cunha, Celso; Cintra, Lindley.} \textit{Nova Gram\'atica do Portugu\^es Contempor\^aneo}. Editora Lexikon. É a única obra que cobre, num só volume, a maior parte do programa: ortografia, acentuação, pontuação, morfologia (estrutura e formação das palavras, classes), sintaxe (termos, orações, coordenação e subordinação, concordância, regência, colocação pronominal, crase), emprego dos tempos verbais, figuras de linguagem, significação das palavras e variação linguística.
+
+\textbf{Limite do livro:} os temas de linguística textual (coerência, referenciação, sequenciação, operadores argumentativos, pressupostos e subentendidos) e a interpretação de textos são pouco desenvolvidos numa gramática tradicional. Para eles, indico um complemento em cada tópico (por exemplo, Koch \& Travaglia, A coerência textual; Koch, A coesão textual; Fiorin \& Savioli, Para entender o texto; Marcuschi sobre gêneros textuais).
+
+{\small\color{gray} Como a numeração de capítulos e páginas varia entre as edições, indico o assunto do capítulo e não a página. Consulte o sumário da sua edição.}
+
+\section*{\color{navy} Comparativo: M\'edio $\times$ Superior}
+\subsection*{N\'ucleo comum (M\'edio e Superior)}
+\begin{itemize}[nosep]
+\item Compreensão, análise e interpretação de textos
+\item Identificação de gêneros textuais e sua função e uso social
+\item Tipos e gêneros textuais
+\item Funções da linguagem
+\item Figuras de linguagem
+\item Coesão textual e os sentidos construídos no texto
+\item Ortografia
+\item Pontuação
+\item Acentuação gráfica
+\item Estrutura e formação de palavras: derivação e composição
+\item Classes gramaticais
+\item Colocação pronominal
+\item Regência nominal e verbal
+\item Emprego dos tempos verbais
+\item Emprego do acento grave (crase)
+\item Concordância nominal e verbal
+\item Análise sintática do período simples e composto
+\item Processos de coordenação e subordinação e seus valores semânticos
+\item Sentido conotativo e denotativo
+\item Sentido dos vocábulos no texto
+\item Significação das palavras no texto: sinônimos, antônimos, hipônimos e hiperônimos
+\item Uso dos porquês
+\end{itemize}
+\subsection*{Exclusivos do N\'ivel M\'edio}
+Nenhum. Todo o conteúdo do Nível Médio também aparece no Nível Superior.
+\subsection*{Exclusivos do N\'ivel Superior}
+\begin{itemize}[nosep]
+\item Coerência textual
+\item Relações de referenciação, substituição, repetição, conectividade e progressão textual
+\item Valores morfológicos, sintáticos e semânticos das classes de palavras
+\item Termos da oração
+\item Orações coordenadas e subordinadas
+\item Relações sintático-semânticas no período
+\item Polissemia, ambiguidade e efeitos de sentido
+\item Pressupostos e subentendidos
+\item Relações de sentido estabelecidas por conectivos e operadores argumentativos
+\item Elementos de referenciação e sequenciação textual
+\item Variação linguística e adequação da linguagem às situações de comunicação
+\end{itemize}
+\subsection*{Observa\c{c}\~oes}
+\begin{itemize}[nosep]
+\item O conteúdo do Nível Superior é um superconjunto do Nível Médio: contém tudo o que o Médio tem e mais 11 tópicos.
+\item Em ``Valores morfológicos, sintáticos e semânticos das classes de palavras'', a lista de classes é a mesma nos dois níveis, mas o Superior cobra aprofundamento nos valores de cada classe; por isso o item aparece como exclusivo.
+\item Do mesmo modo, ``Orações coordenadas e subordinadas'' e ``Termos da oração'' aparecem só no Superior, embora o Médio já cobre análise sintática e os processos de coordenação e subordinação.
+\end{itemize}
+\newpage\section*{\color{navy} Quadro geral de t\'opicos}
+\begin{longtable}{@{}>{\raggedleft\arraybackslash}p{0.8cm}p{12cm}p{3cm}@{}}
+\rowcolor{navy}\color{white}\bfseries N.\textsuperscript{o} & \color{white}\bfseries T\'opico & \color{white}\bfseries N\'ivel \\ \endhead
+1 & Compreensão, análise e interpretação de textos & M\'edio e Superior \\
+2 & Identificação de gêneros textuais e sua função e uso social & M\'edio e Superior \\
+3 & Tipos e gêneros textuais & M\'edio e Superior \\
+4 & Funções da linguagem & M\'edio e Superior \\
+5 & Figuras de linguagem & M\'edio e Superior \\
+6 & Coesão textual e os sentidos construídos no texto & M\'edio e Superior \\
+7 & Ortografia & M\'edio e Superior \\
+8 & Pontuação & M\'edio e Superior \\
+9 & Acentuação gráfica & M\'edio e Superior \\
+10 & Estrutura e formação de palavras: derivação e composição & M\'edio e Superior \\
+11 & Classes gramaticais & M\'edio e Superior \\
+12 & Colocação pronominal & M\'edio e Superior \\
+13 & Regência nominal e verbal & M\'edio e Superior \\
+14 & Emprego dos tempos verbais & M\'edio e Superior \\
+15 & Emprego do acento grave (crase) & M\'edio e Superior \\
+16 & Concordância nominal e verbal & M\'edio e Superior \\
+17 & Análise sintática do período simples e composto & M\'edio e Superior \\
+18 & Processos de coordenação e subordinação e seus valores semânticos & M\'edio e Superior \\
+19 & Sentido conotativo e denotativo & M\'edio e Superior \\
+20 & Sentido dos vocábulos no texto & M\'edio e Superior \\
+21 & Significação das palavras no texto: sinônimos, antônimos, hipônimos e hiperônimos & M\'edio e Superior \\
+22 & Uso dos porquês & M\'edio e Superior \\
+\rowcolor{lightgold}23 & Coerência textual & \textbf{S\'o Superior} \\
+\rowcolor{lightgold}24 & Relações de referenciação, substituição, repetição, conectividade e progressão textual & \textbf{S\'o Superior} \\
+\rowcolor{lightgold}25 & Valores morfológicos, sintáticos e semânticos das classes de palavras & \textbf{S\'o Superior} \\
+\rowcolor{lightgold}26 & Termos da oração & \textbf{S\'o Superior} \\
+\rowcolor{lightgold}27 & Orações coordenadas e subordinadas & \textbf{S\'o Superior} \\
+\rowcolor{lightgold}28 & Relações sintático-semânticas no período & \textbf{S\'o Superior} \\
+\rowcolor{lightgold}29 & Polissemia, ambiguidade e efeitos de sentido & \textbf{S\'o Superior} \\
+\rowcolor{lightgold}30 & Pressupostos e subentendidos & \textbf{S\'o Superior} \\
+\rowcolor{lightgold}31 & Relações de sentido estabelecidas por conectivos e operadores argumentativos & \textbf{S\'o Superior} \\
+\rowcolor{lightgold}32 & Elementos de referenciação e sequenciação textual & \textbf{S\'o Superior} \\
+\rowcolor{lightgold}33 & Variação linguística e adequação da linguagem às situações de comunicação & \textbf{S\'o Superior} \\
+\end{longtable}
+\newpage
+\faixa{PARTE 1 --- N\'ucleo comum (M\'edio e Superior)}
+\begin{samepage}
+\topico{1}{Compreensão, análise e interpretação de textos}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~1 (``A linguagem, a língua, o discurso e o texto'', pp.~1--10). Complemento: Fiorin \& Savioli, \textit{Para entender o texto}, Lição~1 (``Considerações sobre a noção de texto'', pp.~11--17) e Lição~4 (``Níveis de leitura de um texto'', pp.~35--43).\par\smallskip
+\textbf{Conceitos centrais:} O texto não é mero aglomerado de frases soltas: constitui um todo orgânico de sentido no qual o significado de cada segmento depende das correlações internas com os demais. Distingue-se a \textit{compreensão} (decodificação objetiva do que está explícito na superfície do texto) da \textit{interpretação} (construção de inferências e deduções autorizadas pela totalidade do contexto e pela intenção discursiva do autor).\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli examinam a declaração de um secretário público que buscou defender-se afirmando ``Como São Pedro, nego, nego, nego'', ilustrando como a descontextualização produziu efeito oposto ao pretendido: Pedro mentira ao negar Cristo, de modo que a frase serviu como confissão involuntária.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Em questões do tipo ``segundo o texto'', rejeite rigorosamente os três desvios clássicos: \textit{extrapolação} (acrescentar dados do conhecimento prévio do candidato não respaldados pelo texto), \textit{redução} (generalizar a tese a partir de um exemplo pontual) e \textit{contradição} (concluir o oposto do que foi afirmado). Desconfie de alternativas com termos categóricos absolutos (\textit{sempre, nunca, apenas, exclusivamente}).}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 1.1} --- O prefeito afirmou que não aumentará impostos, “a não ser que a crise obrigue”. Pode-se inferir que:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item os impostos já foram aumentados.
+\item a crise não afeta as contas do município.
+\item o aumento de impostos é impossível.
+\item o aumento de impostos está condicionado ao agravamento da crise.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 1.2} --- Em uma prova de interpretação, a tese de um texto dissertativo corresponde:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item à ideia principal que o autor defende.
+\item à última frase de qualquer parágrafo.
+\item necessariamente ao título do texto.
+\item ao exemplo usado para ilustrar um argumento.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 1.3} --- Qual reescrita de “Choveu muito, mas o jogo foi mantido” preserva o sentido original?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Embora tenha chovido muito, o jogo foi mantido.
+\item Como choveu muito, o jogo foi mantido.
+\item Se chovesse muito, o jogo seria mantido.
+\item Choveu muito porque o jogo foi mantido.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 1.4} --- Nas questões do tipo “de acordo com o texto”, a resposta correta deve:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item extrapolar o texto para conclusões mais amplas.
+\item basear-se apenas em conhecimento prévio sobre o tema.
+\item estar apoiada no que o texto afirma ou permite inferir.
+\item refletir a opinião pessoal do candidato.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 1.5} --- Do enunciado “Poucos candidatos foram aprovados”, conclui-se corretamente que:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item a maioria dos candidatos foi aprovada.
+\item todos os candidatos foram reprovados.
+\item nenhum candidato foi aprovado.
+\item houve candidatos aprovados, em número reduzido.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{2}{Identificação de gêneros textuais e sua função e uso social}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~2 (``As variedades do português'', pp.~24--36). Complemento: Fiorin \& Savioli, \textit{Para entender o texto}, Lição~36 (``Texto literário e texto não-literário'', pp.~349--356); Luiz Antônio Marcuschi, \textit{Gêneros textuais: definição e funcionalidade}.\par\smallskip
+\textbf{Conceitos centrais:} Os gêneros textuais são realizações linguísticas concretas, dinâmicas e historicamente situadas nas práticas sociais cotidianas e institucionais. Caracterizam-se por três pilares essenciais: conteúdo temático (o que é dito), estilo verbal (recursos expressivos e nível de formalidade) e construção composicional (organização estrutural padrão). Cada gênero cumpre uma função social específica orientada para a ação comunicativa.\par\smallskip
+\textbf{Exemplo dos livros:} Marcuschi e Fiorin \& Savioli ilustram que a notícia e a reportagem pertencem à esfera jornalística (informar e contextualizar fatos de relevância pública); o edital, o ofício e o requerimento inserem-se na esfera técnico-jurídica e administrativa (normatizar e solicitar formalmente condutas com base legal); a charge e a crônica combinam linguagens verbais e visuais para criticar eventos contemporâneos e provocar reflexão bem-humorada.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Identifique primordialmente o suporte e a esfera de circulação do texto. A questão de gênero avalia a finalidade precípua do texto (informar, prescrever, reivindicar, entreter, persuadir). Cuidado para não confundir o gênero textual com o tipo textual dominante.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 2.1} --- A função social principal de uma notícia é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item regulamentar condutas de uma instituição.
+\item convencer o leitor a adquirir um produto.
+\item relatar fatos recentes de interesse público.
+\item expressar sentimentos íntimos do autor.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 2.2} --- Um edital de concurso público tem como função central:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item expor a opinião do jornalista.
+\item divertir o leitor com humor.
+\item tornar públicas as regras e normas de um processo.
+\item narrar uma história fictícia.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 2.3} --- A carta do leitor, em jornais e revistas, caracteriza-se por:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item o leitor reagir ou opinar sobre matéria já publicada.
+\item o editor resumir o noticiário do dia.
+\item o jornal comunicar demissões internas.
+\item o autor descrever cenas de modo literário.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 2.4} --- O requerimento é um gênero utilizado para:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item narrar um acontecimento cotidiano.
+\item solicitar formalmente algo a uma autoridade ou órgão.
+\item divulgar produtos em larga escala.
+\item registrar o resumo de uma reunião.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 2.5} --- A charge distingue-se de uma simples ilustração porque:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item é sempre atemporal e sem referência a eventos.
+\item relata fielmente o fato sem tom crítico.
+\item faz crítica humorística a fatos atuais, combinando linguagem verbal e não verbal.
+\item apresenta apenas texto escrito.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{3}{Tipos e gêneros textuais}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~18 (``O período e sua construção'') e Cap.~20 (``Discurso direto, indireto e indireto livre'', pp.~649--656). Complemento: Fiorin \& Savioli, \textit{Para entender o texto}, Lição~30 (``Narração'', pp.~289--296), Lição~31 (``Descrição e dissertação'', pp.~297--307) e Lição~32 (``O discurso dissertativo'', pp.~309--318).\par\smallskip
+\textbf{Conceitos centrais:} Tipos textuais constituem constructos teóricos finitos e universais (narração, descrição, dissertação argumentativa/expositiva, injunção e diálogo). Gêneros textuais, em contrapartida, são infinitos e empíricos. Enquanto o tipo define a natureza gramatical das orações, o gênero define a função sociocomunicativa global. A narração exige sucessão cronológica e transformação de estado; a descrição estrutura-se pela simultaneidade de atributos sem avanço temporal; a dissertação fundamenta teses com argumentos lógicos; e a injunção comanda comportamentos por meio de ordens procedurais.\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli analisam o conto machadiano (``Marcela''), demonstrando como o gênero conto combina sequências narrativas (ações das personagens), descritivas (traços físicos e psicológicos) e dissertativas (reflexões moralizantes do narrador).\par\smallskip
+\textbf{Dica de prova e armadilhas:} Os gêneros são híbridos; as bancas avaliam a tipologia \textit{predominante}. Uma receita culinária ou bula médica é instrucional/injuntiva no modo de preparo/uso, mas pode conter trechos descritivos e expositivos.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 3.1} --- Assinale a alternativa que apresenta apenas TIPOS textuais:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item editorial, artigo, resenha e entrevista.
+\item narração, descrição, dissertação e injunção.
+\item notícia, carta, bula e receita.
+\item crônica, conto, fábula e romance.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 3.2} --- O tipo textual predominante em uma receita culinária é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item dissertativo-argumentativo.
+\item narrativo.
+\item injuntivo (instrucional).
+\item descritivo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 3.3} --- Um texto que enumera características físicas de um lugar, sem avançar no tempo, é predominantemente:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item descritivo.
+\item argumentativo.
+\item narrativo.
+\item injuntivo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 3.4} --- Um texto dissertativo-argumentativo organiza-se, em regra, em:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item título, subtítulo e legenda.
+\item lista de ingredientes e modo de preparo.
+\item situação inicial, conflito e desfecho.
+\item tese, argumentos e conclusão.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 3.5} --- Sobre a relação entre tipo e gênero, é correto afirmar que:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item os gêneros são apenas cinco, e os tipos são ilimitados.
+\item tipo e gênero são sinônimos.
+\item cada gênero possui exclusivamente um tipo textual.
+\item um mesmo gênero pode combinar vários tipos, com predominância de um.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{4}{Funções da linguagem}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~1 (``A linguagem, a língua, o discurso e o texto'', pp.~1--10; modelo de Roman Jakobson). Complemento: Fiorin \& Savioli, \textit{Para entender o texto}, Lição~18 (``Argumentação'', pp.~173--180).\par\smallskip
+\textbf{Conceitos centrais:} Cada ato comunicativo estrutura-se em torno de seis fatores, determinando a função predominante da linguagem: \textit{Emotiva/Expressiva} (foco no emissor, 1ª pessoa, interjeições, subjetividade); \textit{Conativa/Apelativa} (foco no receptor, 2ª pessoa, vocativos, imperativos persuasivos); \textit{Referencial/Denotativa} (foco no referente/contexto, 3ª pessoa, neutralidade e dados objetivos); \textit{Poética} (foco na mensagem, elaboração estética, rimas e ritmo); \textit{Fática} (foco no canal, testes de contato, ex.: ``alô'', ``viu?''); e \textit{Metalinguística} (foco no código, a língua explicando a própria linguagem, verbetes e gramáticas).\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra ressaltam que na literatura coexistem a função poética e a expressiva, enquanto Fiorin \& Savioli analisam como peças oratórias conjugam as funções referencial e conativa para persuadir o auditório.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Quase todo texto reúne mais de uma função. A questão sempre cobra a função \textit{dominante}. Cuidado com a confusão entre poética e emotiva: na poética o foco é o trabalho formal com as palavras; na emotiva é a exteriorização das emoções do emissor.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 4.1} --- Em “Ai, que tristeza! Não aguento mais!”, predomina a função:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item emotiva (expressiva).
+\item referencial.
+\item conativa.
+\item metalinguística.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 4.2} --- Em “Atenção, passageiros! Dirijam-se ao portão 5.”, predomina a função:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item conativa (apelativa).
+\item emotiva.
+\item poética.
+\item fática.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 4.3} --- Em “Alô? Está me ouvindo? Está difícil de escutar.”, predomina a função:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item referencial.
+\item poética.
+\item metalinguística.
+\item fática.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 4.4} --- Em “Em 1822, o Brasil proclamou sua independência.”, predomina a função:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item poética.
+\item conativa.
+\item referencial.
+\item emotiva.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 4.5} --- A definição de “ambíguo” em um dicionário ilustra predominantemente a função:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item conativa.
+\item metalinguística.
+\item emotiva.
+\item fática.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{5}{Figuras de linguagem}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~19 (``Figuras de sintaxe'', pp.~633--648). Complemento: Fiorin \& Savioli, \textit{Para entender o texto}, Lições~13 (``Denotação e conotação'', pp.~111--120), 14 (``Metáfora e metonímia'', pp.~121--128) e 20 (``Dizer uma coisa para significar outra'', pp.~193--200).\par\smallskip
+\textbf{Conceitos centrais:} Recursos expressivos divididos em: \textit{Tropos/Palavras} (Metáfora = analogia implícita sem conectivo; Metonímia = substituição por contiguidade real: autor pela obra, continente pelo conteúdo, causa pelo efeito; Catacrese = metáfora cristalizada por ausência de termo próprio, como ``pé da mesa''); \textit{Pensamento} (Antítese = aproximação de termos opostos harmônicos; Paradoxo = fusão de ideias mutuamente contraditórias que desafiam a lógica estrita; Ironia = sugerir o oposto do dito; Eufemismo = suavização; Hipérbole = exagero intencional; Prosopopeia = animação de seres inanimados); \textit{Sintaxe} (Elipse, Zeugma, Hipérbato, Pleonasmo enfático, Polissíndeto e Silepse).\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli examinam passagens de Graciliano Ramos em \textit{Vidas Secas} e Machado de Assis em \textit{Brás Cubas}, destacando a contiguidade metonímica e o paradoxo do ``defunto autor''.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Jamais confunda antítese com paradoxo: na antítese, os polos opostos coexistem harmoniosamente (``o dia é claro, a noite é escura''); no paradoxo, a contradição mútua funde-se em uma só realidade ilógica (``Amor é fogo que arde sem se ver'').}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 5.1} --- “Ele é uma raposa nos negócios.” Há:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item comparação.
+\item metonímia.
+\item metáfora.
+\item pleonasmo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 5.2} --- “Li Machado de Assis nas férias.” Há:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item metonímia (autor pela obra).
+\item metáfora.
+\item antítese.
+\item prosopopeia.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 5.3} --- “Um silêncio ensurdecedor tomou a sala.” Há:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item oxímoro.
+\item eufemismo.
+\item pleonasmo.
+\item metonímia.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 5.4} --- “Estou morrendo de fome.” Há:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item hipérbole.
+\item eufemismo.
+\item metonímia.
+\item ironia.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 5.5} --- “Ele nos deixou ontem”, dito para anunciar uma morte, é exemplo de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item antítese.
+\item eufemismo.
+\item hipérbole.
+\item catacrese.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{6}{Coesão textual e os sentidos construídos no texto}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~11 (``Pronomes'', pp.~289--382) e Cap.~16 (``Conjunção'', pp.~593--604). Complemento: Fiorin \& Savioli, \textit{Para entender o texto}, Lição~28 (``Coesão textual I'', pp.~271--278) e Lição~29 (``Coesão textual II'', pp.~279--288); Ingedore Koch, \textit{A coesão textual}.\par\smallskip
+\textbf{Conceitos centrais:} A coesão constitui a manifestação linguística explícita da tecitura de um texto, operacionalizada por mecanismos gramaticais e lexicais: 1) \textit{Coesão referencial:} processo em que elementos da superfície textual remetem a outros itens necessários à sua interpretação, compreendendo a \textbf{anáfora} (retomada de antecedente por pronome, sinônimo ou elipse) e a \textbf{catáfora} (antecipação de referente posterior, ex.: ``Desejo \textit{isto}: sua aprovação''); 2) \textit{Coesão sequencial:} procedimentos de articulação temporal e lógica dos enunciados por conectivos (conjunções, preposições e advérbios oracionais).\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli demonstram como na frase ``Castro Alves poetizou o clamor dos cativos; o poeta dos escravos comoveu o país'', a expressão perifrástica atua como coesão referencial anafórica com valor expressivo apreciativo.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Distinção dos demonstrativos: ``este/esta/isto'' é catafórico ou refere-se ao termo citado por último (mais próximo); ``esse/essa/isso'' é anafórico (retoma o que acabou de ser dito); ``aquele/aquela/aquilo'' retoma o elemento mais distante em relações comparativas duplas.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 6.1} --- Em “Ana chegou cedo. Ela organizou a sala.”, o pronome “Ela” é recurso de coesão:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item lexical por repetição.
+\item referencial anafórica.
+\item referencial catafórica.
+\item sequencial por conexão.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 6.2} --- Em “Estudou muito; portanto, foi aprovado”, o conectivo “portanto” estabelece relação de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item causa.
+\item oposição.
+\item concessão.
+\item conclusão.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 6.3} --- Em “Maria estudou e passou”, a omissão do sujeito da segunda oração é coesão por:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item hiperonímia.
+\item elipse.
+\item sinonímia.
+\item catáfora.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 6.4} --- Em “O gato fugiu. O felino não voltou mais.”, “O felino” é recurso de coesão:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item lexical, por substituição.
+\item por elipse.
+\item por pronome relativo.
+\item por conjunção.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 6.5} --- Uma referência catafórica é aquela que:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item antecipa um elemento que será apresentado adiante.
+\item retoma um elemento já mencionado.
+\item omite um elemento do texto.
+\item substitui um verbo por outro.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{7}{Ortografia}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~4 (``Ortografia'', pp.~77--88; com as regras oficiais do Acordo Ortográfico vigente).\par\smallskip
+\textbf{Conceitos centrais:} Normas que regem a escrita correta da norma padrão: 1) \textit{Hífen com prefixos:} usa-se hífen quando o prefixo termina pela mesma vogal com que se inicia a palavra seguinte (\textit{micro-ondas}, \textit{anti-inflamatório}); não se usa quando as vogais forem diferentes (\textit{autoescola}, \textit{infraestrutura}); dobra-se o \textit{r} ou \textit{s} após prefixo terminado em vogal (\textit{antirreflexo}, \textit{minissaia}); usa-se sempre hífen diante de \textit{h} (\textit{sobre-humano}) e com os prefixos tônicos \textit{ex-, vice-, pró-, pré-, pós-} (\textit{ex-diretor}, \textit{pró-ativo}); 2) \textit{Grafia de homófonos:} sufixo \textit{-izar} com \textit{z} em radicais sem \textit{s} (\textit{civil} $\rightarrow$ \textit{civilizar}) vs. \textit{-isar} em radicais com \textit{s} (\textit{análise} $\rightarrow$ \textit{analisar}); emprego de \textit{x} após ditongos (\textit{peixe}) e após sílaba inicial \textit{en-} (\textit{enxada}, exceto derivados de \textit{cheio} como \textit{encher}).\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra listam vocábulos de grafia frequentemente questionada: \textit{obsessão}, \textit{exceção}, \textit{concessão}, \textit{ascensão}, \textit{discrição} (prudência) vs. \textit{descrição} (ato de descrever).\par\smallskip
+\textbf{Dica de prova e armadilhas:} Atenção redobrada aos parônimos clássicos: \textit{cessão} (ato de ceder direitos), \textit{seção/secção} (departamento, divisão, setor) e \textit{sessão} (espaço de tempo, reunião de um colegiado ou plenário).}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 7.1} --- Assinale a grafia CORRETA:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item excessão
+\item exceção
+\item esceção
+\item eceção
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 7.2} --- Assinale a série em que todas as palavras estão corretas:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item privilégio, beneficente, asterisco
+\item privilégio, beneficente, asterístico
+\item previlégio, beneficente, asterisco
+\item privilégio, beneficiente, asterisco
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 7.3} --- Segundo o Acordo Ortográfico em vigor, está correta a grafia:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item autô-escola
+\item auto escola
+\item auto-escola
+\item autoescola
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 7.4} --- Está INCORRETA a grafia de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item ascensão
+\item sucessão
+\item conciência
+\item pretensão
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 7.5} --- Após o Acordo Ortográfico, a forma correta é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item anti inflamatório
+\item antiinflamatório
+\item anti-inflamatório
+\item antinflamatório
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{8}{Pontuação}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~21 (``Pontuação'', pp.~657--684).\par\smallskip
+\textbf{Conceitos centrais:} A pontuação orienta-se por rigorosos critérios sintáticos na norma culta, e não pelo fôlego respiratório do leitor. \textit{Proibições absolutas da vírgula:} não se separa o sujeito do predicado/verbo, o verbo de seus complementos (OD/OI), nem o nome de seu complemento nominal ou adjunto adnominal restritivo. \textit{Emprego obrigatório da vírgula:} separar termos de mesma função sintática em enumeração; isolar vocativo e aposto explicativo; isolar orações subordinadas adjetivas explicativas; isolar adjuntos adverbiais deslocados (sobretudo médios e longos); isolar orações subordinadas adverbiais antepostas; e isolar conjunções adversativas e conclusivas deslocadas.\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra ilustram a pontuação enfática e as intercalações oracionais na prosa clássica: ``O homem, dizia o filósofo, é a medida de todas as coisas.''\par\smallskip
+\textbf{Dica de prova e armadilhas:} Aplique o teste da ordem direta (Sujeito + Verbo + Complemento + Adjunto Adverbial). Se qualquer elemento circunstancial ou explicativo se intrometer entre o sujeito e o verbo ou entre o verbo e o complemento, deverá estar isolado por DUAS vírgulas; uma vírgula única gera erro gramatical grave.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 8.1} --- Em “Os alunos, que faltaram, serão punidos”, a oração entre vírgulas indica que:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item os alunos serão perdoados.
+\item todos os alunos faltaram (oração explicativa).
+\item apenas parte dos alunos faltou.
+\item a oração é restritiva.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 8.2} --- Está corretamente pontuada a frase:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item O diretor da escola anunciou o resultado.
+\item O diretor, da escola anunciou o resultado.
+\item O diretor da escola anunciou, o resultado.
+\item O diretor da escola, anunciou o resultado.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 8.3} --- Em “Maria, venha cá.”, a vírgula isola:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item o sujeito.
+\item o vocativo.
+\item o adjunto adverbial.
+\item o aposto.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 8.4} --- Os dois-pontos estão empregados corretamente em:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Comprei: arroz e feijão.
+\item Faltaram: arroz, feijão e sal.
+\item Ele é: professor.
+\item Faltaram três itens: arroz, feijão e sal.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 8.5} --- Qual alternativa pontua corretamente o aposto?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Brasília a capital do país, foi inaugurada em 1960.
+\item Brasília a capital do país foi, inaugurada em 1960.
+\item Brasília, a capital do país foi inaugurada em 1960.
+\item Brasília, a capital do país, foi inaugurada em 1960.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{9}{Acentuação gráfica}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~4 (``Regras de acentuação'', pp.~84--88; com as prescrições do Acordo Ortográfico).\par\smallskip
+\textbf{Conceitos centrais:} Regras fonético-gráficas de acentuação: 1) \textit{Proparoxítonas:} todas são acentuadas (\textit{árvore}, \textit{lâmpada}, \textit{público}); 2) \textit{Paroxítonas:} acentuam-se as terminadas em \textit{r, l, n, x, ps, ã(s), ão(s), um(uns), i(s), us} e em ditongo oral (crescente ou decrescente), seguido ou não de \textit{s} (\textit{caráter}, \textit{fóssil}, \textit{tórax}, \textit{bênção}, \textit{álbum}, \textit{júri}, \textit{relógio}, \textit{espécie}); 3) \textit{Oxítonas:} acentuam-se as terminadas em \textit{a(s), e(s), o(s), em, ens} (\textit{sofá}, \textit{café}, \textit{cipó}, \textit{armazém}, \textit{parabéns}); 4) \textit{Hiatos:} acentuam-se o \textit{i} e o \textit{u} tônicos quando formam hiato com a vogal anterior, sozinhos ou com \textit{s} na sílaba (\textit{sa-ú-de}, \textit{pa-ís}), exceto se seguidos de \textit{nh} (\textit{rainha}) ou precedidos de ditongo em paroxítonas (\textit{feiura}); 5) \textit{Ditongos abertos (éi, éu, ói):} mantêm acento nas oxítonas e monossílabos (\textit{herói}, \textit{troféu}), mas perderam nas paroxítonas (\textit{ideia}, \textit{jiboia}).\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra detalham os acentos diferenciais obrigatórios mantidos: \textit{pôde} (passado) vs. \textit{pode} (presente), e \textit{pôr} (verbo) vs. \textit{por} (preposição), além de \textit{têm} e \textit{vêm} no plural.\par\smallskip
+\textbf{Dica de prova e armadilhas:} As bancas cobram a justificativa gramatical: \textit{história} e \textit{saúde} são ambas acentuadas, mas \textit{história} é paroxítona terminada em ditongo crescente, enquanto \textit{saúde} enquadra-se na regra dos hiatos tônicos.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 9.1} --- Por que “história” é acentuada?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item É proparoxítona verdadeira.
+\item É monossílabo tônico.
+\item É paroxítona terminada em ditongo.
+\item É oxítona terminada em “a”.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 9.2} --- Após o Acordo Ortográfico, a grafia correta é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item ideia
+\item idéia
+\item jibóia
+\item heróico
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 9.3} --- Assinale a grafia correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item baiúca
+\item saude
+\item feiura
+\item feiúra
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 9.4} --- Preencha: “Os candidatos \_\_\_ de vários estados e \_\_\_ muita vontade de vencer.”
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item vem / tem
+\item vêm / têm
+\item vêm / tem
+\item vem / têm
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 9.5} --- Assinale a alternativa em que todos os monossílabos tônicos estão acentuados corretamente:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item já, pe, má
+\item já, pé, má
+\item já, pé, ma
+\item ja, pé, má
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{10}{Estrutura e formação de palavras: derivação e composição}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~5 (``Classe, estrutura e formação de palavras'', pp.~89--96) e Cap.~6 (``Derivação e composição'', pp.~97--132).\par\smallskip
+\textbf{Conceitos centrais:} 1) \textit{Morfemas:} Radical (base semântica), Afixos (prefixos e sufixos), Vogal temática e Tema (radical + VT), Desinências (nominais e verbais) e Elementos de ligação eufônica; 2) \textit{Derivação:} Prefixal (\textit{recompor}); Sufixal (\textit{lealdade}); Prefixal e sufixal (afixos independentes: \textit{deslealdade}); Parassintética (acréscimo simultâneo e indissociável de prefixo e sufixo: \textit{anoitecer}, \textit{envernizar}); Regressiva/Deverbal (formação de substantivo abstrato indicando ação a partir de verbo com redução da forma: \textit{debater} $\rightarrow$ \textit{o debate}; \textit{vender} $\rightarrow$ \textit{a venda}); Imprópria/Conversão (mudança de classe sem alteração gráfica: \textit{o amanhã}); 3) \textit{Composição:} Justaposição (sem perda fonética: \textit{passatempo}, \textit{guarda-chuva}); Aglutinação (com fusão e perda fonética: \textit{planalto}, \textit{aguardente}, \textit{vinagre}).\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra diferenciam rigorosamente a parassíntese genuína (\textit{esfarelar}, em que não existem *\textit{esfarela} nem *\textit{farelar}) da afixação independente (\textit{infelizmente}, onde existem \textit{infeliz} e \textit{felizmente}).\par\smallskip
+\textbf{Dica de prova e armadilhas:} Na derivação regressiva, o verbo exprime a ação anterior e dá origem a um substantivo abstrato cognato terminado em vogal temática temática átona (-a, -e, -o) denotando a ação (\textit{pescar} $\rightarrow$ \textit{a pesca}; \textit{atrasar} $\rightarrow$ \textit{o atraso}).}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 10.1} --- Qual palavra foi formada por parassíntese?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item lealdade
+\item infelizmente
+\item entardecer
+\item desleal
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 10.2} --- Exemplo de composição por aglutinação:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item couve-flor
+\item beija-flor
+\item planalto
+\item guarda-roupa
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 10.3} --- Qual palavra resulta de derivação regressiva?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item pedreiro
+\item venda
+\item infeliz
+\item livraria
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 10.4} --- Há hibridismo (elementos de línguas diferentes) em:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item biologia
+\item televisão
+\item filosofia
+\item hipopótamo
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 10.5} --- “Pneu”, em relação a “pneumático”, foi formada por:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item composição por justaposição.
+\item onomatopeia.
+\item derivação sufixal.
+\item abreviação vocabular.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{11}{Classes gramaticais}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~8 a 17 (Substantivo, Artigo, Adjetivo, Pronome, Numeral, Verbo, Advérbio, Preposição, Conjunção e Interjeição).\par\smallskip
+\textbf{Conceitos centrais:} As dez classes distribuem-se em \textbf{variáveis} (substantivo, adjetivo, artigo, numeral, pronome, verbo) e \textbf{invariáveis} (advérbio, preposição, conjunção, interjeição). O valor de uma palavra define-se pelo papel morfossintático desempenhado na oração. O substantivo atua como núcleo dos termos nominais, cercado por seus determinantes concordantes (adjetivo, artigo, pronome e numeral). O advérbio é classe invariável que modifica verbos, adjetivos ou outros advérbios. Palavras quantitativas sofrem alteração de classe conforme o contexto: junto a substantivo são pronomes adjetivos e variam (``Comprei \textit{bastantes} livros''); junto a verbo ou adjetivo são advérbios e ficam invariáveis (``Eles lutaram \textit{bastante}''; ``Ela ficou \textit{meio} assustada'').\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra exploram a substantivação do adjetivo pelo artigo (``O \textit{velho} calou-se'') e a adjetivação expressiva do substantivo (``Um olhar \textit{monstro}'').\par\smallskip
+\textbf{Dica de prova e armadilhas:} Troque ``bastante'' mentalmente por ``muito'': se flexionar para o plural (``muitos/muitas''), use ``bastantes''; se permanecer no singular invariável (``muito''), use ``bastante'' invariável. Cuidado com ``meio'': como advérbio (um pouco) é invariável (``meio nervosa'').}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 11.1} --- Em “Ela está meio cansada”, a palavra “meio” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item substantivo.
+\item adjetivo.
+\item numeral.
+\item advérbio.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 11.2} --- Em “Como você chegou aqui?”, “como” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item preposição.
+\item conjunção causal.
+\item pronome relativo.
+\item advérbio interrogativo de modo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 11.3} --- Em “O andar do prédio é alto”, a palavra “andar” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item substantivo (derivação imprópria).
+\item verbo.
+\item advérbio.
+\item adjetivo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 11.4} --- A palavra “quíntuplo” é numeral:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item cardinal.
+\item multiplicativo.
+\item ordinal.
+\item fracionário.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 11.5} --- Em “Moro na cidade”, “na” resulta da contração de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item conjunção + artigo.
+\item preposição + artigo.
+\item preposição + pronome.
+\item advérbio + artigo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{12}{Colocação pronominal}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~11 (``Colocação dos pronomes átonos'', pp.~323--332).\par\smallskip
+\textbf{Conceitos centrais:} Posicionamento dos pronomes oblíquos átonos em relação ao verbo: \textbf{Próclise} (antes), \textbf{Mesóclise} (no meio) e \textbf{Ênclise} (depois). A norma culta proíbe taxativamente iniciar oração com pronome oblíquo (``Contaram-me o fato'', nunca ``Me contaram''). \textit{Casos de próclise obrigatória (fatores atrativos):} 1) Palavras de sentido negativo (\textit{não, nunca, jamais, nada, ninguém}); 2) Advérbios sem pausa por vírgula (\textit{Aqui se trabalha}); 3) Pronomes relativos (\textit{A lei que me protege}); 4) Pronomes indefinidos e interrogativos (\textit{Alguém nos avisou}; \textit{Quem te chamou?}); 5) Conjunções subordinativas (\textit{Embora se esforçasse}); 6) Orações optativas/exclamativas (\textit{Deus te abençoe!}); 7) Preposição ``em'' seguida de gerúndio (\textit{Em se tratando de concurso}). A mesóclise reserva-se aos futuros do presente e do pretérito sem palavra atrativa prévia (\textit{far-se-á}, \textit{dir-se-ia}).\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra citam Rui Barbosa e Vieira para demonstrar que a presença de palavra de sentido negativo atrai irresistivelmente o pronome, anulando a mesóclise (``Não se fará'', e jamais ``Não far-se-á'').\par\smallskip
+\textbf{Dica de prova e armadilhas:} Havendo fator atrativo e verbo no futuro, a próclise sempre prevalece sobre a mesóclise (``Jamais te direi'', nunca ``Jamais dir-te-ei''). Em locuções verbais com particípio, o pronome nunca pode ficar enclítico ao particípio (``Tinha-me dito'', nunca ``Tinha dito-me'').}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 12.1} --- Assinale a frase correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Me não disseram a verdade.
+\item Não me disseram a verdade.
+\item Disseram não me a verdade.
+\item Não disseram-me a verdade.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 12.2} --- Pela norma culta, evita-se começar frase com pronome oblíquo átono. Logo, está correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Dê-me o livro.
+\item Me dê o livro.
+\item Me de o livro.
+\item Dê me o livro.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 12.3} --- Assinale a correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Entregarei-lhe o documento amanhã.
+\item Entregar-lhe-ei o documento amanhã.
+\item Entregar-ei-lhe o documento amanhã.
+\item Lhe-entregarei o documento amanhã.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 12.4} --- Assinale a correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Talvez ele arrependa se.
+\item Talvez ele arrependa-se.
+\item Talvez arrependa-se ele.
+\item Talvez ele se arrependa.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 12.5} --- Assinale a correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Este é o livro que emprestaram-me.
+\item Este é o livro me que emprestaram.
+\item Este é o livro que emprestaram me.
+\item Este é o livro que me emprestaram.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{13}{Regência nominal e verbal}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~13 (``Regência verbal'', pp.~530--551) e Cap.~15 (``Regência nominal e preposições'', pp.~569--592).\par\smallskip
+\textbf{Conceitos centrais:} A regência estuda os nexos de dependência entre o termo regente (verbo ou nome) e o regido (complemento preposicionado ou direto). \textit{Verbos mais cobrados em concursos:} \textbf{Aspirar:} VTD no sentido de inalar o ar; VTI regendo prep. \textit{a} no sentido de almejar/pretender (``Aspirava ao cargo público'' — rejeita o pronome \textit{lhe}); \textbf{Assistir:} VTD no sentido de socorrer/prestar amparo médico (``Assistiu o paciente''); VTI com prep. \textit{a} no sentido de ver/presenciar (``Assistiu ao jogo''); VI com prep. \textit{em} no sentido de morar (``Assiste em Santos''); \textbf{Visar:} VTD no sentido de mirar ou apor visto; VTI com prep. \textit{a} no sentido de objetivar (``Visa ao bem coletivo''); \textbf{Preferir:} VTDI exigindo dois termos regidos por prep. \textit{a} (``Prefere café a chá'' — repele enfaticamente ``do que'' ou ``mais que''); \textbf{Obedecer/Desobedecer:} sempre VTI regendo prep. \textit{a} (``Obedeceu às regras''); \textbf{Informar/Avisar:} VTDI com regência alternada: informar algo a alguém OU informar alguém de algo.\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra detalham a regência de nomes fundamentais: \textit{acessível a, favorável a, perito em, ávido de, digno de, apto para}.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Erro clássico em concursos e redações: coordenar verbos de regências diferentes compartilhando o mesmo complemento. É incorreto dizer ``Entrei e saí do prédio'' (pois quem entra entra \textit{em}); o padrão culto exige: ``Entrei no prédio e saí dele''.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 13.1} --- No sentido de “ver”, está correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Assisti o filme ontem.
+\item Assisti do filme ontem.
+\item Assisti no filme ontem.
+\item Assisti ao filme ontem.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 13.2} --- Assinale a alternativa correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Prefiro mais café do que chá.
+\item Prefiro café a chá.
+\item Prefiro café do que chá.
+\item Prefiro café que chá.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 13.3} --- Em “Aspiro ao cargo de diretor”, o verbo aspirar está empregado com sentido de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item respirar (transitivo direto).
+\item almejar (transitivo indireto).
+\item absorver (transitivo direto).
+\item cheirar (intransitivo).
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 13.4} --- Assinale a correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Obedeça nas regras do concurso.
+\item Obedeça às regras do concurso.
+\item Obedeça com as regras do concurso.
+\item Obedeça as regras do concurso.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 13.5} --- Em regência nominal, está correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Sou favorável de a reforma.
+\item Sou favorável com a reforma.
+\item Sou favorável à reforma.
+\item Sou favorável da reforma.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{14}{Emprego dos tempos verbais}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~13 (``Sintaxe dos modos e dos tempos verbais'', pp.~462--490).\par\smallskip
+\textbf{Conceitos centrais:} Articulação dos tempos e modos verbais no discurso: \textit{Modo Indicativo (fato e certeza):} Presente (fato concomitante, verdade perene, hábito ou presente histórico); Pretérito Perfeito (ação pontual completamente terminada no passado); Pretérito Imperfeito (ação contínua, habitual ou inacabada no passado, cenário descritivo ou polidez); Pretérito Mais-que-perfeito (ação passada anterior a outra igualmente pretérita: ``Quando cheguei, o trem já partira / havia partido''); Futuro do Presente (fato posterior ao ato de fala); Futuro do Pretérito (fato futuro condicionado a premissa passada hipotética). \textit{Modo Subjuntivo (hipótese e dúvida):} rege a correlação temporal obrigatória: 1) Pretérito Imperfeito do Subjuntivo (-sse) articula-se com o Futuro do Pretérito (-ria): ``Se você \textit{estudasse}, \textit{passaria}''; 2) Futuro do Subjuntivo (-r) articula-se com o Futuro do Presente: ``Se você \textit{estudar}, \textit{passará}''.\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra confrontam passagens de Eça de Queirós e Graciliano Ramos evidenciando a alternância expressiva entre o pretérito perfeito narrativo e o imperfeito descritivo.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Atenção especial aos verbos irregulares no futuro do subjuntivo: o verbo \textit{ver} faz ``Quando você \textbf{vir}'' (e não ``quando ver''); o verbo \textit{vir} faz ``Quando você \textbf{vier}''; e o verbo \textit{pôr} faz ``Quando você \textbf{puser}''.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 14.1} --- Preencha: “Quando você \_\_\_ o resultado, avise-me.”
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item vir
+\item vê
+\item ver
+\item visse
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 14.2} --- Preencha: “Se ele \_\_\_ novas regras, haverá discussão.”
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item propusesse
+\item propor
+\item propuser
+\item propôs
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 14.3} --- Em “Quando eu era criança, brincava na rua”, o pretérito imperfeito expressa:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item ordem.
+\item ação concluída e pontual.
+\item ação habitual no passado.
+\item fato futuro.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 14.4} --- Em “Se estudasse mais, passaria”, as formas verbais são, respectivamente:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item pretérito imperfeito do subjuntivo e futuro do pretérito.
+\item presente do subjuntivo e pretérito perfeito.
+\item futuro do subjuntivo e imperfeito do indicativo.
+\item pretérito perfeito e futuro do presente.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 14.5} --- Em “Em 1500, Cabral chega ao Brasil”, o presente do indicativo tem valor de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item presente histórico (fato passado narrado como presente).
+\item presente habitual.
+\item futuro do presente.
+\item presente permanente.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{15}{Emprego do acento grave (crase)}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~9 (``Formas combinadas do artigo'', pp.~221--223) e Cap.~15 (``Valores da preposição a'', pp.~576--578).\par\smallskip
+\textbf{Conceitos centrais:} Crase é a contração fonética de duas vogais idênticas, indicada pelo acento grave (\`a). Resulta da fusão da preposição regida \textit{a} com o artigo feminino \textit{a(s)}, com o pronome demonstrativo \textit{a(s)} ou com o ``a'' inicial de \textit{aquele(s), aquela(s), aquilo}. \textit{Casos proibidos:} 1) Diante de substantivos masculinos (``A prazo'', ``A cavalo''); 2) Diante de verbos (``Começou a escrever''); 3) Diante da maioria dos pronomes (pessoais, indefinidos, demonstrativos comuns: ``A ela'', ``A qualquer servidor''); 4) Antes de pronomes de tratamento (``A Vossa Senhoria''; exceções: \textit{senhora}, \textit{senhorita}, \textit{dona}); 5) Em expressões de palavras repetidas (``Cara a cara''); 6) Letra ``a'' no singular diante de palavra no plural (``Não me refiro a leis''). \textit{Casos facultativos:} 1) Diante de possessivo feminino singular (``A / à minha amiga''); 2) Diante de nome próprio feminino (``A / à Maria''); 3) Após a preposição \textit{até} (``Até a / à praia'').\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra explicam a crase obrigatória nas locuções femininas (\textit{à noite, às pressas, à medida que}) e em casos com elipse de ``à moda de'' (``Bife à milanesa'').\par\smallskip
+\textbf{Dica de prova e armadilhas:} Teste prático definitivo: substitua a palavra feminina por uma equivalente masculina. Se surgir a forma combinada ``ao/aos'', o acento grave é mandatório (``Fui à cidade'' $\rightarrow$ ``Fui ao campo''). Antes de pronome relativo (\textit{a que, a qual}), confirme se o verbo posterior exige a preposição ``a''.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 15.1} --- Assinale o emprego correto da crase:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Entregue à ela o convite.
+\item Fui à pé até lá.
+\item Refiro-me àquela pessoa.
+\item Viajarei à Roma.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 15.2} --- Completar: “Chegamos \_\_\_ dez horas.”
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item a
+\item às
+\item as
+\item há
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 15.3} --- Em qual frase a crase é FACULTATIVA?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Fui à escola.
+\item Cheguei às oito horas.
+\item Entreguei o livro à Maria.
+\item Estamos à espera dele.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 15.4} --- Em qual frase a crase é PROIBIDA?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Chegou à cidade.
+\item Refiro-me à senhora.
+\item Começou a chover.
+\item Voltou à tarde.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 15.5} --- Completar: “Prefiro estudar de manhã \_\_\_ estudar de noite.”
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item a
+\item à
+\item às
+\item há
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{16}{Concordância nominal e verbal}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~10 (``Concordância do adjetivo'', pp.~284--288) e Cap.~13 (``Concordância verbal'', pp.~510--530).\par\smallskip
+\textbf{Conceitos centrais:} 1) \textit{Concordância Nominal:} adjetivo posposto a múltiplos substantivos concorda no masculino plural (concordância gramatical) ou com o termo mais próximo (concordância atrativa): ``Livro e revista novos / nova''; anteposto, concorda com o mais próximo: ``Mau momento e hora''; expressões \textit{é proibido, é bom, é necessário} são invariáveis sem determinante (``É proibido entrada''), mas concordam havendo artigo (``É proibida a entrada''); vocábulos \textit{anexo, incluso, próprio, quite, leso} concordam com o nome (``Seguem inclusas as atas''; ``Eles estão quites''); 2) \textit{Concordância Verbal:} sujeito composto anteposto leva o verbo ao plural; posposto, pode concordar com o mais próximo ou ir ao plural; expressões partitivas (\textit{a maioria de, grande parte de + plural}) admitem verbo no singular ou plural (``A maioria dos servidores aprovou / aprovaram''); com \textbf{partícula apassivadora} (VTD+se), o verbo concorda com o sujeito paciente (``Vendem-se casas''); com \textbf{índice de indeterminação do sujeito} (VTI/VI+se), o verbo fica estritamente na 3ª pessoa do singular (``Precisa-se de técnicos'').\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra sublinham a impessoalidade dos verbos \textit{haver} (no sentido de existir/ocorrer) e \textit{fazer} (indicando tempo decorrido), que ficam obrigatoriamente no singular: ``Havia problemas'', ``Faz dez meses''.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Em locuções com verbos impessoais, o verbo auxiliar herda a impessoalidade e permanece no singular invariável: diga sempre ``\textbf{Deve haver} motivos'' e ``\textbf{Vai fazer} dois anos'' (NUNCA *\textit{devem haver} nem *\textit{vão fazer}).}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 16.1} --- Assinale a correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Fazem dez anos que nos formamos.
+\item Faz dez anos que nos formamos.
+\item Fazem-se dez anos que nos formamos.
+\item Fazem uns dez anos que nos formamos.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 16.2} --- Assinale a correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Haveriam muitos candidatos na sala.
+\item Houveram muitos candidatos na sala.
+\item Haviam muitos candidatos na sala.
+\item Havia muitos candidatos na sala.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 16.3} --- Assinale a correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Mais de um aluno faltaram à prova.
+\item Mais de um aluno faltou à prova.
+\item Mais de um aluno faltarão à prova.
+\item Mais de um alunos faltou à prova.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 16.4} --- Assinale a correta:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Proibidas a entrada de menores.
+\item É proibido a entrada de menores.
+\item São proibida a entrada de menores.
+\item É proibida a entrada de menores.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 16.5} --- Preencha: “Eu e ela \_\_\_ ao cinema.”
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item fomos
+\item foste
+\item foram
+\item foi
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{17}{Análise sintática do período simples e composto}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~7 (``A oração e seus termos essenciais, integrantes e acessórios'', pp.~133--190) e Cap.~18 (``O período e sua construção'', pp.~607--632).\par\smallskip
+\textbf{Conceitos centrais:} Articulação dos constituintes da oração e do período: 1) \textit{Termos Essenciais:} Sujeito (simples, composto, elíptico, indeterminado ou oração sem sujeito) e Predicado (nominal com verbo de ligação e predicativo; verbal com verbo nocional; verbo-nominal com verbo nocional e predicativo do sujeito ou objeto); 2) \textit{Termos Integrantes:} Objeto Direto (completa VTD), Objeto Indireto (completa VTI com preposição), Complemento Nominal (completa substantivo abstrato, adjetivo ou advérbio, com sentido passivo/alvo) e Agente da Passiva (executa a ação na voz passiva analítica); 3) \textit{Termos Acessórios e Independente:} Adjunto Adnominal (determina ou caracteriza substantivo, com sentido ativo/posse), Adjunto Adverbial (modifica verbo, adjetivo ou advérbio indicando circunstância), Aposto (esclarece ou resume substantivo) e Vocativo (chamamento sem nexo sintático com o predicado).\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra distinguem o Complemento Nominal do Adjunto Adnominal: em ``O medo do inimigo'' (\textit{do inimigo} = o inimigo é temido: CN); em ``A coragem do soldado'' (\textit{do soldado} = agente da coragem: AA).\par\smallskip
+\textbf{Dica de prova e armadilhas:} Termo preposicionado ligado a adjetivo ou advérbio é SEMPRE Complemento Nominal (\textit{favorável ao projeto}, \textit{longe de casa}). Se estiver ligado a substantivo abstrato: se for o alvo/paciente da ação é Complemento Nominal; se for o agente/possuidor, é Adjunto Adnominal.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 17.1} --- Em “Os candidatos aprovados receberam o edital”, “o edital” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item objeto indireto.
+\item objeto direto.
+\item predicativo.
+\item sujeito.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 17.2} --- Em “A prova parecia difícil”, o predicado é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item verbo-nominal.
+\item inexistente.
+\item verbal.
+\item nominal.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 17.3} --- Quantas orações há em “Quando cheguei, ele já tinha saído e não deixou recado”?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item duas
+\item quatro
+\item três
+\item cinco
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 17.4} --- Em “Precisa-se de funcionários”, o sujeito é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item composto.
+\item inexistente.
+\item simples.
+\item indeterminado.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 17.5} --- Em “O ladrão foi preso pela polícia”, “pela polícia” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item complemento nominal.
+\item objeto direto.
+\item adjunto adnominal.
+\item agente da passiva.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{18}{Processos de coordenação e subordinação e seus valores semânticos}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~16 (``Conjunção'', pp.~593--604) e Cap.~18 (``O período e sua construção: Coordenação e Subordinação'', pp.~607--632).\par\smallskip
+\textbf{Conceitos centrais:} Os períodos compostos organizam-se por dois processos estruturais básicos: 1) \textit{Coordenação:} orações sintaticamente independentes entre si, divididas em assindéticas (sem conectivo) e sindéticas: Aditivas (\textit{e, nem}), Adversativas (\textit{mas, porém, contudo}), Alternativas (\textit{ou... ou}), Conclusivas (\textit{logo, portanto, pois} posposto) e Explicativas (\textit{que, porque, pois} anteposto); 2) \textit{Subordinação:} relação hierárquica em que a oração subordinada desempenha uma função sintática de termo na oração principal: Substantivas (sujeito, objeto direto/indireto, predicativo, complemento nominal, aposto); Adjetivas (explicativa entre vírgulas ou restritiva sem vírgulas); Adverbiais (causal, consecutiva, comparativa, conformativa, concessiva, condicional, proporcional, temporal e final).\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra analisam os valores da conjunção subordinativa ``como'' (causal anteposta, conformativa ou comparativa) e da conjunção ``que'' correlacionada a intensificadores gerando valor consecutivo (``Tanto estudou que passou'').\par\smallskip
+\textbf{Dica de prova e armadilhas:} Conectivos polissêmicos favoritos das bancas: ``e'' com valor adversativo (``Estudou muito \textbf{e} não passou'' = \textit{mas}); ``pois'' anteposto ao verbo é causal/explicativo, mas deslocado entre vírgulas após o verbo torna-se estritamente conclusivo (``Ele estudou muito; obteve, \textbf{pois}, a vaga'').}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 18.1} --- Em “Estudou muito, porém não passou”, “porém” expressa:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item adição.
+\item oposição.
+\item explicação.
+\item conclusão.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 18.2} --- Em “Choveu tanto que o rio transbordou”, a oração subordinada é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item substantiva objetiva direta.
+\item adverbial consecutiva.
+\item adverbial causal.
+\item adjetiva restritiva.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 18.3} --- Em “Embora estivesse cansado, continuou a trabalhar”, a oração em destaque é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item coordenada adversativa.
+\item adverbial concessiva.
+\item adverbial condicional.
+\item adverbial final.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 18.4} --- Em “Ou você estuda ou você reprova”, a relação é de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item explicação.
+\item oposição.
+\item adição.
+\item alternância/exclusão.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 18.5} --- Em “Corra, pois o ônibus vai sair”, a oração introduzida por “pois” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item coordenada conclusiva.
+\item subordinada causal.
+\item coordenada explicativa.
+\item coordenada adversativa.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{19}{Sentido conotativo e denotativo}{teal}
+\caixa{\textbf{Onde estudar:} Fiorin \& Savioli, \textit{Para entender o texto}, Lição~13 (``Denotação e conotação'', pp.~111--120); Cunha \& Cintra, Cap.~1 (``Linguagem literária e linguagem não-literária'', pp.~1--8).\par\smallskip
+\textbf{Conceitos centrais:} Níveis de significação discursiva: 1) \textbf{Denotação:} emprego das palavras em seu sentido próprio, literal, transparente, unívoco e dicionarizado. Visa à precisão informativa, neutralidade e clareza, sendo o registro próprio de relatórios oficiais, pareceres jurídicos, textos científicos e do jornalismo informativo; 2) \textbf{Conotação:} emprego figurado, simbólico, metafórico e plurissignificativo dos vocábulos. Agrega valores afetivos, sociais e culturais, gerando múltiplos efeitos expressivos essenciais na literatura, poesia lírica, crônicas e peças publicitárias.\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli examinam o poema ``Lição sobre a água'' de António Gedeão: o cientista descreve a água estritamente em termos denotativos ($H_2O$, incolor, inodora); o poeta, porém, apreende a conotação profunda da lágrima humana que transborda dor, afeto e sofrimento existencial.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Em questões que cobram sentido estritamente denotativo, descarte qualquer opção contendo metáforas cotidianas, eufemismos ou exageros (ex.: ``quebrou a cara'' ou ``coração de pedra''); procure a frase onde todas as palavras estão empregadas em sua acepção física e material exata.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 19.1} --- Em qual alternativa a palavra “coração” tem sentido DENOTATIVO?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Ele tem um coração de pedra.
+\item Meu coração está em festa.
+\item Ela partiu meu coração.
+\item O coração bombeia o sangue para o corpo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 19.2} --- “Uma chuva de elogios caiu sobre a equipe.” A expressão destacada tem sentido:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item denotativo.
+\item literal.
+\item conotativo.
+\item técnico.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 19.3} --- Qual frase tem sentido figurado?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Estou com a faca no pescoço.
+\item Comprei uma faca nova.
+\item Guardei a faca na gaveta.
+\item A faca está afiada.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 19.4} --- A linguagem conotativa é típica de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item bulas de remédio.
+\item manuais técnicos.
+\item leis e decretos.
+\item poemas e textos publicitários.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 19.5} --- Denotação é o sentido:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item literal, objetivo, de dicionário.
+\item ambíguo por natureza.
+\item oculto e subentendido.
+\item figurado e subjetivo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{20}{Sentido dos vocábulos no texto}{teal}
+\caixa{\textbf{Onde estudar:} Fiorin \& Savioli, \textit{Para entender o texto}, Lição~1 (``Considerações sobre a noção de texto'', pp.~11--18) e Lição~11 (``Temas e figuras: a seleção lexical'', pp.~93--100); Cunha \& Cintra, Cap.~1 (``Significação e contexto'').\par\smallskip
+\textbf{Conceitos centrais:} O sentido de um vocábulo não é uma entidade autônoma ou estática confinada ao dicionário; ele é ativado e moldado pela rede semântica construída no interior do próprio texto. A \textbf{seleção lexical} evidencia o projeto de dizer do autor, sua orientação ideológica, intensidade e tom discursivo (apreciativo vs. depreciativo, formal vs. coloquial). Termos aparentemente neutros adquirem conotação pejorativa ou laudatória conforme os qualificadores e adjuntos que os cercam no texto.\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli exemplificam com o romance \textit{O Ateneu}, de Raul Pompéia, em que a caracterização do colégio como ``cativeiro'' e ``estufa de carnes tenras'' transforma, por meio do léxico, o internato escolar em um cenário sombrio de clausura e opressão.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Nas questões de sinonímia contextual (``o termo X pode ser substituído sem prejuízo por Y''), certifique-se de que a palavra proposta preserva exatamente a mesma classe gramatical, a mesma regência sintática, o mesmo matiz estilístico e o mesmo nível de formalidade da frase original.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 20.1} --- Em “Ele foi ao banco sacar dinheiro”, “banco” significa:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item assento de praça.
+\item instituição financeira.
+\item cardume de peixes.
+\item conjunto de dados.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 20.2} --- Em “O gerente foi sucinto na resposta”, “sucinto” equivale a:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item breve.
+\item grosseiro.
+\item prolixo.
+\item evasivo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 20.3} --- Em “Ele agiu com cautela”, a palavra “cautela” equivale a:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item prudência.
+\item desleixo.
+\item pressa.
+\item vaidade.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 20.4} --- Em “Eu mesmo fiz o bolo”, a palavra “mesmo” tem valor de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item negação.
+\item identidade absoluta.
+\item comparação.
+\item reforço (ênfase) ao pronome.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 20.5} --- Em “Ele pagou o pato”, a expressão significa:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item vencer uma disputa.
+\item receber elogios.
+\item alimentar uma ave.
+\item arcar com culpa ou prejuízo alheio.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{21}{Significação das palavras no texto: sinônimos, antônimos, hipônimos e hiperônimos}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~1 (``Relações semânticas entre palavras''); Fiorin \& Savioli, \textit{Para entender o texto}, Lição~28 (``Coesão e relações lexicais'', pp.~271--278) e Lição~33 (``Progressão discursiva'', pp.~319--328).\par\smallskip
+\textbf{Conceitos centrais:} Relações semânticas entre vocábulos no sistema linguístico: 1) \textbf{Sinonímia:} afinidade de sentido em contexto (a sinonímia perfeita é rara, pois palavras diferem em intensidade, registro ou valor conotativo: \textit{morrer} vs. \textit{falecer}); 2) \textbf{Antonímia:} oposição semântica (\textit{efêmero} $\times$ \textit{perene}); 3) \textbf{Hiperonímia e Hiponímia:} relações hierárquicas de inclusão conceitual baseadas na extensão lógica: o \textit{hiperônimo} é o termo de maior amplitude e extensão genérica (\textit{veículo, animal, sentimento}); o \textit{hipônimo} é o termo específico e subordinado, compreendido na classe do hiperônimo (\textit{automóvel, cão, saudade}).\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli demonstram que a hiperonímia e a sinonímia são recursos fundamentais de coesão referencial por substituição lexical, evitando a repetição viciosa de palavras e assegurando a progressão contínua das ideias.\par\smallskip
+\textbf{Dica de prova e armadilhas:} A inclusão semântica é assimétrica: o hipônimo implica o hiperônimo (dizer que ``comprou um cão'' autoriza dizer que ``comprou um animal''), mas o caminho inverso não pode ser deduzido sem respaldo textual explícito (trocar ``animal'' por ``leão'' sem base prévia é erro de extrapolação).}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 21.1} --- O antônimo de “efêmero” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item passageiro.
+\item duradouro.
+\item instantâneo.
+\item breve.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 21.2} --- O hiperônimo de “rosa, margarida e violeta” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item flor.
+\item perfume.
+\item jardim.
+\item pétala.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 21.3} --- Um hipônimo de “ave” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item ninho.
+\item mamífero.
+\item animal.
+\item pardal.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 21.4} --- Um sinônimo de “prolixo” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item discreto.
+\item extenso e redundante.
+\item claro.
+\item sintético.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 21.5} --- O antônimo de “parcimonioso” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item econômico.
+\item moderado.
+\item comedido.
+\item perdulário.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{22}{Uso dos porquês}{teal}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~4 e Cap.~16 (Grafia de vocábulos especiais e conectivos causais).\par\smallskip
+\textbf{Conceitos centrais:} As quatro formas gráficas e seus papéis funcionais na frase: 1) \textbf{Por que} (separado e sem acento): em perguntas diretas ou indiretas, equivalendo a ``por qual razão'' (``\textit{Por que} você faltou?''; ``Não sei \textit{por que} faltou''); como pronome relativo equivalendo a ``pelo qual / pela qual'' (``Os ideais \textit{por que} luto''); 2) \textbf{Por quê} (separado e com acento circunflexo): empregado em fim de frase ou isolado imediatamente antes de ponto forte, tornando-se tônico por proximidade da pausa (``Eles desistiram por quê?''); 3) \textbf{Porque} (junto e sem acento): conjunção causal ou explicativa, equivalendo a ``pois'', ``já que'', ``visto que'' (``Não fui porque choveu''); 4) \textbf{Porquê} (junto e com acento circunflexo): substantivo masculino com sentido de ``o motivo'', ``a razão'', exigindo determinante anteposto e aceitando plural (``Não entendi \textbf{o porquê} de sua recusa'').\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra detalham a distinção sintática entre o ``por que'' relativo (preposição \textit{por} + pronome relativo \textit{que}) e a conjunção integrante em orações completivas (``Ansiava por que tudo se resolvesse'').\par\smallskip
+\textbf{Dica de prova e armadilhas:} Teste prático infalível: admita a palavra ``razão'' após: é separado (\textit{por que} razão); pode trocar por ``pois'' ou ``já que'': é junto sem acento (\textit{porque}); pode anteceder de artigo ``o'' ou numeral: é substantivo com acento (\textit{o porquê}); está encostado na pontuação final: é acentuado (\textit{por quê}).}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 22.1} --- Preencha: “\_\_\_ você não veio à reunião?”
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Porque
+\item Porquê
+\item Por quê
+\item Por que
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 22.2} --- Preencha: “Não entendo o \_\_\_ de tanta pressa.”
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item porquê
+\item porque
+\item por quê
+\item por que
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 22.3} --- Preencha: “Você chegou tarde \_\_\_?”
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item porque
+\item porquê
+\item por que
+\item por quê
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 22.4} --- Preencha: “Ele faltou \_\_\_ estava doente.”
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item porque
+\item porquê
+\item por que
+\item por quê
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 22.5} --- Preencha: “Eis a razão \_\_\_ não voltei.”
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item porquê
+\item porque
+\item por que
+\item por quê
+\end{enumerate}\end{samepage}\medskip
+\newpage
+\faixa{PARTE 2 --- Exclusivos do N\'ivel Superior}
+\begin{samepage}
+\topico{23}{Coerência textual}{gold}
+\caixa{\textbf{Onde estudar:} Fiorin \& Savioli, \textit{Para entender o texto}, Lição~27 (``Coerência'', pp.~261--270); Complemento essencial: Ingedore Koch \& Luiz Carlos Travaglia, \textit{A coerência textual}.\par\smallskip
+\textbf{Conceitos centrais:} A coerência é o princípio de inteligibilidade global que permite ao interlocutor interpretar uma sequência de enunciados como um todo dotado de sentido harmônico. Ao contrário da coesão (que atua na superfície gramatical), a coerência opera nas camadas semântico-pragmáticas profundas, dependendo da interação entre o texto, o contexto situacional e o conhecimento compartilhado de mundo. \textit{Metarregras da coerência (Charolles):} 1) \textbf{Não contradição:} ausência de proposições que destruam premissas antecedentes; 2) \textbf{Repetição/Continuidade:} manutenção constante do tópico discursivo sem dispersão; 3) \textbf{Progressão discursiva:} acréscimo contínuo de dados novos pertinentes; 4) \textbf{Articulação:} plausibilidade nas relações de causa, efeito e finalidade.\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli analisam redações em que o emprego farto de conjunções (coesão aparente) não impede a total incoerência do texto por violar a lógica das ações e do mundo narrado.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Cuidado com a pegadinha da banca: ``todo texto desprovido de conectivos é incoerente''. Falso! Textos justapostos construídos com orações assindéticas curtas (como o célebre ``Vim, vi, venci'') preservam perfeita coerência apoiada no conhecimento de mundo do leitor.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 23.1} --- Sobre coerência textual, é correto afirmar que:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item só existe em textos literários.
+\item é sinônimo de correção gramatical.
+\item resulta da articulação lógica das ideias e do conhecimento de mundo.
+\item depende exclusivamente do uso de conectivos.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 23.2} --- Qual frase apresenta incoerência por contradição?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Ele é viúvo e mora sozinho.
+\item Ele era solteiro e hoje é casado.
+\item Ele é casado e tem dois filhos.
+\item Ele é solteiro e casado há dez anos.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 23.3} --- Em uma redação sobre desmatamento, um parágrafo discorre sobre a história do futebol. Isso fere principalmente:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item a ortografia.
+\item a acentuação.
+\item a relevância e a unidade temática.
+\item a concordância verbal.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 23.4} --- É possível um texto ser coeso e incoerente?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Não: coerência independe de coesão apenas em poemas.
+\item Não: coesão sempre garante coerência.
+\item Sim, mas só se houver erros de grafia.
+\item Sim: pode ter conectivos e retomadas, mas ideias sem relação lógica.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 23.5} --- “Está frio aqui.”, dito como pedido para fechar a janela, mostra que a coerência depende:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item do contexto e da situação comunicativa.
+\item apenas da gramática.
+\item apenas das palavras isoladas.
+\item do número de palavras.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{24}{Relações de referenciação, substituição, repetição, conectividade e progressão textual}{gold}
+\caixa{\textbf{Onde estudar:} Fiorin \& Savioli, \textit{Para entender o texto}, Lições~28 (``Coesão referencial'', pp.~271--278), 29 (``Coesão sequencial'', pp.~279--288) e 33 (``Progressão discursiva'', pp.~319--328); Ingedore Koch, \textit{Introdução à linguística textual}.\par\smallskip
+\textbf{Conceitos centrais:} Mecanismos de manutenção e expansão da tessitura textual: 1) \textbf{Referenciação:} atividade discursiva pela qual interlocutores introduzem e redefinem objetos de discurso no texto, não como mero decalque passivo da realidade, mas como recriação cognitiva orientada por propósitos comunicativos; 2) \textbf{Anáfora associativa e encapsuladora:} na anáfora associativa, um termo novo é introduzido ativado pelo quadro semântico (``Chegamos ao fórum; \textit{o juiz} já presidia''); na encapsuladora (ou rotuladora), um sintagma nominal resume e reinterpreta um bloco oracional antecedente (``O réu confessou a fraude. \textbf{Essa revelação estarrecedora} chocou o plenário''); 3) \textbf{Progressão discursiva:} articulação equilibrada entre o tema (informação compartilhada) e o rema (informação nova).\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli analisam o poema ``Balada de amor através das idades'', de Carlos Drummond de Andrade, demonstrando como a variação léxica e a retomada anafórica constroem a progressão cumulativa do texto.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Expressões nominais encapsuladoras (``esse desfecho'', ``tal medida'') exercem dupla função: amarram a coesão referencial anafórica e, frequentemente, carregam juízo de valor ou posicionamento ideológico do enunciador.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 24.1} --- Em “Machado de Assis morreu em 1908. O escritor carioca deixou vasta obra.”, “O escritor carioca” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item pronome pessoal.
+\item elipse.
+\item expressão nominal que retoma o referente.
+\item conjunção.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 24.2} --- Em “Os professores chegaram. Eles começaram a reunião.”, “Eles” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item hiperonímia.
+\item anáfora pronominal.
+\item elipse.
+\item catáfora.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 24.3} --- A repetição de um termo em um texto pode ser legítima quando:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item serve para ênfase ou para evitar ambiguidade.
+\item há erro de concordância.
+\item o autor desconhece sinônimos.
+\item o texto é sempre informal.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 24.4} --- Em “Comprei um cão. O animal já se adaptou.”, ocorre retomada por:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item hipônimo.
+\item pronome relativo.
+\item antônimo.
+\item hiperônimo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 24.5} --- A progressão textual caracteriza-se por:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item evitar qualquer retomada.
+\item equilibrar retomada de informação dada e acréscimo de informação nova.
+\item usar apenas frases curtas.
+\item repetir sempre a mesma ideia.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{25}{Valores morfológicos, sintáticos e semânticos das classes de palavras}{gold}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~5 (``Morfossintaxe'', pp.~89--96), Cap.~10 (``Emprego e valor estilístico do adjetivo'', pp.~275--284) e Cap.~16 (``Valores particulares das conjunções'', pp.~596--600).\par\smallskip
+\textbf{Conceitos centrais:} Aprofundamento nos valores funcionais e semânticos de palavras polivalentes: 1) \textbf{O vocábulo QUE:} Pronome relativo (substitui antecedente e exerce função sintática própria); Conjunção integrante (introduz oração subordinada substantiva equivalendo a ``isto''); Conjunção consecutiva (após intensificador: ``Tanto correu \textbf{que} cansou''); Conjunção explicativa/causal (``Venha logo, \textbf{que} é tarde''); Partícula de realce (``Nós \textbf{é que} sabemos''); 2) \textbf{O vocábulo SE:} Partícula apassivadora (com VTD e sujeito paciente); Índice de indeterminação do sujeito (com VTI/VI); Pronome reflexivo/recíproco; Conjunção integrante (``Não sei \textbf{se} virá''); Conjunção condicional (``\textbf{Se} puder, venha''); 3) \textbf{Posição do Adjetivo:} posposto assume valor descritivo e objetivo (``homem pobre'' = sem dinheiro); anteposto assume valor afetivo e conotativo (``pobre homem'' = desafortunado).\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra examinam a variabilidade morfossintática e as sutilezas de sentido decorrentes da anteposição do adjetivo e das partículas oracionais polivalentes na prosa literária culta.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Teste infalível de nível superior para o ``que'' conjunção integrante: substitua toda a oração subordinada introduzida por ele pelo pronome demonstrativo ``isto'' (ex.: ``O tribunal deliberou [que a sessão fosse pública]'' $\rightarrow$ ``deliberou isto''). Se a substituição fizer sentido, é inequivocamente conjunção integrante.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 25.1} --- Em “Disse que viria”, o “que” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item preposição.
+\item conjunção integrante.
+\item advérbio.
+\item pronome relativo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 25.2} --- Em “Vendem-se casas”, o “se” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item partícula apassivadora.
+\item índice de indeterminação do sujeito.
+\item pronome reflexivo.
+\item conjunção condicional.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 25.3} --- Em “Como estava cansado, dormiu cedo”, “como” expressa:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item causa.
+\item finalidade.
+\item conformidade.
+\item comparação.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 25.4} --- A mudança de posição do adjetivo em “um grande homem” e “um homem grande” altera:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item nada.
+\item apenas a pontuação.
+\item o sentido (valor subjetivo × objetivo).
+\item apenas o gênero.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 25.5} --- Em “Só ele veio” e “Ele está só”, a palavra “só” é, respectivamente:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item advérbio e adjetivo.
+\item advérbio e advérbio.
+\item adjetivo e advérbio.
+\item conjunção e substantivo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{26}{Termos da oração}{gold}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~7 (``A oração e seus termos essenciais, integrantes e acessórios'', pp.~136--175).\par\smallskip
+\textbf{Conceitos centrais:} Análise sintática avançada dos constituintes oracionais: 1) \textbf{Sujeito:} sujeito oracional (oração subordinada substantiva subjetiva funcionando como sujeito de verbos unipessoais, ex.: ``\textit{Convém} que todos compareçam''); distinção crucial entre sujeito indeterminado (agente voluntariamente omitido) e sujeito inexistente (verbos impessoais); 2) \textbf{Predicativo do Objeto:} termo que atribui estado ou atributo ao objeto direto ou indireto durante o processo verbal, impulsionado por verbos transobjetivos como julgar, achar, nomear, considerar, eleger (``O conselho nomeou \textbf{o servidor diretor}''); 3) \textbf{Objeto Direto Preposicionado:} emprego expressivo da preposição sem regência obrigatória: com pronomes tônicos (``Feriram \textbf{a mim}''), em expressões de sentimento/partitivas (``Beber \textbf{do vinho}'') ou para afastar anfibologia (``Ao lobo venceu o caçador''); 4) \textbf{Complemento Nominal $\times$ Adjunto Adnominal:} CN completa substantivo abstrato, adjetivo ou advérbio com valor passivo/alvo; AA completa apenas substantivos com valor ativo ou possessivo.\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra detalham os matizes do objeto preposicionado e o valor predicativo do aposto em autores como Camões, Vieira e Machado de Assis.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Termo preposicionado regido por adjetivo ou advérbio NUNCA é adjunto adnominal; classifica-se obrigatoriamente como Complemento Nominal (\textit{favorável à aprovação}, \textit{relativamente aos fatos}).}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 26.1} --- Em “Entreguei o livro ao aluno”, “ao aluno” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item objeto indireto.
+\item objeto direto.
+\item complemento nominal.
+\item adjunto adverbial.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 26.2} --- Em “O amor à pátria é nobre”, “à pátria” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item objeto indireto.
+\item agente da passiva.
+\item complemento nominal.
+\item adjunto adnominal.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 26.3} --- Em “Brasília, capital do Brasil, é planejada”, “capital do Brasil” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item predicativo.
+\item aposto.
+\item adjunto adnominal.
+\item vocativo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 26.4} --- Em “Considero o aluno inteligente”, “inteligente” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item predicativo do objeto.
+\item predicativo do sujeito.
+\item objeto indireto.
+\item adjunto adnominal.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 26.5} --- Em “Nesta manhã, choveu muito”, “nesta manhã” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item adjunto adnominal.
+\item objeto indireto.
+\item sujeito.
+\item adjunto adverbial de tempo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{27}{Orações coordenadas e subordinadas}{gold}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~18 (``O período e sua construção'', pp.~607--632).\par\smallskip
+\textbf{Conceitos centrais:} Teoria sintática da complexidade do período composto: 1) \textbf{Orações Coordenadas e Pontuação:} orações coordenadas adversativas com conectivo no início exigem vírgula prévia obrigatória; se a conjunção vier deslocada para o meio ou final da oração, deve ficar obrigatoriamente entre duas vírgulas (``O candidato preparou-se; não obteve, \textbf{porém}, a aprovação''); 2) \textbf{Orações Subordinadas Adjetivas e Semântica:} Restritivas (grafadas sem vírgulas, circunscrevem a significação do antecedente a uma subclasse: ``Os alunos \textit{que estudaram} foram aprovados''); Explicativas (grafadas entre vírgulas, generalizam um atributo inerente à totalidade dos elementos do conjunto: ``Os alunos, \textit{que estudaram}, foram aprovados''); 3) \textbf{Orações Subordinadas Substantivas:} exercem funções nucleares de sujeito, objeto, complemento nominal, predicativo ou aposto.\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra ilustram a riqueza estilística das orações coordenadas sindéticas e o papel das adjetivas explicativas na prosa clássica portuguesa e brasileira.\par\smallskip
+\textbf{Dica de prova e armadilhas:} A inserção ou supressão de vírgulas em orações adjetivas não incorre em erro gramatical, mas acarreta MODIFICAÇÃO RADICAL de sentido no texto (de restrição parcial para explicação/generalização total ou vice-versa).}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 27.1} --- Em “Quero que você venha”, a oração destacada é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item subordinada adverbial final.
+\item coordenada aditiva.
+\item subordinada adjetiva restritiva.
+\item subordinada substantiva objetiva direta.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 27.2} --- Em “O fato é que ninguém sabe”, a oração destacada é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item subordinada substantiva subjetiva.
+\item subordinada adverbial causal.
+\item subordinada substantiva predicativa.
+\item subordinada adjetiva explicativa.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 27.3} --- Em “O aluno que estudou passou”, a oração destacada é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item subordinada adjetiva explicativa.
+\item coordenada sindética.
+\item subordinada substantiva.
+\item subordinada adjetiva restritiva.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 27.4} --- Em “Se chover, ficarei em casa”, a oração destacada é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item subordinada adverbial concessiva.
+\item subordinada adverbial condicional.
+\item subordinada substantiva.
+\item coordenada adversativa.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 27.5} --- Em “Cheguei, vi, venci”, as orações são:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item subordinadas adverbiais.
+\item coordenadas assindéticas.
+\item coordenadas sindéticas.
+\item subordinadas substantivas.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{28}{Relações sintático-semânticas no período}{gold}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~18 (``Orações reduzidas'', pp.~623--632); Fiorin \& Savioli, \textit{Para entender o texto}, Lição~18 (``Argumentação e conexões lógicas'', pp.~173--180).\par\smallskip
+\textbf{Conceitos centrais:} Correlações lógicas e transformações oracionais no período composto: 1) \textbf{Orações Reduzidas:} orações subordinadas estruturadas sem conectivo conjuncional e construídas com formas nominais do verbo: Reduzidas de infinitivo (substantivas: ``É urgente \textbf{concluir as obras}''; adverbiais: ``\textbf{Ao chegar}, avise-me''; causais: ``\textbf{Por desconhecer o local}, perdeu-se''); Reduzidas de gerúndio (adverbiais temporais, causais, concessivas e condicionais: ``\textbf{Sabendo o perigo}, prosseguiu''; ``\textbf{Havendo quórum}, votaremos''); Reduzidas de particípio (temporais e causais: ``\textbf{Encerrado o prazo}, o processo foi arquivado''); 2) \textbf{Conexões de Causa $\times$ Consequência e Concessão $\times$ Adversidade:} enquanto a concessão subordinada (``Embora chovesse, saímos'') mantém o foco principal na oração matriz, a oposição adversativa (``Chovia, mas saímos'') desloca o peso argumentativo decisivo para a oração introduzida por ``mas''.\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli e Cunha \& Cintra analisam como a conversão de orações desenvolvidas em reduzidas enxuga a sintaxe sem alterar as relações de causalidade e temporalidade.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Em questões de conversão de oração reduzida em desenvolvida, verifique rigorosamente se a conjunção introduzida preserva o valor lógico original e se o tempo verbal do modo subjuntivo está em harmonia com a oração principal.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 28.1} --- Em “Ao chegar, cumprimentou todos”, a oração destacada é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item reduzida de gerúndio, condicional.
+\item desenvolvida causal.
+\item coordenada aditiva.
+\item reduzida de infinitivo, de valor temporal.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 28.2} --- “Estudando, aprenderás” tem a oração reduzida com valor:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item condicional.
+\item final.
+\item concessivo.
+\item comparativo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 28.3} --- Qual conjunção introduz oração de FINALIDADE?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item conquanto
+\item conforme
+\item a fim de que
+\item porquanto
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 28.4} --- “Embora chovesse, saímos” equivale semanticamente a:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item Apesar da chuva, saímos.
+\item Se chovesse, saíamos.
+\item Quando choveu, saímos.
+\item Por causa da chuva, saímos.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 28.5} --- Em “Conforme previsto no edital, as inscrições se encerram hoje”, a ideia é de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item proporção.
+\item conformidade.
+\item causa.
+\item oposição.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{29}{Polissemia, ambiguidade e efeitos de sentido}{gold}
+\caixa{\textbf{Onde estudar:} Fiorin \& Savioli, \textit{Para entender o texto}, Lição~11 (``A seleção lexical'', pp.~93--100) e Lição~20 (``Dizer uma coisa para significar outra'', pp.~193--200); Cunha \& Cintra, Cap.~1 (``Polissemia e homonímia'').\par\smallskip
+\textbf{Conceitos centrais:} Distinções semânticas e desvios de estruturação frasal: 1) \textbf{Polissemia:} pluralidade de significados de um mesmo vocábulo unidos por parentesco conceitual ou analogia (ex.: \textit{linha} de costura, \textit{linha} telefônica, \textit{linha} de raciocínio); 2) \textbf{Homonímia:} coincidência gráfica ou fonética entre palavras de origens etimológicas distintas e significados totalmente dissociados (\textit{manga} fruta e \textit{manga} da blusa; \textit{sessão, seção, cessão}); 3) \textbf{Ambiguidade/Anfibologia:} duplicidade involuntária de interpretação gerada por má construção sintática: mau posicionamento de adjuntos adverbiais, orações reduzidas ambíguas ou emprego equivocado de pronomes possessivos de 3ª pessoa (``O policial prendeu o suspeito em \textbf{sua} residência'' — residência de quem?); 4) \textbf{Efeitos de sentido deliberados:} trocadilhos, polifonia e ironia explorados esteticamente em propagandas, charges e sátiras.\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli analisam contos satíricos em que o duplo sentido é explorado para desmascarar a hipocrisia de convenções sociais.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Para eliminar ambiguidade em reescritas da banca geradas por pronome possessivo de 3ª pessoa, a norma culta preconiza o uso de formas preposicionadas analíticas: ``dele, dela, deste, daquele'' (ex.: ``O chefe pediu ao assessor a entrega do relatório \textbf{deste}'').}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 29.1} --- “Vi o homem com o binóculo.” Há ambiguidade porque:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item falta o verbo.
+\item há erro de grafia.
+\item não se sabe quem possuía o binóculo.
+\item o sujeito é indeterminado.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 29.2} --- Polissemia é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item uma palavra com vários sentidos relacionados.
+\item palavras de sentidos opostos.
+\item duas palavras com mesma forma e origens diferentes.
+\item repetição de palavra para ênfase.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 29.3} --- “Ela disse à amiga que sua mãe estava doente.” A ambiguidade decorre de:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item uso de pronome relativo.
+\item o possessivo “sua” poder referir-se a ela ou à amiga.
+\item erro de regência.
+\item falta de crase.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 29.4} --- “Que beleza, perdeu o ônibus de novo!” Há:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item hipérbole sincera.
+\item ironia.
+\item pleonasmo.
+\item eufemismo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 29.5} --- A ambiguidade é recurso legítimo em:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item manuais técnicos.
+\item bulas de medicamento.
+\item piadas e peças publicitárias.
+\item leis e contratos.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{30}{Pressupostos e subentendidos}{gold}
+\caixa{\textbf{Onde estudar:} Fiorin \& Savioli, \textit{Para entender o texto}, Lição~25 (``As informações implícitas'', pp.~241--250); Teoria pragmática de Oswald Ducrot (\textit{O dizer e o dito}).\par\smallskip
+\textbf{Conceitos centrais:} Camadas de significado implícito no texto: 1) \textbf{Pressupostos:} informações implícitas decorrentes de marcas linguísticas explícitas deixadas no próprio enunciado pelo locutor. São incontestáveis e não podem ser negadas sem que a própria frase perca o sentido lógico. \textit{Marcadores de pressuposição:} verbos de mudança de estado (\textit{parar de, deixar de, começar a, continuar}): ``O servidor \textbf{parou de fumar}'' pressupõe que ele fumava antes; advérbios continuativos ou de iteração (\textit{já, ainda, não mais}): ``Ela \textbf{ainda} estuda para concurso''; orações adjetivas explicativas; 2) \textbf{Subentendidos:} deduções insinuadas nas entrelinhas cuja interpretação cabe exclusivamente ao ouvinte com apoio no contexto pragmático e no conhecimento compartilhado. O subentendido \textbf{não possui marca gramatical explícita} e pode ser cancelado ou negado pelo falante caso confrontado (ex.: ``Está fazendo muito frio aqui'' pode sugerir o fechamento da janela, mas o falante pode alegar que expressou mera observação climática).\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli analisam artigos de imprensa evidenciando como verbos factivos e continuativos introduzem pressupostos inegociáveis para a argumentação.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Se a conclusão depende de um verbo ou conectivo cravado no texto, trata-se de PRESSUPOSTO; se decorre de insinuação contextual que o emissor poderia negar se confrontado, trata-se de SUBENTENDIDO.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 30.1} --- “João parou de fumar” pressupõe que:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item João vai voltar a fumar.
+\item João detesta fumantes.
+\item João nunca fumou.
+\item João fumava antes.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 30.2} --- “Ainda chove no sertão” pressupõe que:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item o sertão é úmido.
+\item já chovia antes.
+\item nunca choveu.
+\item chuva é impossível.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 30.3} --- “Está calor aqui”, dito a quem está perto da janela, pode subentender:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item uma negativa.
+\item um pedido para abrir a janela.
+\item um comentário geográfico.
+\item uma previsão do tempo.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 30.4} --- A diferença entre pressuposto e subentendido é que o pressuposto:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item são sinônimos.
+\item ambos dependem só de marcas lexicais.
+\item vem marcado no próprio enunciado e o subentendido depende do contexto.
+\item depende do contexto e o subentendido está marcado.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 30.5} --- Em “Até o diretor compareceu”, o “até” pressupõe que:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item ninguém compareceu.
+\item só o diretor foi convidado.
+\item outras pessoas compareceram e o diretor era a menos provável.
+\item o diretor chegou atrasado.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{31}{Relações de sentido estabelecidas por conectivos e operadores argumentativos}{gold}
+\caixa{\textbf{Onde estudar:} Fiorin \& Savioli, \textit{Para entender o texto}, Lição~18 (``Argumentação'', pp.~173--180); Ingedore Koch, \textit{Argumentação e linguagem}; Oswald Ducrot.\par\smallskip
+\textbf{Conceitos centrais:} Operadores argumentativos são marcadores linguísticos que direcionam a força retórica dos enunciados para determinadas conclusões: 1) \textbf{Operadores de oposição com valor decisivo (\textit{mas, porém, todavia}):} articulam dois argumentos contrários, concedendo vitória retórica decisiva à oração que sucede o conectivo: em ``O teste é exigente, \textbf{mas} a remuneração é alta'', a conclusão final direcionada é: inscreva-se; 2) \textbf{Operadores de concessão (\textit{embora, ainda que}):} introduzem contra-argumento fraco, vencido pela oração principal; 3) \textbf{Operadores de escala/gradação (\textit{até, mesmo, inclusive, ao menos}):} ordenam argumentos em hierarquia crescente ou decrescente (``Todos compareceram, \textbf{até} o diretor''); 4) \textbf{Operadores de conclusão (\textit{portanto, logo, por conseguinte, destarte})}; 5) \textbf{Operadores de justificativa (\textit{porque, pois, já que})}; 6) \textbf{Operadores de adição (\textit{além disso, bem como, não só... mas também})}.\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli examinam os sermões de Vieira, mostrando como a manipulação precisa dos operadores argumentativos subordina o raciocínio dos ouvintes às teses defendidas.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Em equivalência semântica: oração com ``embora'' (concessiva subordinada) equivale a construções com ``apesar de / a despeito de'', mas NÃO equivale diretamente a estruturas com ``mas'', pois a conjunção adversativa altera a ênfase argumentativa do período.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 31.1} --- Em “Esforçou-se, mas não foi aprovado”, “mas” introduz:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item oposição ao esperado.
+\item conclusão.
+\item adição.
+\item causa.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 31.2} --- Em “Pelo menos ele tentou”, a expressão “pelo menos” funciona como:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item preposição.
+\item conectivo de finalidade.
+\item conectivo de causa.
+\item operador de escala argumentativa (mínimo).
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 31.3} --- Em “Ele pensa, logo existe”, “logo” é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item advérbio de tempo.
+\item conjunção adversativa.
+\item conjunção conclusiva.
+\item conjunção explicativa.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 31.4} --- Em “Ainda que fosse tarde, ele saiu”, o conectivo expressa:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item concessão.
+\item condição.
+\item proporção.
+\item finalidade.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 31.5} --- “Além disso” introduz:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item uma ideia oposta.
+\item uma exceção.
+\item um argumento a favor da mesma conclusão.
+\item uma explicação de causa.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{32}{Elementos de referenciação e sequenciação textual}{gold}
+\caixa{\textbf{Onde estudar:} Fiorin \& Savioli, \textit{Para entender o texto}, Lições~28 e 29 (``Coesão referencial e sequencial'', pp.~271--288); Ingedore Koch \& Vanda Maria Elias, \textit{Ler e compreender}; Luiz Antônio Marcuschi.\par\smallskip
+\textbf{Conceitos centrais:} Organização do fluxo e da continuidade textual: 1) \textbf{Referenciação discursiva:} procedimentos de introdução, manutenção e recategorização de referentes. Abrange \textit{nominalizações sintetizadoras} (quando um verbo antecedente é convertido em substantivo resumitivo: ``A prefeitura desapropriou os terrenos. \textbf{Essa intervenção drástica} gerou protestos'') e \textit{epítetos valorativos} (retomadas com carga apreciativa); 2) \textbf{Sequenciação e Paralelismo Sintático:} marcadores que estabelecem a progressão temporal e argumentativa do discurso (\textit{em primeiro lugar, subsequentemente, por fim}); \textit{Paralelismo sintático:} exigência de simetria estrutural em termos coordenados e enumerações. Romper o paralelismo gera defeito estilístico e gramatical (Incorreto: ``Desejava a promoção e \textit{que aumentassem seu salário}''; Correto: ``Desejava a promoção e \textit{o aumento salarial}'').\par\smallskip
+\textbf{Exemplo dos livros:} Fiorin \& Savioli analisam crônicas de Drummond e crônicas jornalísticas demonstrando como o paralelismo simétrico e as nominalizações conferem fluidez e elegância à prosa.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Questões de correção gramatical em nível superior cobram frequentemente o respeito ao paralelismo sintático: atente para que termos coordenados compartilhem a mesma classe e estrutura sintática (substantivo com substantivo, oração desenvolvida com oração desenvolvida).}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 32.1} --- Qual conjunto contém apenas marcadores de sequenciação temporal?
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item embora, conquanto, ainda que
+\item logo, portanto, pois
+\item porém, contudo, todavia
+\item depois, em seguida, finalmente
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 32.2} --- Para ordenar argumentos em um texto dissertativo, usam-se expressões como:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item embora, conquanto, apesar de.
+\item primeiramente, em segundo lugar, por fim.
+\item porque, pois, visto que.
+\item logo, portanto, assim.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 32.3} --- Os elementos dêiticos “eu”, “aqui” e “agora” referem-se:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item à situação de enunciação.
+\item a termos que serão citados.
+\item a nenhum referente.
+\item a termos já citados no texto.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 32.4} --- O pronome “este” em “Este é o problema: a falta de verba” aponta para:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item elemento posterior (catáfora).
+\item o leitor.
+\item elemento anterior (anáfora).
+\item nenhum elemento.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 32.5} --- A omissão intencional de termo facilmente recuperável pelo contexto é:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item pleonasmo.
+\item elipse.
+\item hipérbole.
+\item anáfora.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}
+\topico{33}{Variação linguística e adequação da linguagem às situações de comunicação}{gold}
+\caixa{\textbf{Onde estudar:} Cunha \& Cintra: Cap.~2 (``As variedades do português'', pp.~24--36) e Cap.~1 (``Correção e variação linguística'', pp.~19--23); Complemento: Marcos Bagno, \textit{Preconceito linguístico}.\par\smallskip
+\textbf{Conceitos centrais:} A língua é um sistema heterogêneo, dinâmico e flexível. A sociolinguística moderna substitui a noção estigmatizante de ``certo'' versus ``errado'' pelo conceito de \textbf{adequação linguística} à situação de comunicação. \textit{Eixos de Variação Linguística:} 1) \textbf{Diatópica (Regional/Geográfica):} variações fonéticas, lexicais e sintáticas entre regiões (ex.: \textit{aipim / mandioca / macaxeira}; as diferenças entre o português brasileiro, europeu e africano); 2) \textbf{Diastrática (Social):} variações ligadas à faixa etária, gênero, escolaridade e jargões profissionais (jargão jurídico, médico, técnico ou gírias de grupos); 3) \textbf{Diafásica (Estilística/Situacional):} nível de formalidade exigido pela situação comunicativa: registro culto/formal (documentos públicos, leis, editais, tribunais) vs. registro informal/coloquial (conversação cotidiana); 4) \textbf{Diacrônica (Histórica):} mudanças ao longo do tempo (\textit{vossa mercê} $\rightarrow$ \textit{você}).\par\smallskip
+\textbf{Exemplo dos livros:} Cunha \& Cintra descrevem detalhadamente os dialetos do português europeu, das ilhas e do Brasil, destacando a unidade essencial do idioma em sua natural diversidade.\par\smallskip
+\textbf{Dica de prova e armadilhas:} Ao interpretar textos literários e charges, as bancas valorizam a legitimidade das variedades populares; todavia, nas questões sobre redação oficial e norma padrão, o domínio estrito das regras da norma culta formal é absolutamente imperativo e mandatório.}
+\end{samepage}
+\begin{samepage}\noindent\textbf{Quest\~ao 33.1} --- As diferenças de fala entre gaúchos e nordestinos exemplificam variação:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item diafásica.
+\item diatópica (regional).
+\item diamésica.
+\item diacrônica.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 33.2} --- O uso de gírias por jovens de um mesmo grupo é variação:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item diastrática (social).
+\item gramatical.
+\item diatópica.
+\item diacrônica.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 33.3} --- Evitar gírias em uma entrevista de emprego exemplifica:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item erro de concordância.
+\item hipercorreção.
+\item adequação ao registro formal (variação diafásica).
+\item variação diatópica.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 33.4} --- A passagem de “vosmecê” para “você” ao longo dos séculos ilustra variação:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item diatópica.
+\item diacrônica (histórica).
+\item diastrática.
+\item diafásica.
+\end{enumerate}\end{samepage}\medskip
+\begin{samepage}\noindent\textbf{Quest\~ao 33.5} --- Do ponto de vista linguístico, é correto afirmar que:
+\begin{enumerate}[label=\textbf{(\Alph*)},nosep,leftmargin=2.2em]
+\item nenhuma variedade é intrinsecamente melhor; a adequação depende da situação.
+\item variação é sinônimo de erro.
+\item só a norma culta é língua legítima.
+\item as gírias não fazem parte da língua.
+\end{enumerate}\end{samepage}\medskip
+\newpage\section*{\color{navy} Gabarito comentado}
+{\small\color{gray} Resolva primeiro as quest\~oes e s\'o depois confira.}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 1.\ Compreensão, análise e interpretação de textos}\par\smallskip
+\noindent\textbf{1.1 --- (D)} A expressão “a não ser que” introduz uma condição de exceção.\par
+\noindent\textbf{1.2 --- (A)} A tese é o posicionamento central; os argumentos a sustentam.\par
+\noindent\textbf{1.3 --- (A)} “Mas” indica oposição, equivalente a “embora” (concessão).\par
+\noindent\textbf{1.4 --- (C)} O texto é a única fonte de validação da resposta.\par
+\noindent\textbf{1.5 --- (D)} “Poucos” indica quantidade pequena, porém existente (diferente de “quase nenhum”).\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 2.\ Identificação de gêneros textuais e sua função e uso social}\par\smallskip
+\noindent\textbf{2.1 --- (C)} A notícia informa de modo objetivo e atual.\par
+\noindent\textbf{2.2 --- (C)} Gênero normativo/instrucional, de linguagem formal e impessoal.\par
+\noindent\textbf{2.3 --- (A)} É gênero argumentativo, em que o leitor assume posição sobre um tema.\par
+\noindent\textbf{2.4 --- (B)} Pertence à comunicação oficial/administrativa.\par
+\noindent\textbf{2.5 --- (C)} A charge depende do contexto histórico para ser compreendida.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 3.\ Tipos e gêneros textuais}\par\smallskip
+\noindent\textbf{3.1 --- (B)} As demais alternativas listam gêneros.\par
+\noindent\textbf{3.2 --- (C)} A receita instrui por meio de comandos e sequência de passos.\par
+\noindent\textbf{3.3 --- (A)} Descrição apresenta atributos, sem encadeamento de ações.\par
+\noindent\textbf{3.4 --- (D)} A segunda opção descreve a narração; a terceira, a receita.\par
+\noindent\textbf{3.5 --- (D)} Uma notícia, por exemplo, pode narrar (narração) e trazer dados (exposição).\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 4.\ Funções da linguagem}\par\smallskip
+\noindent\textbf{4.1 --- (A)} Centrada no emissor e em seus sentimentos.\par
+\noindent\textbf{4.2 --- (A)} Centrada no receptor: vocativo e imperativo.\par
+\noindent\textbf{4.3 --- (D)} Foco no canal: testar e manter a comunicação.\par
+\noindent\textbf{4.4 --- (C)} Centrada no contexto, com linguagem objetiva e informativa.\par
+\noindent\textbf{4.5 --- (B)} A linguagem é usada para explicar a própria linguagem (o código).\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 5.\ Figuras de linguagem}\par\smallskip
+\noindent\textbf{5.1 --- (C)} Identificação direta, sem conectivo comparativo.\par
+\noindent\textbf{5.2 --- (A)} Substituição por relação de contiguidade.\par
+\noindent\textbf{5.3 --- (A)} Aproximam-se termos de sentidos contraditórios.\par
+\noindent\textbf{5.4 --- (A)} Exagero expressivo.\par
+\noindent\textbf{5.5 --- (B)} Suaviza uma ideia desagradável.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 6.\ Coesão textual e os sentidos construídos no texto}\par\smallskip
+\noindent\textbf{6.1 --- (B)} Retoma termo já mencionado (Ana).\par
+\noindent\textbf{6.2 --- (D)} “Portanto” é conjunção coordenativa conclusiva.\par
+\noindent\textbf{6.3 --- (B)} O sujeito “Maria” é subentendido, sem repetição.\par
+\noindent\textbf{6.4 --- (A)} Troca-se “gato” por termo de campo semântico equivalente.\par
+\noindent\textbf{6.5 --- (A)} Ex.: “Só quero dizer isto: ninguém sairá.”\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 7.\ Ortografia}\par\smallskip
+\noindent\textbf{7.1 --- (B)} Exceção (de excetuar) leva “xc” e “ç”.\par
+\noindent\textbf{7.2 --- (A)} As outras trazem previlégio, beneficiente e asterístico (incorretas).\par
+\noindent\textbf{7.3 --- (D)} Prefixo terminado em vogal + palavra iniciada por vogal diferente: sem hífen.\par
+\noindent\textbf{7.4 --- (C)} A forma correta é consciência.\par
+\noindent\textbf{7.5 --- (C)} Prefixo terminado em “i” + palavra iniciada por “i”: usa hífen.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 8.\ Pontuação}\par\smallskip
+\noindent\textbf{8.1 --- (B)} Sem vírgulas, a oração seria restritiva (só os que faltaram seriam punidos).\par
+\noindent\textbf{8.2 --- (A)} Não se separa sujeito do verbo nem verbo do objeto.\par
+\noindent\textbf{8.3 --- (B)} Vocativo é o termo de chamamento.\par
+\noindent\textbf{8.4 --- (D)} Dois-pontos após uma oração completa que introduz enumeração; não após o verbo.\par
+\noindent\textbf{8.5 --- (D)} O aposto explicativo vem isolado por duas vírgulas.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 9.\ Acentuação gráfica}\par\smallskip
+\noindent\textbf{9.1 --- (C)} Paroxítonas terminadas em ditongo crescente (ia) recebem acento.\par
+\noindent\textbf{9.2 --- (A)} Ditongos abertos “ei” e “oi” em paroxítonas perderam o acento (ideia, heroico, jiboia).\par
+\noindent\textbf{9.3 --- (C)} Após ditongo, o “i” ou “u” tônico não é acentuado (feiura, baiuca). Já “saúde” leva acento.\par
+\noindent\textbf{9.4 --- (B)} Plural da 3ª pessoa de vir e ter leva circunflexo.\par
+\noindent\textbf{9.5 --- (B)} Monossílabos tônicos terminados em a(s), e(s), o(s) são acentuados.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 10.\ Estrutura e formação de palavras: derivação e composição}\par\smallskip
+\noindent\textbf{10.1 --- (C)} Prefixo (en-) e sufixo (-ecer) acrescentados simultaneamente a “tarde”.\par
+\noindent\textbf{10.2 --- (C)} Plano + alto: houve perda de elementos fonéticos (aglutinação).\par
+\noindent\textbf{10.3 --- (B)} “Venda” deriva de “vender” pela supressão da terminação verbal.\par
+\noindent\textbf{10.4 --- (B)} Tele (grego) + visão (latim).\par
+\noindent\textbf{10.5 --- (D)} Redução da palavra original mantendo o mesmo sentido.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 11.\ Classes gramaticais}\par\smallskip
+\noindent\textbf{11.1 --- (D)} Modifica o adjetivo “cansada”: advérbio de intensidade (invariável).\par
+\noindent\textbf{11.2 --- (D)} Introduz pergunta sobre o modo.\par
+\noindent\textbf{11.3 --- (A)} Precedida de artigo, passou a nomear um ser.\par
+\noindent\textbf{11.4 --- (B)} Indica multiplicação por cinco.\par
+\noindent\textbf{11.5 --- (B)} Em + a = na.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 12.\ Colocação pronominal}\par\smallskip
+\noindent\textbf{12.1 --- (B)} Palavra negativa atrai o pronome (próclise).\par
+\noindent\textbf{12.2 --- (A)} Início de frase: ênclise.\par
+\noindent\textbf{12.3 --- (B)} Futuro do presente em início de oração pede mesóclise.\par
+\noindent\textbf{12.4 --- (D)} Advérbio sem pausa atrai o pronome (próclise).\par
+\noindent\textbf{12.5 --- (D)} Pronome relativo atrai o pronome átono.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 13.\ Regência nominal e verbal}\par\smallskip
+\noindent\textbf{13.1 --- (D)} “Assistir” (ver) é transitivo indireto, com a preposição “a”.\par
+\noindent\textbf{13.2 --- (B)} Preferir exige a preposição “a”, sem “mais” ou “do que”.\par
+\noindent\textbf{13.3 --- (B)} Com sentido de “desejar” exige a preposição “a”.\par
+\noindent\textbf{13.4 --- (B)} Obedecer é transitivo indireto (a). O “às” combina a + as.\par
+\noindent\textbf{13.5 --- (C)} “Favorável” rege a preposição “a”.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 14.\ Emprego dos tempos verbais}\par\smallskip
+\noindent\textbf{14.1 --- (A)} Futuro do subjuntivo de “ver”: vir.\par
+\noindent\textbf{14.2 --- (C)} Futuro do subjuntivo de “propor”, acompanhando verbo no futuro.\par
+\noindent\textbf{14.3 --- (C)} O imperfeito traduz hábito ou continuidade no passado.\par
+\noindent\textbf{14.4 --- (A)} Correlação típica de hipótese irreal ou improvável.\par
+\noindent\textbf{14.5 --- (A)} Torna a narrativa mais viva.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 15.\ Emprego do acento grave (crase)}\par\smallskip
+\noindent\textbf{15.1 --- (C)} “a” + “aquela” = àquela. Não há crase antes de masculino, pronome pessoal ou nome de cidade sem determinante.\par
+\noindent\textbf{15.2 --- (B)} Indicação de horas determinadas: crase obrigatória.\par
+\noindent\textbf{15.3 --- (C)} Crase facultativa diante de nome próprio feminino.\par
+\noindent\textbf{15.4 --- (C)} Não há crase antes de verbo.\par
+\noindent\textbf{15.5 --- (A)} A preposição “a” de “preferir” antes de verbo no infinitivo não admite artigo.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 16.\ Concordância nominal e verbal}\par\smallskip
+\noindent\textbf{16.1 --- (B)} “Fazer” indicando tempo é impessoal: terceira pessoa do singular.\par
+\noindent\textbf{16.2 --- (D)} “Haver” (existir) é impessoal; fica no singular.\par
+\noindent\textbf{16.3 --- (B)} Verbo concorda com o núcleo “aluno”, no singular.\par
+\noindent\textbf{16.4 --- (D)} Com artigo (“a entrada”), o adjetivo concorda com o substantivo.\par
+\noindent\textbf{16.5 --- (A)} Sujeito composto com 1ª pessoa: verbo na 1ª pessoa do plural.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 17.\ Análise sintática do período simples e composto}\par\smallskip
+\noindent\textbf{17.1 --- (B)} Complementa o verbo “receber” sem preposição.\par
+\noindent\textbf{17.2 --- (D)} “Parecer” é verbo de ligação; “difícil” é predicativo do sujeito.\par
+\noindent\textbf{17.3 --- (C)} Cheguei / tinha saído / não deixou.\par
+\noindent\textbf{17.4 --- (D)} VTI + “se”: sujeito indeterminado.\par
+\noindent\textbf{17.5 --- (D)} Quem pratica a ação na voz passiva.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 18.\ Processos de coordenação e subordinação e seus valores semânticos}\par\smallskip
+\noindent\textbf{18.1 --- (B)} Conjunção coordenativa adversativa.\par
+\noindent\textbf{18.2 --- (B)} Expressa a consequência da ideia de intensidade (tanto... que).\par
+\noindent\textbf{18.3 --- (B)} “Embora” introduz concessão.\par
+\noindent\textbf{18.4 --- (D)} Coordenadas alternativas.\par
+\noindent\textbf{18.5 --- (C)} “Pois” anteposto ao verbo explica a ordem dada.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 19.\ Sentido conotativo e denotativo}\par\smallskip
+\noindent\textbf{19.1 --- (D)} Refere-se ao órgão, em sentido literal.\par
+\noindent\textbf{19.2 --- (C)} Elogios não “chovem” literalmente.\par
+\noindent\textbf{19.3 --- (A)} Expressão idiomática: estar sob pressão.\par
+\noindent\textbf{19.4 --- (D)} Textos que buscam expressividade e múltiplos sentidos.\par
+\noindent\textbf{19.5 --- (A)} A conotação é que acrescenta valores figurados.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 20.\ Sentido dos vocábulos no texto}\par\smallskip
+\noindent\textbf{20.1 --- (B)} O contexto (“sacar dinheiro”) determina o sentido.\par
+\noindent\textbf{20.2 --- (A)} Sucinto: dito em poucas palavras.\par
+\noindent\textbf{20.3 --- (A)} Cautela: cuidado para evitar erros ou perigos.\par
+\noindent\textbf{20.4 --- (D)} É palavra de realce, não indica igualdade.\par
+\noindent\textbf{20.5 --- (D)} Expressão idiomática (sentido figurado).\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 21.\ Significação das palavras no texto: sinônimos, antônimos, hipônimos e hiperônimos}\par\smallskip
+\noindent\textbf{21.1 --- (B)} Efêmero = de curta duração.\par
+\noindent\textbf{21.2 --- (A)} Termo geral que engloba os três.\par
+\noindent\textbf{21.3 --- (D)} “Ave” é o hiperônimo; “pardal” é um tipo específico.\par
+\noindent\textbf{21.4 --- (B)} Prolixo: que se alonga em excesso.\par
+\noindent\textbf{21.5 --- (D)} Parcimonioso economiza; perdulário gasta em excesso.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 22.\ Uso dos porquês}\par\smallskip
+\noindent\textbf{22.1 --- (D)} Início de pergunta: separado e sem acento.\par
+\noindent\textbf{22.2 --- (A)} Substantivo (equivale a “motivo”), precedido de artigo.\par
+\noindent\textbf{22.3 --- (D)} Antes de pontuação final, “quê” é tônico e leva acento.\par
+\noindent\textbf{22.4 --- (A)} Conjunção explicativa/causal.\par
+\noindent\textbf{22.5 --- (C)} Equivale a “pela qual”: preposição + pronome relativo.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 23.\ Coerência textual}\par\smallskip
+\noindent\textbf{23.1 --- (C)} Coerência é construída por leitor e texto; vai além das marcas de coesão.\par
+\noindent\textbf{23.2 --- (D)} Termos mutuamente excludentes no mesmo momento.\par
+\noindent\textbf{23.3 --- (C)} Há fuga do tema e informação irrelevante.\par
+\noindent\textbf{23.4 --- (D)} Coesão é recurso de superfície; coerência é de sentido.\par
+\noindent\textbf{23.5 --- (A)} Aspecto pragmático da coerência.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 24.\ Relações de referenciação, substituição, repetição, conectividade e progressão textual}\par\smallskip
+\noindent\textbf{24.1 --- (C)} Retoma o nome próprio e acrescenta informação.\par
+\noindent\textbf{24.2 --- (B)} Retoma elemento já mencionado.\par
+\noindent\textbf{24.3 --- (A)} A repetição pode ser estratégia de coesão e de ênfase.\par
+\noindent\textbf{24.4 --- (D)} “Animal” é termo mais geral que “cão”.\par
+\noindent\textbf{24.5 --- (B)} Sem informação nova o texto estagna; sem retomada perde-se o fio.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 25.\ Valores morfológicos, sintáticos e semânticos das classes de palavras}\par\smallskip
+\noindent\textbf{25.1 --- (B)} Introduz oração substantiva objetiva direta.\par
+\noindent\textbf{25.2 --- (A)} VTD + “se” + sujeito (casas): voz passiva sintética.\par
+\noindent\textbf{25.3 --- (A)} Conjunção subordinativa causal.\par
+\noindent\textbf{25.4 --- (C)} Anteposto, tende a valor qualitativo; posposto, a físico/objetivo.\par
+\noindent\textbf{25.5 --- (A)} “Só” = somente (advérbio); “só” = sozinho (adjetivo).\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 26.\ Termos da oração}\par\smallskip
+\noindent\textbf{26.1 --- (A)} Complementa o verbo com preposição.\par
+\noindent\textbf{26.2 --- (C)} Complementa um nome abstrato (amor).\par
+\noindent\textbf{26.3 --- (B)} Aposto explicativo de “Brasília”.\par
+\noindent\textbf{26.4 --- (A)} Atribui qualidade ao objeto “o aluno”.\par
+\noindent\textbf{26.5 --- (D)} Indica circunstância temporal.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 27.\ Orações coordenadas e subordinadas}\par\smallskip
+\noindent\textbf{27.1 --- (D)} Completa o verbo “querer” sem preposição.\par
+\noindent\textbf{27.2 --- (C)} Funciona como predicativo do sujeito “o fato”.\par
+\noindent\textbf{27.3 --- (D)} Restringe “aluno”: nem todo aluno passou.\par
+\noindent\textbf{27.4 --- (B)} Indica condição para o fato principal.\par
+\noindent\textbf{27.5 --- (B)} Justapostas, sem conjunção.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 28.\ Relações sintático-semânticas no período}\par\smallskip
+\noindent\textbf{28.1 --- (D)} Equivale a “Quando chegou”.\par
+\noindent\textbf{28.2 --- (A)} Equivale a “Se estudares, aprenderás”.\par
+\noindent\textbf{28.3 --- (C)} “A fim de que” indica propósito.\par
+\noindent\textbf{28.4 --- (A)} Concessão: o fato contrário não impediu a ação.\par
+\noindent\textbf{28.5 --- (B)} “Conforme” introduz concordância com algo.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 29.\ Polissemia, ambiguidade e efeitos de sentido}\par\smallskip
+\noindent\textbf{29.1 --- (C)} Ambiguidade sintática (adjunto pode ligar-se a “vi” ou a “homem”).\par
+\noindent\textbf{29.2 --- (A)} Ex.: “pé” (do corpo, da mesa, da montanha).\par
+\noindent\textbf{29.3 --- (B)} Reescrever eliminando a dupla leitura.\par
+\noindent\textbf{29.4 --- (B)} Diz-se o contrário do que se pensa.\par
+\noindent\textbf{29.5 --- (C)} Nos textos normativos e técnicos deve ser evitada.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 30.\ Pressupostos e subentendidos}\par\smallskip
+\noindent\textbf{30.1 --- (D)} O verbo “parar de” marca pressuposto.\par
+\noindent\textbf{30.2 --- (B)} O advérbio “ainda” marca pressuposto de continuidade.\par
+\noindent\textbf{30.3 --- (B)} Subentendido depende da inferência do interlocutor.\par
+\noindent\textbf{30.4 --- (C)} O locutor pode negar o subentendido, mas não o pressuposto.\par
+\noindent\textbf{30.5 --- (C)} “Até” é operador de inclusão e escala argumentativa.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 31.\ Relações de sentido estabelecidas por conectivos e operadores argumentativos}\par\smallskip
+\noindent\textbf{31.1 --- (A)} Argumento contra a expectativa criada.\par
+\noindent\textbf{31.2 --- (D)} Indica o menor valor aceitável da escala.\par
+\noindent\textbf{31.3 --- (C)} Introduz a conclusão do raciocínio.\par
+\noindent\textbf{31.4 --- (A)} “Ainda que” equivale a “embora”.\par
+\noindent\textbf{31.5 --- (C)} Soma argumentos orientados no mesmo sentido.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 32.\ Elementos de referenciação e sequenciação textual}\par\smallskip
+\noindent\textbf{32.1 --- (D)} Organizam a sucessão de eventos.\par
+\noindent\textbf{32.2 --- (B)} Marcadores de ordenação argumentativa.\par
+\noindent\textbf{32.3 --- (A)} Dependem do momento e lugar em que se fala.\par
+\noindent\textbf{32.4 --- (A)} Antecipa a informação que vem após os dois-pontos.\par
+\noindent\textbf{32.5 --- (B)} Recurso de coesão e economia.\par
+\end{samepage}
+\begin{samepage}\par\medskip\noindent{\bfseries\color{navy} 33.\ Variação linguística e adequação da linguagem às situações de comunicação}\par\smallskip
+\noindent\textbf{33.1 --- (B)} Ligada ao espaço geográfico.\par
+\noindent\textbf{33.2 --- (A)} Ligada ao grupo social ou geracional.\par
+\noindent\textbf{33.3 --- (C)} A escolha depende da situação de comunicação.\par
+\noindent\textbf{33.4 --- (B)} Mudança ao longo do tempo.\par
+\noindent\textbf{33.5 --- (A)} Combate ao preconceito linguístico; a norma culta é exigida em contextos formais.\par
+\end{samepage}
+\end{document}
